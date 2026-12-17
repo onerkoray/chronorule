@@ -79,12 +79,13 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as tmp:
         )
     # A stale verification must not unlock downloads for a different query.
     p.evaluate("""() => {const original=window.CR13;
+    let started; window.checkStarted=new Promise(resolve=>{started=resolve});
     window.CR13={...original, verify: async (q,data)=>{
-      if(typeof data!=='string') await new Promise(resolve=>window.resumeCheck=resolve);
+      if(typeof data!=='string') await new Promise(resolve=>{window.resumeCheck=resolve;started()});
       return original.verify(q,data)
     }};}""")
     upload(raw)
-    p.wait_for_function("typeof window.resumeCheck==='function'")
+    p.evaluate("() => window.checkStarted")
     p.select_option("#source", "example")
     expect(state).to_contain_text("Generated certificate verified")
     p.evaluate("window.resumeCheck()")
