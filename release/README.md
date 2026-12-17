@@ -24,14 +24,14 @@ python proofs/run.py --browser
 python conformance/run.py --all
 ```
 
-The [dashboard record](../evidence/dashboard.txt) covers the new interface. The [arithmetic record](../evidence/refinement.txt) identifies the tested environment. The [CI workflow](../.github/workflows/proofs.yml) is supplied for hosted replay. No hosted result is asserted. The native report concerns the legacy CR1 package. The wider distribution has its own version.
+The [dashboard record](../evidence/dashboard.txt) covers the new interface. The [arithmetic record](../evidence/refinement.txt) identifies the tested environment. The [CI workflow](../.github/workflows/proofs.yml) is supplied for hosted replay. Check the [hosted runs](https://github.com/onerkoray/chronorule/actions) for the exact revision. The manual Pages workflow verifies the package and requires every push workflow to pass before publishing the public directory. The native report concerns the legacy CR1 package. The wider distribution has its own version.
 
 ## Remaining decisions
 
 | Check | Evidence | Release consequence |
 | --- | --- | --- |
 | Private reporting channel | The maintainer confirmed monitoring and previous receipt at the address in [SECURITY.md](../SECURITY.md) | Use synthetic examples only |
-| Platform parity | Native Linux execution recorded. Historical Windows and macOS logs cover compilation only | Obtain native workflow records from the same revision before claiming three-platform support |
+| Platform parity | [Native replay and comparison](https://github.com/onerkoray/chronorule/actions/runs/49991811691) passed on Linux, Windows and macOS for the initial public revision | Obtain native workflow records from the same revision before claiming three-platform support |
 | Academic claims | Source, definitions, bounded tests, studies and limits accompany the package | Describe this as a research preview. No independent peer review, DOI or security certification is claimed |
 | Trusted publication | This archive has local byte checks only | Bind any later public release to a reviewed revision and publish its digest with that release |
 | Source rights | Project code, fonts, site kit, dependencies and study data have separate notices | Keep attribution and reuse terms with the archive. Review any new data before adding it |

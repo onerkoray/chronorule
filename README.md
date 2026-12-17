@@ -2,7 +2,7 @@
 
 **Replay a decision at a past knowledge cut. Verify what changed, even when the total stayed the same.**
 
-0.16.0-preview.1 · Interactive revision dashboard · CR1 and CR2 preview · English
+0.16.0-preview.1 · [Interactive revision dashboard](https://chronorule.korayoner.dev/) · CR1 and CR2 preview · English
 
 [Timing and properties](docs/EXPERIMENT.md) · [History audit](docs/HISTORY.md) · [Protocol](docs/PROTOCOL.md) · [Study design](docs/STUDY.md) · [Release evidence](evidence/README.md) · [Original RFC](rfc/README.md) · [Dependency register](docs/dependencies.csv)
 
