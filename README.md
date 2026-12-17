@@ -14,6 +14,8 @@ A usage correction and a revised rate can cancel out. Comparing only the final c
 
 [Download the archived ZIP](https://zenodo.org/records/25318457/files/ChronoRule-0.16.0-preview.1.zip?download=1) · [Release checks](release/README.md)
 
+Software Heritage [`swh:1:rev:877e1fe56bd6b31fe5a4c40a4b41ec850c98bb70`](https://archive.softwareheritage.org/swh:1:rev:877e1fe56bd6b31fe5a4c40a4b41ec850c98bb70/)
+
 For reproducible comparisons, report the record format, producer version, corpus digest and study or example IDs. Cite the underlying data and policy sources separately.
 
 ## Phase 16 · Inspect a revision
