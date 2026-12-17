@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Cite the distribution version, record format and producer version, corpus digest and study or example IDs used. Cite applicable USDA-NASS, World Bank, OECD and national policy sources separately."
 title: "ChronoRule. Bitemporal decision replay and verification"
 type: software
+doi: "10.5281/zenodo.25318457"
 repository-code: "https://github.com/onerkoray/chronorule"
 version: "0.16.0-preview.1"
 authors:

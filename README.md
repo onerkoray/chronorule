@@ -8,6 +8,14 @@
 
 A usage correction and a revised rate can cancel out. Comparing only the final credit would miss both changes. ChronoRule reconstructs the calculation from a supplied ledger, identifies the selected versions and evaluates the mixed cases needed to explain the difference. The reviewer supplies the trusted ledger and dates independently of the claim.
 
+## Cite this preview
+
+Öner, K. (2026). *ChronoRule. Bitemporal decision replay and verification* (0.16.0-preview.1) [Software]. Zenodo. [10.5281/zenodo.25318457](https://doi.org/10.5281/zenodo.25318457)
+
+[Download the archived ZIP](https://zenodo.org/records/25318457/files/ChronoRule-0.16.0-preview.1.zip?download=1) · [Release checks](release/README.md)
+
+For reproducible comparisons, report the record format, producer version, corpus digest and study or example IDs. Cite the underlying data and policy sources separately.
+
 ## Phase 16 · Inspect a revision
 
 Download and extract the [source archive](https://github.com/onerkoray/chronorule/archive/refs/heads/main.zip) and open [Dashboard](public/index.html). Compare **2,225 research pairs** across crop estimates and income bands, or switch to **32 illustrative tax scenarios**. Choose a year, an outcome and a record. Change individual factors to inspect a mixed result, pin two decisions for comparison or verify the entire filtered selection locally.
