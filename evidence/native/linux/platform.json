@@ -1,0 +1,16 @@
+{
+  "format": "chronorule-platform/1",
+  "machine": "x86_64",
+  "os": "Linux",
+  "outputs": {
+    "cases.bin": "86c34cdf819a9216da6eeb9135f82143e36ff55fca22b4a6694189a234ca704c",
+    "examples.bin": "e23a86b320fcc1fb3304545ba191be43ee3ea82698aa928f7f0708618d914496"
+  },
+  "python": "3.12.16",
+  "revision": "local",
+  "rust_host": "x86_64-unknown-linux-gnu",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "source": "3470d097ade959029dfc3f351ab6498cbe20a4b335f2ecb162c8fd9142e34398",
+  "sqlite": "3.55.0",
+  "version": "0.1.0-alpha.3"
+}

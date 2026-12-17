@@ -1,0 +1,17 @@
+registry agriculture reconciliation
+edition model 2020-01-01 example.accounting
+node estimate v1 2020-01-01 -
+rule product
+input area kac
+input yield dbu_per_ac
+mul production area yield even
+emit production
+end
+node reconciliation v1 2020-01-01 -
+use estimate estimate production
+rule gap
+input estimate kbu
+input published kbu
+sub residual published estimate
+emit residual
+end

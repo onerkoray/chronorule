@@ -1,0 +1,89 @@
+#validation {
+  padding: 15px 23px;
+  font-size: 14px;
+}
+#validation summary span {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  margin-left: 10px;
+}
+#validation p {
+  margin: 10px 0 14px;
+  line-height: 1.6;
+}
+#studyBody > .row {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+  gap: 14px;
+}
+#validation section {
+  min-width: 0;
+}
+#validation h3 {
+  font-size: 15px;
+  margin: 0;
+}
+#validation .cols {
+  gap: clamp(20px, 5vw, 65px);
+  margin: 8px 0 18px;
+}
+#bound11 {
+  display: block;
+  color: var(--blue);
+  font: 500 clamp(13px, 1.5vw, 18px) var(--kd-mono);
+  overflow-wrap: anywhere;
+}
+#plot11 article {
+  margin-bottom: 16px;
+}
+#plot11 .row {
+  font: 500 14px var(--kd-mono);
+  gap: 6px;
+}
+#plot11 small {
+  color: var(--muted);
+  font-size: 12px;
+}
+#plot11 .rail11 {
+  display: block;
+  background: var(--shade);
+  height: 9px;
+  border-radius: 3px;
+  margin: 6px 0;
+}
+#plot11 i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--blue);
+}
+#plot11 article:nth-child(2) i {
+  background: var(--green);
+}
+#plot11 article:nth-child(3) i {
+  background: var(--amber);
+}
+#validation .end11 {
+  padding-bottom: 0;
+}
+#validation .end11 p {
+  max-width: 58ch;
+  margin: 0;
+}
+#validation select {
+  max-width: 100%;
+  min-width: 0;
+}
+@media (max-width: 800px) {
+  #validation .cols {
+    grid-template-columns: 1fr;
+  }
+  #validation summary span {
+    display: block;
+    margin: 5px 0 0;
+  }
+  #validation .tools {
+    min-width: 0;
+  }
+}

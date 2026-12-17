@@ -1,0 +1,10 @@
+(set-logic QF_LIA)
+(declare-const x Int)
+(declare-const a Int)
+(declare-const b Int)
+(declare-const c Int)
+(define-fun band ((x Int) (a Int) (b Int) (c Int)) Int
+        (ite (>= x (+ c 1)) 4 (ite (>= x (+ b 1)) 3 (ite (>= x (+ a 1)) 2 1))))
+(assert (and (<= 0 a) (< a b c) (>= x 0)))
+(assert (not (= (band x a b c) (+ 1 (ite (> x a) 1 0) (ite (> x b) 1 0) (ite (> x c) 1 0)))))
+(check-sat)

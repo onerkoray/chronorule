@@ -1,0 +1,23 @@
+[package]
+name = "chronorule-wasm"
+version = "0.2.0-preview.1"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[workspace]
+resolver = "3"
+
+[dependencies]
+chronorule-asof = { path = "../../crates/asof" }
+chronorule-receipt = { path = "../../crates/receipt" }
+
+[profile.release]
+opt-level = "s"
+strip = "symbols"
+lto = true
+codegen-units = 1
+panic = "abort"

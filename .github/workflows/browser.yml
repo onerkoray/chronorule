@@ -1,0 +1,38 @@
+name: CR1 web replay
+on: [push, pull_request, workflow_dispatch]
+env:
+  PYTHONUTF8: "1"
+permissions:
+  contents: read
+jobs:
+  offline-page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: rustup target add wasm32-unknown-unknown
+      - run: cargo fetch --locked
+      - run: cargo fetch --manifest-path browser/wasm/Cargo.toml --locked
+      - run: cargo fmt --manifest-path browser/wasm/Cargo.toml --check
+      - run: cargo build --release --locked --offline
+      - run: python -m pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Check dashboard coverage and verify both cohorts offline
+        run: |
+          python dashboard/build.py
+          python dashboard/web.py
+      - name: Check frozen browser records with Python
+        run: python browser/check_records.py
+      - name: Exercise the distributed page
+        run: python browser/tests/acceptance.py target/release/chronorule
+      - name: Rebuild and exercise the module from source
+        run: |
+          python browser/build.py
+          python browser/tests/acceptance.py target/release/chronorule
+      - name: Reproduce the agricultural study and compare Rust and browser records
+        run: python research/nass/reproduce.py --native target/release/chronorule --browser

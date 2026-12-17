@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>ChronoRule · Rule registry</title>
+    <!-- cr:head -->
+<meta name="description" content="Resolve the rule history and inspect its dependencies.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Resolve the rule history and inspect its dependencies.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/registry-data.js"></script>
+    <script defer src="assets/registry-engine.js"></script>
+    <script defer src="assets/registry.js"></script>
+    <link rel="stylesheet" href="assets/registry.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html">Replay</a><a href="study.html">Study</a><a href="rules.html">Rules</a><a href="registry.html" aria-current="page">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+    <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Rule registry</h1>
+          <p>Hold the decision date fixed and change what was known.</p>
+        </div>
+        <div class="tools">
+          <button id="reset">Reset</button
+          ><button class="primary" id="save">Export receipt</button>
+        </div>
+      </div>
+      <section class="panel pickers">
+        <label
+          >Case<select id="case">
+            <option value="award">Award · synthetic</option>
+            <option value="atlas">Income groups · World Bank</option>
+          </select></label
+        >
+        <label class="demo"
+          >Decision date<input id="on" type="date" value="2026-02-15"
+        /></label>
+        <label class="demo"
+          >Earlier cut<input id="before" type="date" value="2026-03-02"
+        /></label>
+        <label class="demo"
+          >Later cut<input id="cut" type="date" value="2026-03-03"
+        /></label>
+        <label class="world" hidden>GNI year<select id="year"></select></label>
+        <label class="world" hidden
+          >Show<select id="filter">
+            <option value="different">Disagreements</option>
+            <option value="">All records</option>
+            <option value="match">Agreements</option>
+            <option value="missing">Missing values</option>
+          </select></label
+        >
+        <label class="world" hidden
+          >Economy<select id="economy"></select
+        ></label>
+      </section>
+      <div id="notice" role="status"></div>
+      <div id="view">
+        <div class="metrics panel" aria-live="polite" id="metrics"></div>
+        <div class="duo">
+          <section class="panel">
+            <h2 id="heading">Rule dependencies</h2>
+            <p id="hint"></p>
+            <div id="graph"></div>
+          </section>
+          <section class="panel">
+            <h2 id="history">Retroactive changes</h2>
+            <p id="note"></p>
+            <div id="events"></div>
+          </section>
+        </div>
+        <section class="panel world" hidden>
+          <h2 id="pairtitle">Year-to-year comparison</h2>
+          <p class="footnote" id="pairnote"></p>
+          <div id="corners"></div>
+        </section>
+        <section class="panel">
+          <h2>Evidence</h2>
+          <p id="why"></p>
+          <details open>
+            <summary>Verify independently</summary>
+            <pre id="command"></pre>
+            <div class="tools">
+              <button id="ledger">Save input</button
+              ><button id="policy">Save package</button
+              ><button id="early" class="demo">Earlier receipt</button>
+            </div>
+          </details>
+          <details>
+            <summary>Selected receipt</summary>
+            <pre id="receipt"></pre>
+          </details>
+          <details>
+            <summary>Full package history</summary>
+            <pre id="spec"></pre>
+          </details>
+        </section>
+      </div>
+      <p class="footnote">
+        Replay runs locally. Signature verification is a separate command. The
+        example key is for testing only.
+      </p>
+      <p class="world footnote" hidden>
+        Adapted from World Bank, World Development Indicators, NY.GNP.PCAP.CD
+        and historical income classifications, FY23–27.
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        with
+        <a
+          href="https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+          >additional terms</a
+        >.
+        <a
+          href="https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups"
+          >Source</a
+        >. Independent reconstruction.
+      </p>
+      </main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">Registry · CR-05 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+  </body>
+</html>

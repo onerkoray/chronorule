@@ -1,0 +1,142 @@
+.comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.hero .tools {
+  gap: 20px;
+}
+.small,
+.guide p,
+#problem {
+  font-size: 13px;
+}
+main .panel p {
+  margin-top: 9px;
+}
+#bars {
+  margin: 17px 0;
+  display: grid;
+  gap: 5px;
+}
+#bars button {
+  width: 100%;
+  height: 33px;
+  background: transparent;
+  border: 1px solid transparent;
+  display: grid;
+  grid-template-columns: 44px minmax(16px, 1fr) 38px;
+  padding: 0 9px;
+  gap: 12px;
+  text-align: left;
+  font: 500 13px var(--kd-mono);
+}
+#bars button:is(:hover, [aria-pressed="true"]) {
+  background: var(--active);
+  color: var(--blue);
+  border-color: var(--line);
+}
+.track {
+  display: block;
+  background: var(--kd-line2);
+  border-radius: 4px;
+  height: 8px;
+}
+.track span {
+  display: block;
+  background: var(--blue);
+  height: 100%;
+  border-radius: 4px;
+}
+#bars strong {
+  text-align: right;
+}
+#outcome {
+  font: 600 19px var(--kd-mono);
+  color: var(--blue);
+  max-width: 60%;
+}
+#simulate {
+  margin: 14px 0 10px;
+  align-items: end;
+}
+#simulate label {
+  flex: 1;
+}
+#outcome {
+  margin-bottom: 6px;
+}
+#outcome.bad,
+#problem,
+.bad {
+  color: var(--red);
+}
+#focus .tools {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#focus .tools button {
+  height: 32px;
+  padding: 0 10px;
+}
+#focus .tools button.quiet {
+  color: var(--blue);
+  padding: 0 5px;
+}
+#target {
+  min-height: 40px;
+  margin: 14px 0 5px;
+}
+#check {
+  font-size: 12px;
+}
+#records tr.chosen {
+  background: var(--active);
+}
+.tablebox table {
+  min-width: 660px;
+}
+.tablebox td button {
+  padding: 0 5px;
+}
+.guide p {
+  max-width: 100ch;
+}
+.row {
+  flex-wrap: wrap;
+}
+@media (max-width: 900px) {
+  .comparison {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+@media (max-width: 520px) {
+  #simulate {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  #outcome {
+    max-width: 100%;
+    margin: 0;
+  }
+  .hero .tools {
+    gap: 15px;
+  }
+  .comparison .row {
+    gap: 5px;
+  }
+  #bars button {
+    padding: 0 3px;
+  }
+  #focus .tools button {
+    font-size: 12px;
+    padding: 0 6px;
+  }
+}
+@media (max-width: 940px) {
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

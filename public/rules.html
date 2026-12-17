@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>ChronoRule · Rule lab</title>
+    <!-- cr:head -->
+<meta name="description" content="Write and test typed integer rules with explicit units.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Write and test typed integer rules with explicit units.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/typed-data.js"></script>
+    <script defer src="assets/typed.js"></script>
+    <script defer src="assets/lab.js"></script>
+    <link rel="stylesheet" href="assets/lab.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html">Replay</a><a href="study.html">Study</a><a href="rules.html" aria-current="page">Rules</a><a href="registry.html">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+    <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Rule lab</h1>
+          <p>
+            Write a calculation, replay it at a past date and inspect every
+            step.
+          </p>
+        </div>
+        <div class="tools">
+          <button id="reset">Reset example</button
+          ><button id="run" class="primary">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M5 3L16 10 5 17Z" /></svg
+            >Run rule
+          </button>
+        </div>
+      </div>
+      <noscript>This page requires JavaScript and WebAssembly.</noscript>
+      <section class="panel controls" aria-label="Rule context">
+        <label
+          >Example<select id="case">
+            <option value="crop">US soybeans · 2022</option>
+            <option value="cap">Capped credit</option>
+            <option value="energy">Energy allowance</option>
+            <option value="credit">Service credit</option>
+          </select></label
+        >
+        <label
+          >Decision ID<input
+            id="decision"
+            maxlength="64"
+            spellcheck="false"
+            autocomplete="off"
+        /></label>
+        <label>Effective day<input id="on" type="date" /></label
+        ><label>Knowledge cut<input id="cut" type="date" /></label>
+      </section>
+      <div class="grid work">
+        <section class="panel">
+          <div class="row">
+            <h2>Inputs</h2>
+            <span id="limit" class="small"></span>
+          </div>
+          <div class="tabs">
+            <button class="quiet" aria-pressed="true" id="sourceTab">
+              Rule</button
+            ><button class="quiet" aria-pressed="false" id="csvTab">
+              Ledger CSV
+            </button>
+          </div>
+          <textarea
+            id="program"
+            spellcheck="false"
+            aria-label="Rule program"
+            wrap="off"
+          ></textarea>
+          <textarea
+            id="ledger"
+            spellcheck="false"
+            aria-label="Ledger CSV"
+            wrap="off"
+            hidden
+          ></textarea>
+          <div class="row actions">
+            <label class="upload"
+              >Open file<input
+                type="file"
+                id="import"
+                aria-label="Import active input" /></label
+            ><button id="save" class="quiet">Save rule ↓</button>
+          </div>
+          <p id="hint"></p>
+        </section>
+        <section class="panel" aria-label="Calculation results">
+          <div class="row">
+            <h2>Results</h2>
+            <span id="badge" class="small"></span>
+          </div>
+          <div id="problem" role="status" hidden></div>
+          <div id="evidence">
+            <div id="out" aria-live="polite"></div>
+            <div class="row">
+              <h2>Calculation steps</h2>
+              <span class="small" id="steps"></span>
+            </div>
+            <div id="trace"></div>
+            <div class="row actions">
+              <button id="check">Check receipt</button
+              ><button id="download" class="primary">Receipt JSON ↓</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="panel info">
+        <details>
+          <summary>Rule syntax and units</summary>
+          <p>
+            Start with <code>rule name</code>. Write one instruction per line.
+            Inputs and constants take a name and unit. Constants also take a
+            nonnegative integer. Each step can refer only to previous steps.
+            Finish with <code>emit</code> and one to eight result names. Every
+            step must contribute to an output. All branches run.
+          </p>
+          <p>
+            Use <code>add</code>, <code>sub</code>, <code>min</code> or
+            <code>max</code> on two quantities with the same unit. Write
+            <code>choose_ge out a b yes no</code> to pick yes when a ≥ b. Write
+            <code>mul out a b even</code> to multiply and round. The modes are
+            nearest with even ties, nearest with ties away from zero
+            (<code>away</code>) and <code>floor</code>.
+          </p>
+          <p>
+            Products are defined for
+            <code>kac × dbu_per_ac → kbu</code> (thousand acres × tenths of a
+            bushel per acre, divided by ten), <code>watt × hour → wh</code> and
+            <code>bps</code> applied to <code>credit</code> or
+            <code>count</code> with a divisor of 10,000. Calculations use
+            checked signed 128-bit integers.
+          </p>
+        </details>
+        <details>
+          <summary>Verify independently with Python</summary>
+          <p>
+            Save the rule, ledger and JSON with the suggested filenames in the
+            extracted project folder. Use the command below after a successful
+            run. Verification relies on your trusted inputs. The receipt is
+            unsigned.
+          </p>
+          <pre id="cmd"></pre>
+          <p>
+            Both intervals include their start and exclude their end. The ledger
+            may contain future entries. The receipt only covers information
+            admitted by the selected cut.
+          </p>
+        </details>
+      </section>
+      </main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">Typed rules · CR2 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+    <dialog id="checker">
+      <div class="row">
+        <h2>Check receipt</h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <p>
+        Choose a JSON file to compare with the exact bytes for this rule, ledger
+        and query.
+      </p>
+      <label>Receipt JSON<input id="claim" type="file" accept=".json" /></label>
+      <p id="verdict" role="status"></p>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+ "historical.xlsx":{"url":"https://ddh-openapi.worldbank.org/resources/DR0095334/download","sha256":"a4024eb8052150155034559daf053aabbc16336d8290efeb5629e6eeb6515a60","locator":"World Bank, Thresholds AX:BB rows 5-7 and 21-24, Country Analytical History AK:AO rows 7-224 (codes A)."},
+ "gni":{"url":"https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.CD?date=2021:2025&format=json&per_page=2000","sha256":"4d99d25ba87da1bd6a789a0fc8d64715bbb3b3e75e60324467301c73fea5c821","locator":"World Development Indicators, source 2, lastupdated 2026-11-11. Select by countryiso3code and date."},
+ "o24.pdf":{"url":"https://webfs.oecd.org/oda/DAClists/DAC%20List%20of%20Aid%20Recipients%20-%202024%20flows.pdf","sha256":"9594d4ab4f72da17e60be6c9454a3fa73bed44ede17f0f49154db768f3d02153","locator":"OECD DAC, 2024 flows, page 1 income column headers."},
+ "o2025.pdf":{"url":"https://webfs.oecd.org/oda/DAClists/DAC%20List%20of%20Aid%20Recipients%20-%202025%20flows.pdf","sha256":"4966b5d4a6182fc3bd6253c6d9eb312aded1a3a3b0df0ae989947b315712f72d","locator":"OECD DAC, 2025 flows, page 1 income column headers."}
+}

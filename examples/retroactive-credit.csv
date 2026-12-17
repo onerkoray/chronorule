@@ -1,0 +1,5 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+r1,rate,2026-01-01,,2026-01-01,2026-03-03,1000,bps,synthetic.r1
+r2,rate,2026-01-01,,2026-03-03,,1200,bps,synthetic.r2
+f1,basis,2026-01-15,2026-01-16,2026-01-15,2026-02-10,10000,credit,synthetic.f1
+f2,basis,2026-01-15,2026-01-16,2026-02-10,,12500,credit,synthetic.f2

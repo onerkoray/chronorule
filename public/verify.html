@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>ChronoRule · Verification</title>
+    <!-- cr:head -->
+<meta name="description" content="Replay counterexamples and inspect verification evidence.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Replay counterexamples and inspect verification evidence.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/registry-data.js"></script>
+    <script defer src="assets/registry-engine.js"></script>
+    <script defer src="assets/verification-data.js"></script>
+    <script defer src="assets/proofs-data.js"></script>
+    <script defer src="assets/refinement-data.js"></script>
+    <script defer src="assets/proofs.js"></script>
+    <script defer src="assets/verify.js"></script>
+    <link rel="stylesheet" href="assets/verify.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html">Replay</a><a href="study.html">Study</a><a href="rules.html">Rules</a><a href="registry.html">Registry</a><a href="verify.html" aria-current="page">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+    <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Verification lab</h1>
+          <p>
+            Replay a counterexample, compare policy outputs or inspect a proof.
+          </p>
+        </div>
+        <div class="tools">
+          <button id="download">Save evidence</button
+          ><button class="primary" id="run">Replay baseline</button>
+        </div>
+      </div>
+      <div class="switcher" role="group" aria-label="Evidence type">
+        <button data-screen="mutations" aria-pressed="true">
+          Counterexamples <b>9</b>
+        </button>
+        <button data-screen="models" aria-pressed="false">
+          Model checks <b>19</b>
+        </button>
+        <button data-screen="timing" aria-pressed="false">
+          Benchmarks <b>96</b>
+        </button>
+        <button data-screen="proofs" aria-pressed="false">
+          Lean proofs <b>46</b>
+        </button>
+      </div>
+      <section id="mutations" class="layout">
+        <div class="panel">
+          <h2>Injected faults</h2>
+          <p>Choose a one-line change to Rust.</p>
+          <div id="menu"></div>
+        </div>
+        <div class="panel">
+          <div class="row">
+            <h2 id="caseTitle"></h2>
+            <span id="badge" role="status">Ready</span>
+          </div>
+          <p id="story"></p>
+          <div class="snapshots">
+            <div>
+              <small>Expected behavior</small><strong id="expected"></strong>
+            </div>
+            <div>
+              <small>Altered Rust build</small><strong id="observed"></strong>
+            </div>
+          </div>
+          <div class="codepair">
+            <div id="original"></div>
+            <div id="mutant"></div>
+          </div>
+          <p id="result" aria-live="polite"></p>
+          <p id="detail"></p>
+          <details>
+            <summary>Reproduction input</summary>
+            <pre id="input"></pre>
+          </details>
+          <details>
+            <summary>Baseline output and digest</summary>
+            <pre id="output"></pre>
+          </details>
+        </div>
+      </section>
+      <section id="models" class="panel" hidden>
+        <h2>Integer obligations</h2>
+        <p>
+          Two solvers checked the same model. Each premise set was satisfiable.
+          Adding the negated property made it unsatisfiable. The checks cover
+          the formulas below. Rust is tested separately.
+        </p>
+        <label>Property<select id="formula"></select></label>
+        <div class="snapshots">
+          <div>
+            <small id="z3"></small
+            ><strong>Premises SAT · challenge UNSAT</strong>
+          </div>
+          <div>
+            <small id="cvc"></small
+            ><strong>Premises SAT · challenge UNSAT</strong>
+          </div>
+        </div>
+        <p id="scope"></p>
+        <pre id="source"></pre>
+        <p>
+          These archived results can be recomputed with
+          <code>python verification/formal.py</code>.
+        </p>
+      </section>
+      <section id="proofs" class="panel" hidden>
+        <div class="row">
+          <h2>Decision semantics and refinement</h2>
+          <a id="kit14" href="assets/cr14-proofs.zip" download>Base model · 31 proofs (.zip)</a>
+        </div>
+        <p>Browse 31 model theorems and 15 refinement theorems checked with Lean 4.19.0. This page displays archived results. To rerun both sets, use <code>python proofs/refinement.py --all</code> in the full distribution.</p>
+        <label>Theorem<select id="theorem14"></select></label>
+        <div aria-live="polite">
+          <p id="meaning14"></p>
+          <pre id="statement14"></pre>
+          <div class="snapshots">
+            <div><small>Definition site</small><strong id="loc14"></strong></div>
+            <div><small>Reported axioms</small><strong id="axioms14"></strong></div>
+          </div>
+        </div>
+        <details id="proof14"><summary>Read the proof</summary><pre id="body14"></pre></details>
+        <details id="limits14">
+          <summary>How does the model compare with Rust?</summary>
+          <p id="matches14"></p>
+          <p>The proofs apply to the model. Tests compare selected outputs with Rust and Python. They leave parsing, validation, receipt serialization and error precedence outside the proof.</p>
+        </details>
+      </section>
+      <section id="timing" class="panel" hidden>
+        <h2>One classification, four execution paths</h2>
+        <p>
+          All four returned the same bands on 2,589 cases covering 2,312
+          distinct year and amount pairs. Only the ChronoRule paths generate
+          receipts. The registry also resolves a complete schedule.
+        </p>
+        <label>Execution path<select id="path"></select></label>
+        <div class="snapshots">
+          <div>
+            <small>Median batch mean</small><strong id="median"></strong>
+          </div>
+          <div>
+            <small>Middle 50% of batch means</small><strong id="range"></strong>
+          </div>
+        </div>
+        <div id="bars" role="img"></div>
+        <div class="row">
+          <small>Block 1</small><small>24 blocks · 128 calls per block</small
+          ><small>24</small>
+        </div>
+        <p id="machine"></p>
+        <p>
+          The vertical scale resets for each path. Each bar shows elapsed
+          microseconds per call within one warm batch. Work differs across
+          paths. A single host cannot establish a general speed ranking.
+        </p>
+        <details>
+          <summary>Raw timing records</summary>
+          <pre id="raw"></pre>
+        </details>
+      </section>
+      </main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">Verification · CR-06 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+  </body>
+</html>

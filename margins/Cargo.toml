@@ -1,0 +1,27 @@
+[package]
+name = "chronorule-margins"
+version = "0.8.0-preview.1"
+edition = "2024"
+rust-version = "1.89"
+publish = false
+license = "MIT"
+
+[workspace]
+resolver = "3"
+
+[[bin]]
+name = "crmargin"
+path = "src/main.rs"
+
+[dependencies]
+chronorule-rules = { path = "../rules", features = ["embedded"] }
+serde_json = "1"
+sha2 = "0.10.9"
+
+[profile.release]
+opt-level = "s"
+strip = "symbols"
+lto = true
+codegen-units = 1
+panic = "abort"
+

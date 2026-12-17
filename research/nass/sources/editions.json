@@ -1,0 +1,380 @@
+[
+  {
+    "id": "crop0821",
+    "edition": "2021-08-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0821.txt",
+        "sha256": "2e9c53b1ccb5fef583b58f19881933032507e86021f28c8cf32c836f638468b8",
+        "bytes": 198608
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0821.pdf",
+        "sha256": "71879700f71057ebdaacdc05a918fa6ce8d1e00c9c935c1cde820d61c51448b4",
+        "bytes": 1048324
+      }
+    }
+  },
+  {
+    "id": "crop0822",
+    "edition": "2022-08-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0822.txt",
+        "sha256": "fa4acf92983e517f0f839d2bb0d6399fdb733e471611649566d451c12d477e7a",
+        "bytes": 199930
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0822.pdf",
+        "sha256": "4bace3c391f1df2d3acd334a9f722d65489a7e752d7750950e65c36f51a1de4a",
+        "bytes": 1062802
+      }
+    }
+  },
+  {
+    "id": "crop0823",
+    "edition": "2023-08-11",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0823.txt",
+        "sha256": "bf72758399a7c49c0deb59347f3ac24116fbd78cccda6a5ba21720f0619dc852",
+        "bytes": 211748
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0823.pdf",
+        "sha256": "d612e6575cdd9a0ec605317f45866ccf9262ddb24d551770430dd573319e3d40",
+        "bytes": 2084942
+      }
+    }
+  },
+  {
+    "id": "crop0824",
+    "edition": "2024-08-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0824.txt",
+        "sha256": "0e0c3f6858583e9f8ef1b44ec78be7b87de801368db741dc8758f6dbbd903f26",
+        "bytes": 227552
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0824.pdf",
+        "sha256": "bad1f4ed49247b3b5f4c88dafe3512e57047d217e3c59d89611c4d5579990b4e",
+        "bytes": 1336070
+      }
+    }
+  },
+  {
+    "id": "crop0921",
+    "edition": "2021-09-10",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0921.txt",
+        "sha256": "6d778d22817dc5a7cc2407a43d37b498772e1dffbad41c45c212a94f4f2e8ece",
+        "bytes": 193304
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0921.pdf",
+        "sha256": "1c3ccf454b342584ac09fbb5e9909a70ae3f388245ff0976ae061e7b0e62ec99",
+        "bytes": 1193645
+      }
+    }
+  },
+  {
+    "id": "crop0922",
+    "edition": "2022-09-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0922.txt",
+        "sha256": "e77205b42d06c9f84a9be41e7e5e3ff31cd4d46f708b28479164b7929bbbc216",
+        "bytes": 196360
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0922.pdf",
+        "sha256": "1466487d269d6af567e60a01593f373bcbc6b6a3c3addeeaf8a19604466616d7",
+        "bytes": 1086008
+      }
+    }
+  },
+  {
+    "id": "crop0923",
+    "edition": "2023-09-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0923.txt",
+        "sha256": "f2e0bb974fb02cb4d51105d8c8fb4ef8bf63b7b747c1c279c305c0c0b635a1bb",
+        "bytes": 199206
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0923.pdf",
+        "sha256": "461d50ed9365d671a5c1c0e62ceed603bcbb98d39fe3deb13552b3338c925b61",
+        "bytes": 2025086
+      }
+    }
+  },
+  {
+    "id": "crop0924",
+    "edition": "2024-09-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop0924.txt",
+        "sha256": "c0dba193b9b1dd0288928f2ed116190f7334907ae253034ebb47d49a66034e37",
+        "bytes": 192018
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop0924.pdf",
+        "sha256": "e9039e1caa0f558d0e8bb0be788499ab89a4bd917fb5bba4c83c7670b4740961",
+        "bytes": 1262110
+      }
+    }
+  },
+  {
+    "id": "crop1021",
+    "edition": "2021-10-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1021.txt",
+        "sha256": "e4473dd21dda1aba4d8b6bdb8f915c749d51ce66ffa8a10d3556438f7899bba8",
+        "bytes": 202123
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1021.pdf",
+        "sha256": "cb175e520133a1ce54ccbe4a7a7b307d2410c0290ce82f64128d5af5c1b6b0c5",
+        "bytes": 1345082
+      }
+    }
+  },
+  {
+    "id": "crop1022",
+    "edition": "2022-10-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1022.txt",
+        "sha256": "6d0d1565035793685e18911049b2be84b5d7c0551096c10ef19393b314dde4a5",
+        "bytes": 189800
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1022.pdf",
+        "sha256": "0ac0f8d67ce173789285ae49804fc70278f377fc24b0d6ac2908626548e6166e",
+        "bytes": 1268382
+      }
+    }
+  },
+  {
+    "id": "crop1023",
+    "edition": "2023-10-12",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1023.txt",
+        "sha256": "63fee60aa802c7512218b26e6648e73c0ebe885ebf21b3fadc051f97429441ab",
+        "bytes": 186847
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1023.pdf",
+        "sha256": "fae86c27dfa3cf02c1c0d30763e3dd82f7deaad4fab6798aa80c66d401b850b7",
+        "bytes": 2049014
+      }
+    }
+  },
+  {
+    "id": "crop1024",
+    "edition": "2024-10-11",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1024.txt",
+        "sha256": "0514d33622391db48e16b52f61fc1c7e28025a4c6a697754c5ebddc69541a721",
+        "bytes": 189088
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1024.pdf",
+        "sha256": "4b51197217b21ff92572b74b075d7a4082a1472d7661fdd81f4fe7a7f1878ba0",
+        "bytes": 1352772
+      }
+    }
+  },
+  {
+    "id": "crop1121",
+    "edition": "2021-11-09",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1121.txt",
+        "sha256": "2f704eea1f90ee2ea22cdedda92d4be319e57e38f974ecaf28c25ed39a77c2e3",
+        "bytes": 169214
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1121.pdf",
+        "sha256": "382a0f937d4e39b0c15d994775c99ca78c90882eacfc28263282ace3c75dd640",
+        "bytes": 1032934
+      }
+    }
+  },
+  {
+    "id": "crop1122",
+    "edition": "2022-11-09",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1122.txt",
+        "sha256": "c32e9bd3fd81e5a3631ed980993afd7e07a4d3867e996eff5892ad4fcbd23211",
+        "bytes": 170003
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1122.pdf",
+        "sha256": "0928b0d0f3d863051014dd83da2cb79ba9ec3272f62ee5910a929ea22b407ecb",
+        "bytes": 1246756
+      }
+    }
+  },
+  {
+    "id": "crop1123",
+    "edition": "2023-11-09",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1123.txt",
+        "sha256": "1132e5a861ffcfae35d8aaf7c711af01578d9ea8dc696c911d04bdf8919a4f2f",
+        "bytes": 168650
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1123.pdf",
+        "sha256": "4082dd66b224e4a01875bad5f3a26bbb2978efd6fe6606ef43b6aa714087c276",
+        "bytes": 1914104
+      }
+    }
+  },
+  {
+    "id": "crop1124",
+    "edition": "2024-11-08",
+    "date_basis": "release",
+    "title": "Crop Production",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/crop1124.txt",
+        "sha256": "3cbff7d8836d24a683245ff9bce4cb2cb070f8f2c6cf4ccc94328f4df3b502f8",
+        "bytes": 167444
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/crop1124.pdf",
+        "sha256": "00c361007891f9aa0dbaff7be8836e42caa8774aeb7362a90a6f9decf2cfb875",
+        "bytes": 1187395
+      }
+    }
+  },
+  {
+    "id": "cropan22",
+    "edition": "2022-01-12",
+    "date_basis": "approval",
+    "title": "Crop Production 2021 Summary",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/cropan22.txt",
+        "sha256": "581ab69261db6bd1b47be0112d774742f0ef5ca25a5d51f63c7a7f909176dd1b",
+        "bytes": 507928
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/cropan22.pdf",
+        "sha256": "e54c9e6270e4c527e5496c4925111a3ea898d33009b99cf7c69cc978d2bbf080",
+        "bytes": 2243895
+      }
+    }
+  },
+  {
+    "id": "cropan23",
+    "edition": "2023-01-12",
+    "date_basis": "approval",
+    "title": "Crop Production 2022 Summary",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/cropan23.txt",
+        "sha256": "f9845b85a4d13fdbee0aeaf1477a049fe7b6f3c6a822c610168d2cf38b23376d",
+        "bytes": 504548
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/cropan23.pdf",
+        "sha256": "5474c2819dbc4ccf87c61550bada9840b28b5f906b6b513ac72433fc33fc5e80",
+        "bytes": 2102430
+      }
+    }
+  },
+  {
+    "id": "cropan24",
+    "edition": "2024-01-12",
+    "date_basis": "approval",
+    "title": "Crop Production 2023 Summary",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/cropan24.txt",
+        "sha256": "2b9ec957ea496e7b363b531af43d8fbbb7b8167f252dad405590c74cd377ab11",
+        "bytes": 515870
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/cropan24.pdf",
+        "sha256": "159d93ae48a198221f0a7d47a5f40a4fd19c8506eab3a13322af2af197d587f1",
+        "bytes": 2333203
+      }
+    }
+  },
+  {
+    "id": "cropan25",
+    "edition": "2025-01-10",
+    "date_basis": "approval",
+    "title": "Crop Production 2024 Summary",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/cropan25.txt",
+        "sha256": "d0f902548f924e6c14b56ff0f485174dffe643a46d0c95c710395e46a39b6f41",
+        "bytes": 519491
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/cropan25.pdf",
+        "sha256": "0e3add3bc4c95c8ea5061d8e1e75d166e5d9a4a73dcf9204784be6697e94c0c9",
+        "bytes": 2358486
+      }
+    }
+  },
+  {
+    "id": "cropan26",
+    "edition": "2026-01-12",
+    "date_basis": "approval",
+    "title": "Crop Production 2025 Summary",
+    "files": {
+      "txt": {
+        "url": "https://release.nass.usda.gov/reports/cropan26.txt",
+        "sha256": "7397b5df753c883ec394afa2ea3eeef65352fc35ed805bf7879b479f297bc717",
+        "bytes": 512389
+      },
+      "pdf": {
+        "url": "https://release.nass.usda.gov/reports/cropan26.pdf",
+        "sha256": "16a04c3eedbf789140bb942cdc7f6da6cc821063d25fda03ac9e2fb7f2612155",
+        "bytes": 2360045
+      }
+    }
+  }
+]

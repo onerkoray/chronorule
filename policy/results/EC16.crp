@@ -1,0 +1,16 @@
+registry EC16 levy
+edition original 2016-05-25 ec16
+node levy r1200 2016-05-31 2016-06-01
+rule computation
+input base count
+const rate bps 1200
+mul amount base rate even
+emit amount
+end
+node levy r1400 2016-06-01 2016-06-03
+rule computation
+input base count
+const rate bps 1400
+mul amount base rate even
+emit amount
+end

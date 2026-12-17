@@ -1,0 +1,82 @@
+ChronoRule 0.7.0-preview.1 · 16 December 2026
+Linux x86-64. No observed native Windows or macOS run.
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+v24.24.0
+Selected records from python sdk/reproduce.py --all
+PASS shared site kit and 6 offline pages
+PASS archived queries, Python witness replay, four output streams, timing design and site payload
+PASS requested Phase 6 checks
+test frozen_receipt_and_tampering ... ok
+test append_changes_identity_not_history ... ok
+test batch_preserves_slots_and_duplicates ... ok
+test many_readers_are_isolated ... ok
+test large_schedule_and_open_end ... ok
+test exhaustive_calendar_parity ... ok
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.15s
+PASS Rust, Python, Node examples
+PASS Python / native 3018 cases, limits, tampering, shared worker and disposal
+PASS TypeScript / Wasm 3018 cases, limits, tampering, row isolation and disposal
+PASS 158.0.8127.0 six offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads
+PASS requested Phase 7 checks
+Regression runs and independently staged registry build
+ PASS offline file page, no remote requests or console errors observed
+ PASS requested study checks
+ PASS 413 cases, 23 rejections, 2a7437f5a87b5daa6caec2726bad0ff1199fa037b3ae0f35f6e3fa0771c7b7c4
+ PASS requested Phase 4 checks
+ PASS Rust parity 3018 and exact claim verification
+ PASS offline Wasm 3018 cases, two views at seven widths, exports and invalidation
+ PASS requested Phase 5 checks
+ PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+ PASS requested Phase 6 checks
+ PASS offline Wasm 3018 cases, two views at seven widths, exports and invalidation
+ PASS requested Phase 5 checks
+Identical SDK Wasm from two checkout paths on the same Linux host
+SHA-256 cb78b9c7713bd22592ea838b28d1d50d302609a0fc7e292b9d59a76da0d26aad
+Local paired timing summary
+{
+  "original": {
+    "process_medians_us": [
+      1508.4565,
+      1677.6892,
+      1825.6979,
+      1180.8235,
+      1038.7416
+    ],
+    "median_us": 1508.4565
+  },
+  "prepared": {
+    "process_medians_us": [
+      419.5697,
+      515.3344,
+      469.0811,
+      422.0639,
+      417.0145
+    ],
+    "median_us": 422.0639
+  },
+  "batch": {
+    "process_medians_us": [
+      526.9314,
+      508.453,
+      525.1335,
+      373.0133,
+      304.2085
+    ],
+    "median_us": 508.453
+  },
+  "initialization": {
+    "process_medians_us": [
+      29255.191,
+      21584.128,
+      31778.754,
+      26479.438,
+      9520.544
+    ],
+    "median_us": 26479.438
+  },
+  "paired_ratios": {
+    "prepared": 3.256,
+    "batch": 3.3
+  }
+}

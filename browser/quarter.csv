@@ -1,0 +1,9 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+r1,rate,2026-01-01,,2026-01-01,2026-02-08,1000,bps,policy.initial
+r2,rate,2026-01-01,,2026-02-08,2026-03-07,900,bps,policy.revised
+r3,rate,2026-01-01,,2026-03-07,2026-04-02,1100,bps,policy.review
+r4,rate,2026-01-01,,2026-04-02,,1200,bps,policy.final
+f1,basis,2026-01-15,2026-01-16,2026-01-15,2026-01-28,10000,credit,usage.initial
+f2,basis,2026-01-15,2026-01-16,2026-01-28,2026-02-20,11400,credit,usage.correction
+f3,basis,2026-01-15,2026-01-16,2026-02-20,2026-03-20,13000,credit,usage.adjusted
+f4,basis,2026-01-15,2026-01-16,2026-03-20,,12500,credit,usage.final

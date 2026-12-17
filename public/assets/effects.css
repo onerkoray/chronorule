@@ -1,0 +1,193 @@
+.filters10,
+.cols {
+  display: grid;
+  gap: 18px;
+}
+.filters10 {
+  grid-template-columns: 1.1fr 1fr 0.8fr 1.55fr;
+  padding: 18px 23px;
+  margin-bottom: 13px;
+}
+.cols {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.info,
+.small,
+.note10,
+.panel p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.info {
+  margin-bottom: 16px;
+}
+#previewValue {
+  color: var(--blue);
+}
+#check.good {
+  color: var(--green);
+}
+#check.bad {
+  color: var(--red);
+}
+#results .panel p {
+  margin-top: 9px;
+}
+.cols .panel {
+  display: flex;
+  flex-direction: column;
+}
+.row,
+.tools {
+  flex-wrap: wrap;
+}
+.row {
+  row-gap: 7px;
+}
+.cols button {
+  height: 30px;
+  padding: 0 10px;
+}
+.totals b {
+  overflow-wrap: anywhere;
+  font-size: clamp(18px, 2vw, 24px);
+}
+#chart,
+#factors {
+  margin: 15px 0;
+  flex: 1;
+}
+#factors label,
+.contribution {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--line);
+}
+#factors label {
+  cursor: pointer;
+}
+#factors input {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  accent-color: var(--blue);
+}
+#factors label span,
+.contribution span {
+  overflow-wrap: anywhere;
+}
+#factors label strong {
+  margin-left: auto;
+  text-align: right;
+  font: 500 13px var(--kd-mono);
+  overflow-wrap: anywhere;
+}
+.contribution {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 0.8fr;
+  gap: 9px;
+}
+.track10 {
+  position: relative;
+  height: 22px;
+  background: linear-gradient(
+    to right,
+    transparent calc(50% - 0.5px),
+    var(--muted) calc(50% - 0.5px),
+    var(--muted) calc(50% + 0.5px),
+    transparent calc(50% + 0.5px)
+  );
+}
+.track10 i {
+  position: absolute;
+  top: 5px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--blue);
+}
+.track10 i.neg {
+  background: var(--amber);
+}
+.contribution strong {
+  font: 550 13px var(--kd-mono);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.note10 strong {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.tablebox table {
+  min-width: 520px;
+}
+.tablebox td button {
+  padding: 3px 8px;
+  height: auto;
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.tablebox {
+  max-height: 440px;
+}
+th {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+}
+#records td:not(:first-child) {
+  font-family: var(--kd-mono);
+  min-width: 110px;
+  max-width: 180px;
+  overflow-wrap: anywhere;
+}
+.guide code,
+.info span,
+#minimal {
+  overflow-wrap: anywhere;
+}
+#raw {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 350px;
+  height: auto;
+  padding: 16px;
+  margin-top: 10px;
+}
+@media (max-width: 940px) {
+  .cols {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .filters10 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 510px) {
+  .filters10 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .contribution {
+    grid-template-columns: 1fr 0.85fr 0.9fr;
+  }
+  .contribution strong,
+  #factors label strong {
+    font-size: 12px;
+  }
+  .totals div {
+    min-width: 0;
+  }
+  #factors label span {
+    min-width: 64px;
+  }
+}

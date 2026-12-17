@@ -1,0 +1,16 @@
+registry ZA18 levy
+edition original 2018-02-21 za18
+node levy r1400 2018-03-31 2018-04-01
+rule computation
+input base count
+const rate bps 1400
+mul amount base rate even
+emit amount
+end
+node levy r1500 2018-04-01 2018-04-03
+rule computation
+input base count
+const rate bps 1500
+mul amount base rate even
+emit amount
+end

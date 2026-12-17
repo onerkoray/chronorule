@@ -1,0 +1,151 @@
+.kicker {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.25px;
+  margin-bottom: 7px;
+}
+.controls {
+  display: grid;
+  grid-template-columns: 1.15fr 0.7fr 1fr 1.55fr;
+  gap: 18px;
+  padding: 17px 23px;
+  margin-bottom: 14px;
+}
+.examples {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.examples button {
+  height: 30px;
+  font-size: 12px;
+  border-radius: 20px;
+  padding: 0 13px;
+}
+.examples button[aria-pressed="true"] {
+  background: var(--active);
+  color: var(--blue);
+  border-color: var(--blue);
+}
+.studyGrid {
+  grid-template-columns: 1.35fr 1fr;
+}
+.figures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 18px 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+  gap: 12px;
+}
+.figures > div + div {
+  border-left: 1px solid var(--line);
+  padding-left: 22px;
+}
+.figures strong {
+  display: block;
+  letter-spacing: -1px;
+  font-size: 31px;
+  font-weight: 660;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.figures #replayed {
+  color: var(--blue);
+}
+#finding {
+  font-size: 13px;
+  background: var(--shade);
+  padding: 10px 14px;
+  border-radius: 7px;
+  color: var(--ink);
+  margin: 12px 0;
+}
+#comparison {
+  overflow: auto;
+}
+#comparison :is(th, td) {
+  padding: 6px 8px;
+  text-align: right;
+  font-size: 12px;
+}
+#comparison :is(th, td):first-child {
+  text-align: left;
+  padding-left: 0;
+  color: var(--muted);
+}
+#comparison th {
+  background: transparent;
+}
+#comparison tbody tr:last-child td {
+  border: 0;
+}
+#effects {
+  margin: 20px 0;
+}
+#effects .row {
+  font-size: 13px;
+  font-weight: 520;
+  margin-top: 15px;
+}
+.net {
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+.trail td:nth-child(n + 3),
+.trail th:nth-child(n + 3) {
+  text-align: right;
+}
+.trail tr.former {
+  background: var(--shade);
+}
+#output > section:last-child p {
+  margin: 12px 0;
+  max-width: 92ch;
+}
+@media (max-width: 960px) {
+  .controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .studyGrid {
+    grid-template-columns: 1.15fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .studyGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .controls {
+    gap: 12px;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+  .controls label:nth-child(n + 3) {
+    grid-column: 1/-1;
+  }
+  .examples button {
+    padding: 0 10px;
+    font-size: 11px;
+  }
+  .figures strong {
+    font-size: 26px;
+  }
+  .figures > div + div {
+    padding-left: 10px;
+  }
+  .figures {
+    font-size: 12px;
+  }
+  #comparison :is(th, td) {
+    font-size: 11px;
+    padding: 5px;
+  }
+  .row {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "command": [
+    "cargo",
+    "test",
+    "--release",
+    "--offline",
+    "--locked",
+    "-p",
+    "chronorule-asof",
+    "--lib",
+    "comparison::paired_timings",
+    "--",
+    "--exact",
+    "--ignored",
+    "--nocapture",
+    "--test-threads=1"
+  ],
+  "platform": "Linux",
+  "machine": "x86_64",
+  "kernel": "6.18.64",
+  "cpu_count": 9,
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+  "lock": "e0006b32ad9134342c962e4164a1bd70df93a30edfc02e51a63ff83ff0e93aa3",
+  "sources": {
+    "comparison.rs": "68b0f821d6a9e7e908e9d9e66cd8cce7c702682933ba592176c879e27138e5c6",
+    "lib.rs": "4146ada50b1e5198af57cffc308d0cc61eec790664863428b0a00fed373b85d3"
+  }
+}

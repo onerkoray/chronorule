@@ -1,0 +1,10 @@
+Linux x86_64 Chromium 158.0.8127.0 Python 3.12.16
+PASS WebAssembly 191949 bytes, zero imports 2d292b8e4cc94db2b3d0225cb16b3fb71182b5c42c99298dfef6059b479d95a0
+PASS expected 80 outputs 86c34cdf819a9216da6eeb9135f82143e36ff55fca22b4a6694189a234ca704c
+PASS history 96 outputs 8138ea7d6e6f82c2eca6f202c66822b12d34f0eacb3095b0804ced3f0fdafc3a
+PASS 20 native comparisons, 15 matching and 15 modified claims
+PASS 1,024 rows, 2,049 states, one-row excess rejected
+PASS authorized earlier snapshot, closure redaction and receipt digest
+PASS replay, attribution, gaps, overflow, date rejection, file import, CSV, keyboard, theme and responsive layout
+PASS all four downloaded JSON artifacts verified independently by Python and checked in the page
+PASS offline file page, no remote requests or console errors observed

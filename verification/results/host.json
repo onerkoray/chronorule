@@ -1,0 +1,14 @@
+{
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "os": "linux",
+  "arch": "x64",
+  "release": "6.18.64",
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "logical_cpus": 9,
+  "parallelism": 9,
+  "protocol_sha256": "b0fc4efb424b071e6ec4c920242b5aafa0eed530bbb23a6c82084af4dec37cdc",
+  "lock_sha256": "0bc8c50ee3cc4a97da1a3b5ebf2652f7ce78c56420e4f3e0c3feb12ad66ce36f",
+  "script_sha256": "54ebc83df89cc30fb659a44528639917dd9c21b0fd893607eb609341fb1f17cd",
+  "input_sha256": "4744a066fa0172e908ae7588106f4be42761a50dbdc45ef1254715a6b74ce6e4"
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>ChronoRule · Revision dashboard</title>
+<!-- cr:head -->
+<meta name="description" content="Explore which decisions change when records and rules are revised.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Explore which decisions change when records and rules are revised.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/dashboard.css">
+<script defer src="assets/coalition-engine.js"></script>
+<script defer src="assets/coalition-api.js"></script>
+<script defer src="assets/coalition-data.js"></script>
+<script defer src="assets/policy-data.js"></script>
+<script defer src="assets/independent.js"></script>
+<script defer src="assets/dashboard-data.js"></script>
+<script defer src="assets/dashboard.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Dashboard</a><a href="replay.html">Replay</a><a href="study.html">Study</a><a href="rules.html">Rules</a><a href="registry.html">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Local data</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+<main id="main" class="wrap">
+<div class="hero"><div><h1>Revision dashboard</h1><p>Explore how new information and rule changes affect earlier decisions.</p></div>
+<div class="tools"><button id="share"><span data-i="link"></span>Copy view</button><button class="primary" id="csv"><span data-i="down"></span>Export CSV</button></div></div>
+<noscript>Enable JavaScript to explore this local archive.</noscript>
+<div class="controls">
+<div id="tabs" class="toggle" role="group" aria-label="Study">
+<button data-study="research">All research</button><button data-study="atlas">Income bands</button><button data-study="nass">Crop estimates</button><button data-study="policy">Tax scenarios</button></div>
+<div class="query"><div class="search"><span data-i="search"></span><input type="search" id="search" placeholder="Search comparisons" maxlength="80" aria-label="Search comparisons"></div>
+<select id="year" aria-label="Ending year"></select><button id="reset" title="Reset dashboard" aria-label="Reset dashboard"><span data-i="reset"></span></button></div>
+</div>
+<div id="note" role="status" hidden></div>
+<div class="stats" id="stats"></div>
+<div class="charts">
+<section class="panel" id="timePanel"><div class="row"><h2>Comparisons by year</h2><div id="units" class="toggle" role="group" aria-label="Chart scale"><button data-unit="count">Count</button><button data-unit="share">Share</button></div></div>
+<div id="legend"></div>
+<div id="bars" role="group" aria-label="Filter by ending year"></div>
+<p id="barHint" class="hint"></p></section>
+<section class="panel" id="mix"><div class="row"><h2>Revision outcomes</h2><button id="aboutOutcomes" class="plain" aria-label="Explain outcomes"><span data-i="help"></span></button></div>
+<div class="split"><button class="ring" id="ring" aria-label="Clear outcome filter"><svg viewBox="0 0 120 120" aria-hidden="true" id="arcs"></svg><span id="center"></span></button>
+<div id="classes" role="group" aria-label="Filter by outcome"></div></div>
+<p class="hint" id="finding"></p></section>
+</div>
+<div class="work">
+<section class="panel records">
+<div class="row title"><h2>Comparison explorer <span id="count16"></span></h2><div class="tools">
+<button id="interact" aria-pressed="false"><span data-i="filter"></span>Interactions</button>
+<select aria-label="Sort results" id="sort"><option value="latest">Latest first</option><option value="old">Earliest first</option><option value="key">Decision A–Z</option><option value="factors">Most factors</option></select></div></div>
+<div id="auditbar">
+<button class="plain" id="audit">Verify filtered rows</button>
+<progress id="progress" hidden></progress>
+<span id="auditresult" role="status"></span>
+<button class="plain" id="saveaudit" hidden>Save report</button></div>
+<div class="scroller"><table aria-label="Comparison results"><thead><tr><th>Decision</th><th>Period</th><th>Outcome</th><th>Factors</th></tr></thead><tbody id="entries"></tbody></table></div>
+<p id="nothing" hidden>No comparisons match. <button class="plain" id="clear">Clear filters</button></p>
+<div id="pager" class="row"><span id="range"></span><div class="tools"><button id="prev" aria-label="Previous page"><span data-i="left"></span></button><span id="page"></span><button id="next" aria-label="Next page"><span data-i="right"></span></button></div></div>
+</section>
+<aside class="panel" id="details" aria-label="Selected comparison">
+<div class="row"><h2>Decision details</h2><button class="plain" id="pin"><span data-i="pin"></span>Pin</button></div>
+<div id="selected16"></div><div id="checked" role="status"></div>
+<div class="actions"><a id="openEffects" class="pick">Inspect effects <span data-i="right"></span></a><button id="proof" aria-label="Save verified certificate" title="Save verified certificate" disabled><span data-i="down"></span></button></div>
+<div id="pinned" hidden></div></aside>
+</div>
+<section id="guide" class="panel"><h2>Methods and sources</h2>
+<details><summary>How to read a comparison</summary><p>A comparison holds two endpoints, A and B. Each combines an effective date and a knowledge date. ChronoRule tests every combination of the changed facts and rules, so three factors give eight combinations. Use the checkboxes in Decision details to switch individual factors from A to B. The displayed shares always allocate the complete change. An interaction means that at least one joint contribution beyond individual effects is nonzero.</p>
+<p><b>Changed</b> means A and B differ. <b>Offset</b> means they agree but a mixed calculation differs. <b>Constant</b> means every tested combination gives the same output. A constant output can still involve new inputs.</p><a href="replay.html#methods">Explore the two clocks →</a></details>
+<details><summary>What each dataset measures</summary><p><b>Income bands.</b> World Bank Atlas GNI and historical thresholds. Each pair advances the effective year while holding the data snapshot at 16 December 2026. These are reconstructed bands using one vintage. The World Bank WDI snapshot supplies the economy names and codes. In CSV exports the bands run from 1 (low) through 4 (high). <a href="margins.html">Examine thresholds →</a></p>
+<p><b>Crop estimates.</b> USDA NASS corn and soybean releases. The output is the published estimate minus the reconstruction from displayed area and yield, in thousand bushels. The reference year stays fixed. The chart uses the later publication year. <a href="study.html">Study the editions →</a></p>
+<p><b>Tax scenarios.</b> Six countries, 16 comparisons and two illustrative bases. The fixed base is 10,000 units. The joint scenario raises it to 12,000. These simulations include a withdrawn proposal and controls. They do not measure actual tax payments. <a href="effects.html#policy">Review official sources →</a></p>
+<p>Research counts exclude the tax scenarios. All totals count comparisons or combinations. Values in different units are never added. The year chart keeps other years and groups visible for context. The outcome ring shows all outcomes within the selected year and group. A series can contribute several comparisons. Frequencies describe this sample alone.</p></details>
+<details><summary>Verification and reproducibility</summary><p>Opening a row recomputes its certificate in Rust/WebAssembly and verifies the result in JavaScript against the selected query. The certificate digest must match the archive. This cannot authenticate the underlying history. Charts use the packaged index. Verify filtered rows checks every matching certificate, including those on other pages. The JSON report lists the expected digests and the verification result per row. <a href="verify.html#proofs">Read the 46 theorems →</a></p><p>Use <code>python dashboard/build.py</code> in the extracted repository to check the index. Copy view preserves filters, the selected record and a pin in the URL fragment. It excludes temporary factor switches. A local link works on the same machine. You can also paste its fragment after another copy of this page.</p></details>
+</section>
+</main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">Revision dashboard · CR-16 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+<dialog id="compare" aria-label="Pinned comparison"><div class="row"><h2>Compare decisions</h2><button class="plain" id="close" aria-label="Close comparison"><span data-i="x"></span></button></div><div id="matrix"></div></dialog>
+<dialog id="linkbox" aria-label="Copy current view"><h2>Copy view</h2><p>Copy the address below. Local file addresses refer to this device.</p><input aria-label="View address" readonly id="address"><button id="done">Done</button></dialog>
+</body></html>

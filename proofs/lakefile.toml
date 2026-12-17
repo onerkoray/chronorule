@@ -1,0 +1,6 @@
+name = "chronorule_proofs"
+version = "0.14.0"
+defaultTargets = ["ChronoRule"]
+
+[[lean_lib]]
+name = "ChronoRule"

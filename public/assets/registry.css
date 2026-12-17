@@ -1,0 +1,160 @@
+.pickers,
+.duo,
+.metrics {
+  display: grid;
+  gap: 20px;
+}
+.pickers {
+  grid-template-columns: 1.45fr repeat(3, 1fr);
+}
+.duo {
+  grid-template-columns: 1fr 1fr;
+}
+.metrics {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+.metrics div {
+  padding-left: 24px;
+  border-left: 1px solid var(--line);
+}
+.metrics div:first-child {
+  padding-left: 0;
+  border: 0;
+}
+.metrics b {
+  display: block;
+  font-size: 30px;
+  letter-spacing: -1px;
+  margin: 5px 0;
+  font-weight: 650;
+}
+.metrics div:last-child b {
+  color: var(--blue);
+}
+.metrics small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.duo p,
+#why,
+.footnote {
+  margin: 6px 0 16px;
+  font-size: 13px;
+}
+#notice:not(:empty) {
+  color: var(--red);
+  margin-bottom: 20px;
+}
+.step,
+.event {
+  font-size: 13px;
+  position: relative;
+  padding: 13px 16px;
+  margin-top: 10px;
+  background: var(--shade);
+  border-radius: 9px;
+  display: grid;
+  gap: 4px;
+}
+.step {
+  margin: 12px 0 0 20px;
+}
+.step:before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 22px;
+  width: 9px;
+  height: 9px;
+  background: var(--teal);
+  border-radius: 50%;
+}
+.step + .step:after {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: -55px;
+  height: 70px;
+  border-left: 1px solid var(--line);
+}
+.step span,
+.event span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.event {
+  background: transparent;
+  border: 1px solid var(--line);
+}
+.event.focus {
+  background: var(--active);
+  border-color: var(--blue);
+}
+.event.focus strong {
+  color: var(--blue);
+}
+details {
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-weight: 600;
+}
+.tools {
+  flex-wrap: wrap;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 900px) {
+  .pickers {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metrics b {
+    font-size: 23px;
+  }
+}
+@media (max-width: 720px) {
+  .duo {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .metrics div {
+    padding-left: 12px;
+  }
+  .metrics b {
+    font-size: 18px;
+  }
+}
+@media (max-width: 510px) {
+  .pickers,
+  .metrics {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .metrics div {
+    padding: 0;
+    border: 0;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+  }
+  .metrics small {
+    grid-column: 1/-1;
+  }
+  .metrics b {
+    margin: 0;
+  }
+  .metrics {
+    gap: 14px;
+  }
+}
+#corners {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  gap: 10px;
+}

@@ -1,0 +1,42 @@
+ChronoRule 0.3.0-preview.1 · CR-AGR-01 · Linux x86_64
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+pdftotext version 25.03.0
+python research/nass/reproduce.py --originals CACHE --native CLI --browser
++ extract.py
+PASS 21 editions, 42 files, 1810 pairs of table rows, 11625 matched cell tokens
++ tests/independent.py
+PASS independent SQLite observations 1889
+PASS independent SQLite estimates 1695
+PASS independent SQLite transitions 1444
+PASS independent SQLite composition 54
++ tests/robustness.py
+test_aggregate_and_scale (__main__.TestStudy.test_aggregate_and_scale) ... ok
+test_exhaustive_change_accounting (__main__.TestStudy.test_exhaustive_change_accounting) ... ok
+test_identical_operands (__main__.TestStudy.test_identical_operands) ... ok
+test_missing_denominators (__main__.TestStudy.test_missing_denominators) ... ok
+test_nearest_even (__main__.TestStudy.test_nearest_even) ... ok
+test_no_imputation (__main__.TestStudy.test_no_imputation) ... ok
+test_order_and_duplicate (__main__.TestStudy.test_order_and_duplicate) ... ok
+test_sign (__main__.TestStudy.test_sign) ... ok
+test_tamper (__main__.TestStudy.test_tamper) ... ok
+test_transient_and_constant (__main__.TestStudy.test_transient_and_constant) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.204s
+
+OK
++ audit.py
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS 10 artifacts
+PASS 3 artifacts
+PASS Rust CLI and Python 251 series d6bdbb5cba00ab90080898120a414468967aec5246877ec3724737bb665ab693
++ tests/browser.py
+Chromium 158.0.8127.0 offline
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS browser Wasm vs Python, every series, all adjacent diffs and truncated-prefix replays d6bdbb5cba00ab90080898120a414468967aec5246877ec3724737bb665ab693
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+VERIFIED soybeans.2022.united_states
+PASS UI, 5 widths, real source cases, download and altered published total rejection
+PASS no external request or console error observed
+PASS requested study checks

@@ -1,0 +1,33 @@
+import ChronoRule
+
+#print axioms ChronoRule.transform_length
+#print axioms ChronoRule.reconstruct_top
+#print axioms ChronoRule.reconstruct_any
+#print axioms ChronoRule.reconstruct_base
+#print axioms ChronoRule.support_bound
+#print axioms ChronoRule.efficiency
+#print axioms ChronoRule.scale840
+#print axioms ChronoRule.bounded_efficiency
+#print axioms ChronoRule.sound
+#print axioms ChronoRule.complete
+#print axioms ChronoRule.deterministic
+#print axioms ChronoRule.product_before_scale
+#print axioms ChronoRule.checked_range
+#print axioms ChronoRule.result_in_range
+#print axioms ChronoRule.context_equivalent
+#print axioms ChronoRule.no_future_effect
+#print axioms ChronoRule.halfOpen
+#print axioms ChronoRule.mask_preserves
+#print axioms ChronoRule.mask_idempotent
+#print axioms ChronoRule.closure_hidden
+#print axioms ChronoRule.future_invisible
+#print axioms ChronoRule.view_append_future
+#print axioms ChronoRule.select_append_future
+#print axioms ChronoRule.projected_candidates
+#print axioms ChronoRule.select_view
+#print axioms ChronoRule.disjoint_unique
+#print axioms ChronoRule.selection_exact
+#print axioms ChronoRule.selection_perm
+#print axioms ChronoRule.latest_maximal
+#print axioms ChronoRule.replay_future
+#print axioms ChronoRule.no_fallback

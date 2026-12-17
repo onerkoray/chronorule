@@ -1,0 +1,40 @@
+ChronoRule 0.5.0-preview.1 · observed checks · 2026-12-16
+Linux x86_64. No native Windows or macOS run is claimed.
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+
+Source audit with openpyxl 3.1.5 and pdftotext 25.03.0
+Verified observations.csv 1090
+Verified thresholds.csv 5
+Verified oecd.csv 2
+
+Selected output from python registry/reproduce.py --native --browser --signatures
+Historical groups {'match': 956, 'missing_gni': 108, 'different': 21, 'missing_group': 5} comparable 977
+Adjacent pairs 781 {'stable': 741, 'income': 22, 'offset': 18} crossed replays 1562
+Reference 3018 cases including 23 rejections
+PASS signed replay, strict extension and signing round trip, five negative checks
+test history_exact_partition ... ok
+test bad_edges_and_unstable_revisions ... ok
+test graph_with_shared_ancestor ... ok
+test cut_and_valid_edges ... ok
+test modified_claim_and_external_injection ... ok
+test future_editions_and_input_closures_are_hidden ... ok
+test backfill_withdrawal_and_prospective_only ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+PASS Rust parity 3018 and exact claim verification
+Chromium 158.0.8127.0 Wasm SHA-256 2beabccd74cab5bef52fefca9013bb8e6d28dfd27a53eb6d9a8515ccacea98dd
+PASS offline Wasm 3018 cases, two views at seven widths, exports and invalidation
+PASS requested Phase 5 checks
+
+The 3,018 comparisons include 400 calendar probes, a shared ancestor graph,
+two future-fact cases, 23 expected rejections, 982 WDI inputs, 45 threshold probes,
+1,562 crossed observations and three full schedule reports.
+A passing comparison means byte equality on success or the expected rejection code.
+The seven Rust tests and signature checks are separate.
+
+Selected output from python rules/reproduce.py --native --browser
+PASS 413 cases, 23 rejections, 2a7437f5a87b5daa6caec2726bad0ff1199fa037b3ae0f35f6e3fa0771c7b7c4
+PASS browser conformance 413 cases
+PASS typed browser vs Python, every serialized series, prefix replays, version mismatch 1e18780df79df9feb886decac5f0841cdb2075c25ca1ce957d2c12f0063470ee
+PASS requested Phase 4 checks

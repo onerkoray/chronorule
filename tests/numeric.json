@@ -1,0 +1,16 @@
+{
+  "count": 65536,
+  "cases": {
+    "compare.mixed_overflow": 4120,
+    "compare.negative_input": 3446,
+    "compare.ok": 8333,
+    "compare.overflow": 485,
+    "evaluate.negative_input": 5894,
+    "evaluate.ok": 12465,
+    "evaluate.overflow": 6217,
+    "round.invalid_divisor": 4135,
+    "round.ok": 20441
+  },
+  "input_sha256": "02b833842f530de50ec44578c8b1d907a2f4d4b691b5705d0467c39c53a2325f",
+  "answers_sha256": "d6c0b6afec2ad690f2360953619eff750febb7693017f6472f4dd59595def712"
+}

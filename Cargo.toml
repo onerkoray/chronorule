@@ -1,0 +1,21 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0-alpha.3"
+edition = "2024"
+license = "MIT"
+rust-version = "1.89"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.dependencies]
+chronorule-core = { path = "crates/core" }
+chronorule-asof = { path = "crates/asof" }
+chronorule-receipt = { path = "crates/receipt" }
+serde_json = "1"
+sha2 = "0.10.9"
+asof-contract = "=0.4.0"

@@ -1,0 +1,32 @@
+registry diamond sum
+edition A 2026-01-01 test
+node sum v1 2026-01-01 -
+use right b total
+use left a total
+rule sum
+input left count
+input right count
+add result left right
+emit result
+end
+node b v1 2026-01-01 -
+use base_value base quantity
+rule b
+input base_value count
+const two count 2
+add total base_value two
+emit total
+end
+node a v1 2026-01-01 -
+use base_value base quantity
+rule a
+input base_value count
+const one count 1
+add total base_value one
+emit total
+end
+node base v1 2026-01-01 -
+rule base
+input quantity count
+emit quantity
+end

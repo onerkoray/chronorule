@@ -1,0 +1,35 @@
+{
+  "boundary_errors": {
+    "no_edition": 65,
+    "no_rule": 58
+  },
+  "countries": 6,
+  "country_days": 10,
+  "decreases": 5,
+  "implemented": 12,
+  "increases": 7,
+  "probes": {
+    "boundary": 210,
+    "fixed": 16,
+    "invariance": 2,
+    "joint": 16,
+    "residue": 2960,
+    "sensitivity": 8
+  },
+  "records": 3212,
+  "requests_sha256": "97abcfa7cce10b54bf0d51dac7116264f6f7dbf1dcca7d001515f210c79173ca",
+  "responses_sha256": "203d1abf62248747c3d18de85158677d7eb6ca131c63c68f54a0b9efcbae189a",
+  "reversals_under_joint": [
+    "CA06.implemented",
+    "EC17.implemented",
+    "DE20S.implemented"
+  ],
+  "sources": {
+    "events.csv": "4c70456a17dacc0e7877374625ea30c6452ed2a67750955bb7fdee30fdb24228",
+    "landmarks.csv": "2ac52355f14c2289de12c967ca3bc013902894b91302af749e9caab4e73a895a",
+    "register.json": "de9990aed5e9ee08d37a188870d76ef6a806a99eb9a60df5a34e50b6f21f19a1"
+  },
+  "zero_under_joint": [
+    "CA08.implemented"
+  ]
+}

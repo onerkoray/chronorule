@@ -1,0 +1,80 @@
+{
+  "early_rate": {
+    "detected": 27,
+    "first": {
+      "baseline": "700",
+      "cut": "2006-05-02",
+      "detected": 1,
+      "event": "CA06",
+      "fault": "early_rate",
+      "observed": "600",
+      "on": "2006-06-30"
+    },
+    "probes": 210
+  },
+  "future_leak": {
+    "detected": 6,
+    "first": {
+      "baseline": "1550",
+      "cut": "2025-03-12",
+      "detected": 1,
+      "event": "ZA25",
+      "fault": "future_leak",
+      "observed": "1500",
+      "on": "2025-05-01"
+    },
+    "probes": 30
+  },
+  "late_rate": {
+    "detected": 27,
+    "first": {
+      "baseline": "600",
+      "cut": "2006-05-02",
+      "detected": 1,
+      "event": "CA06",
+      "fault": "late_rate",
+      "observed": "700",
+      "on": "2006-07-01"
+    },
+    "probes": 210
+  },
+  "late_withdrawal": {
+    "detected": 2,
+    "first": {
+      "baseline": "1500",
+      "cut": "2025-04-24",
+      "detected": 1,
+      "event": "ZA25",
+      "fault": "late_withdrawal",
+      "observed": "1550",
+      "on": "2025-05-01"
+    },
+    "probes": 30
+  },
+  "stale_plan": {
+    "detected": 4,
+    "first": {
+      "baseline": "1500",
+      "cut": "2025-04-24",
+      "detected": 1,
+      "event": "ZA25",
+      "fault": "stale_plan",
+      "observed": "1550",
+      "on": "2025-05-01"
+    },
+    "probes": 30
+  },
+  "strict_admission": {
+    "detected": 65,
+    "first": {
+      "baseline": "no_rule",
+      "cut": "2006-05-02",
+      "detected": 1,
+      "event": "CA06",
+      "fault": "strict_admission",
+      "observed": "no_edition",
+      "on": "2006-06-29"
+    },
+    "probes": 210
+  }
+}

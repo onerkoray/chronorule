@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>ChronoRule · Crop production study</title>
+    <!-- cr:head -->
+<meta name="description" content="Compare historical crop production estimates and their revisions.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Compare historical crop production estimates and their revisions.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/bundle.js"></script>
+    <script defer src="assets/engine.js"></script>
+    <script defer src="assets/editions.js"></script>
+    <script defer src="assets/typed-data.js"></script>
+    <script defer src="assets/typed.js"></script>
+    <script defer src="assets/study.js"></script>
+    <link rel="stylesheet" href="assets/study.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html">Replay</a><a href="study.html" aria-current="page">Study</a><a href="rules.html">Rules</a><a href="registry.html">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+    <main id="main" class="wrap">
+      <div class="hero">
+        <div>
+          <div class="kicker">FIELD STUDY 01 &nbsp; / &nbsp; USDA–NASS</div>
+          <h1>Crop production revisions</h1>
+          <p>
+            Compare published production with a replay of harvested area ×
+            displayed yield.
+          </p>
+        </div>
+        <div class="tools" style="flex-wrap: wrap">
+          <select
+            id="format"
+            aria-label="Series file format"
+            style="width: auto"
+          >
+            <option value="2">Typed v2</option>
+            <option value="1">Legacy v1</option></select
+          ><button id="verify">Check file</button
+          ><button class="primary" id="download">Export series ↓</button>
+        </div>
+      </div>
+      <noscript
+        >JavaScript and WebAssembly are required. Offline analysis is also
+        available through Python.</noscript
+      >
+      <section class="panel controls" aria-label="Study filters">
+        <label
+          >Crop<select id="crop">
+            <option value="corn">Corn for grain</option>
+            <option value="soybeans">Soybeans for beans</option>
+          </select></label
+        >
+        <label
+          >Crop year<select id="year">
+            <option>2021</option>
+            <option>2022</option>
+            <option>2023</option>
+            <option>2024</option>
+          </select></label
+        >
+        <label>Geography<select id="place"></select></label
+        ><label>Edition pair<select id="pair"></select></label>
+      </section>
+      <div class="examples">
+        <span>Explore</span
+        ><button data-case="soybeans.2022.united_states" data-index="5">
+          Opposite directions</button
+        ><button data-case="soybeans.2024.united_states" data-index="1">
+          Same inputs</button
+        ><button data-case="soybeans.2024.new_york" data-index="4">
+          Temporary change
+        </button>
+      </div>
+      <div class="notice" id="problem" role="alert" hidden></div>
+      <div id="output" hidden>
+        <div class="grid studyGrid">
+          <section class="panel">
+            <div class="row">
+              <h2>Change in production</h2>
+              <span class="small">Thousand bushels</span>
+            </div>
+            <div class="figures">
+              <div>Published by USDA<strong id="reported"></strong></div>
+              <div>Replayed product<strong id="replayed"></strong></div>
+            </div>
+            <p id="finding" role="status"></p>
+            <div id="comparison"></div>
+          </section>
+          <section class="panel">
+            <div class="row">
+              <h2>Reconciliation</h2>
+              <span class="small">Absolute scale</span>
+            </div>
+            <div id="effects"></div>
+            <div class="row net">
+              <strong>Published change</strong><strong id="net"></strong>
+            </div>
+          </section>
+        </div>
+        <section class="panel trail">
+          <div class="row">
+            <h2>Edition history</h2>
+            <button class="quiet" id="saveTable">Table CSV ↓</button>
+          </div>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Edition date</th>
+                  <th>Stage</th>
+                  <th>Area (1,000 ac)</th>
+                  <th>Yield (bu/ac)</th>
+                  <th>Published</th>
+                  <th>Replayed</th>
+                  <th>Replay − published</th>
+                  <th>Source</th>
+                </tr>
+              </thead>
+              <tbody id="timeline"></tbody>
+            </table>
+          </div>
+          <p class="footnote">
+            Select a date to compare with the preceding edition. Production is
+            in thousand bushels. Source links open the publisher’s PDF online.
+            All calculations run offline.
+          </p>
+        </section>
+        <section class="panel">
+          <h2>What the comparison measures</h2>
+          <p>
+            Each series tracks one crop year through successive editions. Four
+            monthly forecasts precede the first annual estimate. Later summaries
+            can revise earlier years. Dates refer to publication or annual
+            approval. The source files are archived copies and may have been
+            updated.
+          </p>
+          <p>
+            The Rust engine rounds the product of published area and yield to
+            the nearest thousand bushels with ties to even. Reconciliation
+            separates yield and area changes, their interaction and the change
+            in the remainder between published and replayed production. This
+            allocation depends on the earlier edition. The remainder alone
+            cannot establish its cause.
+          </p>
+          <details>
+            <summary>Coverage and independent checks</summary>
+            <p>
+              USDA National Agricultural Statistics Service, Crop Production,
+              August–November 2021–2024 and annual summaries issued January
+              2022–2026. The complete panel has 243 state series and 8 national
+              series. Incomplete series and pooled areas remain in the research
+              files. A matched product checks the displayed arithmetic only. All
+              three implementations use a common specification.
+            </p>
+            <p>
+              Save the full series as <code>claim.json</code> in the extracted
+              repository. Check it independently from the project root with
+              Python 3.11 or newer.
+            </p>
+            <p>
+              Typed v2 records preserve agricultural units and the published
+              amount. Select Legacy v1 for earlier files. The format selector
+              affects checking and export only.
+            </p>
+            <pre id="cmd"></pre>
+            <p>
+              Use the study protocol, source register and exclusion tables in
+              <code>research/nass/</code> to inspect the sample. The application
+              checks consistency with its bundled data. It does not authenticate
+              the publisher.
+            </p>
+          </details>
+        </section>
+      </div>
+      </main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">USDA-NASS · CR-AGR-01 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+    <dialog id="checker">
+      <div class="row">
+        <h2>Check a series</h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <p id="expected"></p>
+      <label
+        >Full series JSON<input type="file" accept=".json" id="claim"
+      /></label>
+      <p role="status" id="verdict"></p>
+      <p class="small">
+        The file must match the selected series byte for byte. Use the Python
+        command under coverage for an independent check.
+      </p>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>ChronoRule · Decision replay</title>
+    <!-- cr:head -->
+<meta name="description" content="Reconstruct a decision from a ledger at two knowledge dates.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Reconstruct a decision from a ledger at two knowledge dates.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/bundle.js"></script>
+    <script defer src="assets/engine.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html" aria-current="page">Replay</a><a href="study.html">Study</a><a href="rules.html">Rules</a><a href="registry.html">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+    <main id="main" class="wrap">
+      <nav class="localtabs" aria-label="Replay views">
+        <a href="#replay" aria-current="page">Replay</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#methods">Methods</a>
+      </nav>
+      <div class="hero">
+        <div>
+          <h1 id="heading">Decision replay</h1>
+          <p id="intro">
+            Track how a past decision changes as new information arrives.
+          </p>
+        </div>
+        <div class="tools">
+          <button id="openEditor">
+            <span data-icon="folder"></span> Open ledger
+          </button>
+          <button class="primary" id="export">
+            <span data-icon="down"></span> Export
+          </button>
+        </div>
+      </div>
+      <div id="failure" class="notice" role="alert" hidden></div>
+      <noscript
+        >JavaScript and WebAssembly are required. The Python checker works
+        independently.</noscript
+      >
+      <section id="filters" class="panel filters" aria-label="Replay controls">
+        <label
+          >Ledger<select id="example">
+            <option value="quarter">Service credit · 90 days</option>
+            <option value="retroactive-credit">Retroactive credit</option>
+            <option value="unchanged-result">Unchanged result</option>
+            <option value="rule-only">Rule change only</option>
+            <option value="mixed-overflow">Mixed overflow</option>
+            <option value="local" hidden>Local ledger</option>
+          </select></label
+        >
+        <label
+          >Effective day<input type="date" id="effective" required
+        /></label>
+        <label>Earlier cut<input type="date" id="early" required /></label>
+        <label>Later cut<input type="date" id="late" required /></label>
+        <button
+          class="icon"
+          id="reset"
+          title="Reset dates"
+          aria-label="Reset dates"
+          data-icon="reset"
+        ></button>
+      </section>
+      <section id="replay" hidden>
+        <div class="grid">
+          <section class="panel chartPanel">
+            <div class="row">
+              <h2>Credit history</h2>
+              <span class="small" id="count"></span>
+            </div>
+            <div id="headline" class="numberline"></div>
+            <div
+              id="chart"
+              aria-label="Step chart of credits by knowledge date"
+            ></div>
+            <p class="small" style="overflow-wrap: anywhere" id="offset"></p>
+            <div class="inspector">
+              <button
+                id="previous"
+                class="icon"
+                aria-label="Previous state"
+                data-icon="left"
+              ></button>
+              <div id="selected" aria-live="polite"></div>
+              <button
+                id="next"
+                class="icon"
+                aria-label="Next state"
+                data-icon="right"
+              ></button>
+            </div>
+          </section>
+          <section class="panel breakdown">
+            <div class="row">
+              <h2>Revision breakdown</h2>
+              <button
+                class="icon help"
+                aria-label="About attribution"
+                title="About attribution"
+                data-icon="info"
+                id="help"
+              ></button>
+            </div>
+            <div id="total" class="numberline"></div>
+            <div id="terms"></div>
+            <button id="explain" class="textlink">
+              Inspect calculation <span data-icon="right"></span>
+            </button>
+          </section>
+        </div>
+        <section class="panel trail">
+          <div class="row">
+            <h2>Decision history</h2>
+            <div class="tools">
+              <button class="quiet" id="editSource">View source</button
+              ><button class="quiet" id="csv">
+                <span data-icon="down"></span> CSV
+              </button>
+            </div>
+          </div>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Known from</th>
+                  <th>Revision</th>
+                  <th>Rule</th>
+                  <th>Rate</th>
+                  <th>Fact</th>
+                  <th>Basis</th>
+                  <th>Credit</th>
+                  <th>Change</th>
+                </tr>
+              </thead>
+              <tbody id="changes"></tbody>
+            </table>
+          </div>
+          <p class="footnote">
+            Select a row to inspect its state. The first row shows the start of
+            the window. Each row applies until the next change.
+          </p>
+        </section>
+      </section>
+      <section id="evidence" hidden>
+        <div class="grid evidenceGrid">
+          <section class="panel">
+            <div class="row">
+              <h2>Calculation record</h2>
+              <button class="quiet" id="save">
+                <span data-icon="down"></span> JSON
+              </button>
+            </div>
+            <label
+              >Expected artifact<select id="kind">
+                <option value="diff">Revision comparison</option>
+                <option value="early">Earlier receipt</option>
+                <option value="late">Later receipt</option>
+                <option value="history">Decision history</option>
+              </select></label
+            >
+            <div id="context"></div>
+            <details>
+              <summary>Inspect JSON</summary>
+              <pre id="json"></pre>
+            </details>
+          </section>
+          <section class="panel">
+            <h2>Verify a local file</h2>
+            <p>
+              Choose a saved JSON file for the selected artifact. Rust
+              reconstructs the expected bytes from this ledger and the dates
+              above.
+            </p>
+            <label class="pick"
+              >Select file<input
+                id="claim"
+                type="file"
+                accept=".json,application/json"
+            /></label>
+            <div id="verdict" role="status"></div>
+            <p class="small">
+              Matching bytes confirm consistency with your inputs. Establish the
+              origin of the ledger separately.
+            </p>
+          </section>
+        </div>
+        <section class="panel">
+          <h2>Independent verification</h2>
+          <p>
+            From the extracted project folder, use Python 3.11+ to check the
+            same artifact independently of Rust. Save the JSON as
+            <code>claim.json</code> in that folder. For a local ledger, also
+            save the source as <code>ledger.csv</code>.
+          </p>
+          <pre id="command"></pre>
+          <button id="copy">Copy command</button>
+        </section>
+      </section>
+      <section id="methods" hidden>
+        <div class="grid evidenceGrid">
+          <section class="panel">
+            <h2>Two clocks, one decision</h2>
+            <p>
+              The <strong>effective day</strong> is the day the service was
+              provided. Each <strong>knowledge cut</strong> tells us which
+              versions the ledger had recorded by then. Both intervals include
+              their start and exclude their end.
+            </p>
+            <h3>How to read the chart</h3>
+            <p>
+              Each step shows the credit after a rule or usage revision. The
+              horizontal scale uses calendar days. Gaps indicate unavailable
+              values. Large amounts are plotted on a relative scale. The table
+              preserves exact integers.
+            </p>
+            <h3>Try a cancellation</h3>
+            <p>
+              Load the unchanged-result example. A usage correction lowers the
+              credit for 21 days. A new rate restores the original total.
+            </p>
+            <button id="teach">
+              Replay this example <span data-icon="right"></span>
+            </button>
+          </section>
+          <section class="panel">
+            <h2>Revision arithmetic</h2>
+            <p>
+              The engine multiplies the basis by the rate in basis points,
+              divides by 10,000 and rounds to the nearest integer with even
+              ties. A product outside signed 128-bit range is rejected.
+            </p>
+            <p>
+              Let A be the earlier total and D the later total. B uses the
+              earlier rule with the later fact. C uses the later rule with the
+              earlier fact.
+            </p>
+            <dl>
+              <dt>Rule effect</dt>
+              <dd>C − A</dd>
+              <dt>Fact effect</dt>
+              <dd>B − A</dd>
+              <dt>Interaction</dt>
+              <dd>D − C − B + A</dd>
+              <dt>Net change</dt>
+              <dd>D − A</dd>
+            </dl>
+            <p>
+              The mixed cells are hypothetical. The baseline affects the
+              allocation. Rounding can contribute to the interaction. The
+              amounts do not establish causation.
+            </p>
+          </section>
+        </div>
+        <section class="panel">
+          <h2>Scope and reproducibility</h2>
+          <p>
+            The Replay examples are synthetic. Study uses published agricultural
+            statistics. One ledger represents one decision. This preview uses
+            the service-credit/1 profile and CR1 records. The Rust module has no
+            host imports. This page makes no API requests and uses no analytics
+            or persistent storage. User files remain in the current tab unless
+            explicitly downloaded.
+          </p>
+          <p>
+            The research notes, Python verification tools, frozen inputs and
+            reproduction instructions are in the complete project archive.
+            SHA-256 identifies bytes. The artifacts carry no digital signature.
+          </p>
+          <p><strong>WebAssembly SHA-256</strong></p>
+          <code id="wasmHash"></code>
+        </section>
+      </section>
+      </main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow"><span id="scope">Synthetic ledger</span> · CR1 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+    <dialog id="editor">
+      <div class="row">
+        <h2>Open a ledger</h2>
+        <button class="icon close" data-icon="x" aria-label="Close"></button>
+      </div>
+      <p>
+        Load a local CSV or edit the rows below. Changes stay in memory. Use a
+        separate ledger for each decision.
+      </p>
+      <div class="editrow">
+        <label
+          >Decision ID<input
+            id="decision"
+            maxlength="64"
+            autocomplete="off"
+            spellcheck="false" /></label
+        ><label
+          >Local CSV<input type="file" id="file" accept=".csv,text/csv"
+        /></label>
+      </div>
+      <label
+        >Ledger rows<textarea
+          id="raw"
+          rows="10"
+          wrap="off"
+          spellcheck="false"
+          autocapitalize="off"
+        ></textarea>
+      </label>
+      <p class="small">
+        Use the exact header above and ISO dates. Maximum 1,024 rows. Rates use
+        bps, basis values use credit. Blank end dates are open.
+      </p>
+      <div class="notice" id="editError" hidden role="alert"></div>
+      <div class="tools">
+        <button id="sourceExport">Save full CSV</button
+        ><button id="apply" class="primary">Use this ledger</button>
+      </div>
+    </dialog>
+    <dialog id="detail">
+      <div class="row">
+        <h2>Inspect calculation</h2>
+        <button class="icon close" data-icon="x" aria-label="Close"></button>
+      </div>
+      <div id="matrix"></div>
+      <button id="seeProof" class="primary">
+        Open evidence <span data-icon="right"></span>
+      </button>
+    </dialog>
+    <dialog id="downloads">
+      <div class="row">
+        <h2>Export records</h2>
+        <button class="icon close" data-icon="x" aria-label="Close"></button>
+      </div>
+      <p>
+        JSON preserves canonical CR1 bytes. Each snapshot includes records
+        admitted through its cut and hides later closures. The entire input also
+        contains any future rows. Open untrusted CSV files as plain text.
+      </p>
+      <div id="files"></div>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,171 @@
++ rustc --version
+rustc 1.100.1 (20ddd0171 2026-11-25)
++ cargo --version
+cargo 1.100.1 (3acc79c0c 2026-11-05)
++ python --version
+Python 3.12.16
++ python demo.py
+mixed-overflow
+  earlier 0  later 17014118346046923173168730371588411  delta 17014118346046923173168730371588411
+  Attribution unavailable because one mixed product exceeds i128.
+retroactive-credit
+  earlier 1000  later 1500  delta 500
+  rule 200  fact 250  interaction 50
+rule-only
+  earlier 1000  later 1200  delta 200
+  rule 200  fact 0  interaction 0
+unchanged-result
+  earlier 1000  later 1000  delta 0
+  rule 250  fact -200  interaction -50
+  Same total, different rule and fact versions.
+VERIFIED 8 receipts and 4 explanations against the supplied examples
++ python rfc/check.py
+retroactive-credit history [1000, 1250, 1500] terms [200, 250, 50] delta 500
+unchanged-result history [1000, 800, 1000] terms [250, -200, -50] delta 0
+PASS
++ python scripts/inventory.py
+PASS locked dependency inventory 35
++ cargo fmt --all --check
++ cargo test --workspace --locked --offline
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.230
+   Compiling autocfg v1.5.1
+   Compiling version_check v0.9.5
+   Compiling zmij v1.0.23
+   Compiling memchr v2.8.4
+   Compiling clap_lex v1.1.2
+   Compiling heck v0.5.0
+   Compiling itoa v1.0.19
+   Compiling generic-array v0.14.7
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling strsim v0.11.1
+   Compiling anstyle v1.0.15
+   Compiling typenum v1.20.1
+   Compiling num-traits v0.2.19
+   Compiling ryu v1.0.23
+   Compiling clap_builder v4.6.10
+   Compiling chronorule-core v0.1.0-alpha.1 (<project>/crates/core)
+   Compiling cpufeatures v0.2.17
+   Compiling csv-core v0.1.13
+   Compiling cfg-if v1.0.5
+   Compiling syn v3.0.10
+   Compiling chrono v0.4.45
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling csv v1.4.0
+   Compiling serde_derive v1.0.230
+   Compiling clap_derive v4.6.9
+   Compiling clap v4.6.10
+   Compiling asof-contract v0.4.0
+   Compiling chronorule-asof v0.1.0-alpha.1 (<project>/crates/asof)
+   Compiling chronorule-receipt v0.1.0-alpha.1 (<project>/crates/receipt)
+   Compiling chronorule-cli v0.1.0-alpha.1 (<project>/crates/cli)
+    Finished `test` profile [unoptimized] target(s) in 12.55s
+     Running unittests src/lib.rs (<target>/debug/build/chronorule-asof/3a443beb3c70ac3c/out/chronorule_asof-3a443beb3c70ac3c)
+
+running 4 tests
+test tests::invalid_dates ... ok
+test tests::value_grammar ... ok
+test tests::overlap_rejected ... ok
+test tests::future_closure_is_hidden ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (<target>/debug/build/chronorule-cli/e24ff334ebd94e8c/out/chronorule-e24ff334ebd94e8c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<target>/debug/build/chronorule-core/0ce19fba5cc8bbbb/out/chronorule_core-0ce19fba5cc8bbbb)
+
+running 6 tests
+test tests::fail_closed ... ok
+test tests::half_even ... ok
+test tests::extremes ... ok
+test tests::invalid_divisors ... ok
+test tests::cancellation ... ok
+test tests::small_rational_grid ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<target>/debug/build/chronorule-receipt/977abc29a1113492/out/chronorule_receipt-977abc29a1113492)
+
+running 3 tests
+test tests::canonical_receipt_matches_reference ... ok
+test tests::same_graph_different_envelope ... ok
+test tests::canonical_explanation_matches_reference ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests chronorule_asof
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests chronorule_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests chronorule_receipt
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ cargo build --workspace --locked --offline --release
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling version_check v0.9.5
+   Compiling serde_core v1.0.230
+   Compiling autocfg v1.5.1
+   Compiling typenum v1.20.1
+   Compiling memchr v2.8.4
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.230
+   Compiling anstyle v1.0.15
+   Compiling clap_lex v1.1.2
+   Compiling strsim v0.11.1
+   Compiling generic-array v0.14.7
+   Compiling heck v0.5.0
+   Compiling num-traits v0.2.19
+   Compiling serde_json v1.0.157
+   Compiling itoa v1.0.19
+   Compiling clap_builder v4.6.10
+   Compiling csv-core v0.1.13
+   Compiling ryu v1.0.23
+   Compiling cpufeatures v0.2.17
+   Compiling syn v3.0.10
+   Compiling cfg-if v1.0.5
+   Compiling chronorule-core v0.1.0-alpha.1 (<project>/crates/core)
+   Compiling chrono v0.4.45
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling csv v1.4.0
+   Compiling serde_derive v1.0.230
+   Compiling clap_derive v4.6.9
+   Compiling clap v4.6.10
+   Compiling asof-contract v0.4.0
+   Compiling chronorule-asof v0.1.0-alpha.1 (<project>/crates/asof)
+   Compiling chronorule-receipt v0.1.0-alpha.1 (<project>/crates/receipt)
+   Compiling chronorule-cli v0.1.0-alpha.1 (<project>/crates/cli)
+    Finished `release` profile [optimized] target(s) in 21.20s
++ python tests/conformance.py <target>/release/chronorule
+PASS 80 fixed cases, digest 87da74bad4c7c999c0ee55a53160c15b90f7ee8f5f9cadee1d2d5ca411efa7cf
+PASS 8 canonical receipts and both verifiers
+PASS 5 comparisons and 5 forged explanations per verifier, including unchanged totals
+PASS append invariance, closure redaction, 20 input permutations and stable computation ID
+PASS 22 mutations per verifier, trusted context, output protection and limits
+PASS 128 reproducible arithmetic probes against fractions.Fraction
+CONFORMANCE PASS

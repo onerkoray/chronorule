@@ -1,0 +1,2 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+basis1,basis,2026-01-01,,2026-01-01,,10000,credit,synthetic.basis1

@@ -1,0 +1,48 @@
+name: Joint counterfactuals and independent verification
+on: [push, pull_request, workflow_dispatch]
+env:
+  PYTHONUTF8: "1"
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - run: python coalitions/reproduce.py
+  compare:
+    needs: archive
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: cargo fetch --locked --manifest-path coalitions/Cargo.toml
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+      - run: python coalitions/tests/conformance.py
+      - run: python coalitions/reproduce.py --native --export local-run
+      - run: python coalitions/check.py --stream local-run/queries.jsonl local-run/claims.jsonl
+      - run: node coalitions/tests/wasm.mjs
+      - if: runner.os == 'Linux'
+        run: |
+          rustup target add wasm32-unknown-unknown
+          python coalitions/build.py
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          python coalitions/tests/web.py
+      - run: git diff --exit-code

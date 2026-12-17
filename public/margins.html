@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>ChronoRule · Decision margins</title>
+<!-- cr:head -->
+<meta name="description" content="Find the smallest change in income that would move an economy into another band.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Find the smallest change in income that would move an economy into another band.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/batch.css">
+<script defer src="assets/registry-data.js"></script><script defer src="assets/batch-engine.js"></script><link rel="stylesheet" href="assets/margins.css">
+<script defer src="assets/margin-data.js"></script><script defer src="assets/margins.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html">Replay</a><a href="study.html">Study</a><a href="rules.html">Rules</a><a href="registry.html">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html" aria-current="page">Margins</a><a href="effects.html">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+<main id="main" class="wrap">
+<div class="hero"><div><h1>Decision margins</h1><p>How much would Atlas GNI per person have to change to cross an income threshold?</p></div>
+<div class="tools"><a href="batch.html">Batch replay</a><button id="savePanel" class="primary">Export CSV</button></div></div>
+<div id="problem" role="alert" hidden></div>
+<div class="panel batchControls">
+<label>GNI year<select id="year"><option value="">All years · 2021–25</option></select></label>
+<label>Income change allowed<select id="budget"></select></label>
+<label>Economy code<input type="search" id="code" maxlength="3" placeholder="All economies"></label>
+<label>Table view<select id="scope"><option value="">All records</option><option value="near">Can change band</option><option value="different">Historical differences</option><option value="missing">Missing income</option></select></label>
+</div>
+<div class="panel totals" aria-live="polite">
+<div><span>Observed incomes</span><b id="coverage">—</b></div>
+<div><span>Can change band</span><b id="sensitive">—</b></div>
+<div><span>Share of observed</span><b id="share">—</b></div>
+<div><span>Can reach recorded band</span><b id="reconciled">—</b></div>
+</div>
+<div class="comparison">
+<section class="panel"><div class="row"><h2>Threshold sensitivity</h2><span class="small">Economy-years</span></div>
+<p class="small">Count within each budget. Choose a bar to change the limit.</p><div id="bars"></div>
+<p id="coverageNote" class="small"></p></section>
+<section class="panel" id="focus"><div class="row"><h2 id="picked">Selected decision</h2><span class="small" id="check" role="status"></span></div>
+<p id="interval"></p>
+<div id="editor">
+<div class="row" id="simulate"><label>Test income in US$<input id="trial" type="number" min="0" max="200000" step="1"></label><output id="outcome" for="trial" aria-live="polite"></output></div>
+<div class="tools" id="witnesses"><button id="below"></button><button id="reset">Observed</button><button id="above"></button></div>
+<p class="small" id="target"></p><div class="tools"><button class="quiet" id="query">Save query</button><button class="quiet" id="claim">Save certificate</button></div>
+</div></section></div>
+<section class="panel"><div class="row"><h2>Income records</h2><span id="size" class="small"></span></div>
+<p class="small">Select a code to inspect its boundaries. Records are ordered by relative distance. The table view and CSV export use the same filter.</p>
+<div class="tablebox"><table><thead><tr><th>Code</th><th>Year</th><th>GNI (US$)</th><th>Recorded</th><th>Replay</th><th>Nearest edit</th><th>Distance</th><th>Within limit</th></tr></thead><tbody id="records"></tbody></table></div>
+<div class="row"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></section>
+<section class="panel guide"><h2>Reading the results</h2>
+<p>Totals use the year and economy filters. The last figure counts how many historical disagreements can reach the recorded band within the selected budget. Both directions are allowed. L, LM, UM and H denote low, lower-middle, upper-middle and high income. Each year uses its own thresholds. All observed values come from one later data snapshot.</p>
+<p>The stable range includes both endpoints. A button below the test amount moves one dollar beyond a boundary. A dash indicates that the domain ends first. Changes affect only the local example. Saved files describe the original input. The browser checks the selected decision and boundary points with WebAssembly. The independent Python verifier checks the entire interval.</p>
+<p>The allowed change is a scenario, not a probability or evidence of an actual revision. Adapted from World Bank, WDI NY.GNP.PCAP.CD and historical income classifications FY23–27. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> with <a href="https://www.worldbank.org/ext/en/legal/terms-conditions/datasets">additional terms</a>. <a href="registry.html">Source study</a></p>
+</section></main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">Decision margins · CR-09 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+</body></html>

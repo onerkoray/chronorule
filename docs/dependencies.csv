@@ -1,0 +1,36 @@
+package,version,declared_license,registry_sha256,source
+anstyle,1.0.15,MIT OR Apache-2.0,6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7,https://crates.io/crates/anstyle/1.0.15
+asof-contract,0.4.0,Apache-2.0,d4ba30be0cde661091eb829ebf5317faaf934cf0e2862280f0f17c361b2ded68,https://crates.io/crates/asof-contract/0.4.0
+autocfg,1.5.1,Apache-2.0 OR MIT,f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53,https://crates.io/crates/autocfg/1.5.1
+block-buffer,0.10.4,MIT OR Apache-2.0,3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71,https://crates.io/crates/block-buffer/0.10.4
+cfg-if,1.0.5,MIT OR Apache-2.0,4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600,https://crates.io/crates/cfg-if/1.0.5
+chrono,0.4.45,MIT OR Apache-2.0,1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327,https://crates.io/crates/chrono/0.4.45
+clap,4.6.10,MIT OR Apache-2.0,50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3,https://crates.io/crates/clap/4.6.10
+clap_builder,4.6.10,MIT OR Apache-2.0,a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590,https://crates.io/crates/clap_builder/4.6.10
+clap_derive,4.6.9,MIT OR Apache-2.0,b4c174f11f949b9ca8c60580925e282b9cbd5454750e506f08648b2038080cd7,https://crates.io/crates/clap_derive/4.6.9
+clap_lex,1.1.2,MIT OR Apache-2.0,e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79,https://crates.io/crates/clap_lex/1.1.2
+cpufeatures,0.2.17,MIT OR Apache-2.0,59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280,https://crates.io/crates/cpufeatures/0.2.17
+crypto-common,0.1.7,MIT OR Apache-2.0,78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a,https://crates.io/crates/crypto-common/0.1.7
+csv-core,0.1.13,Unlicense/MIT,704a3c26996a80471189265814dbc2c257598b96b8a7feae2d31ace646bb9782,https://crates.io/crates/csv-core/0.1.13
+csv,1.4.0,Unlicense/MIT,52cd9d68cf7efc6ddfaaee42e7288d3a99d613d4b50f76ce9827ae0c6e14f938,https://crates.io/crates/csv/1.4.0
+digest,0.10.7,MIT OR Apache-2.0,9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292,https://crates.io/crates/digest/0.10.7
+generic-array,0.14.7,MIT,85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a,https://crates.io/crates/generic-array/0.14.7
+heck,0.5.0,MIT OR Apache-2.0,2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea,https://crates.io/crates/heck/0.5.0
+itoa,1.0.19,MIT OR Apache-2.0,3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4,https://crates.io/crates/itoa/1.0.19
+libc,0.2.191,MIT OR Apache-2.0,65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a,https://crates.io/crates/libc/0.2.191
+memchr,2.8.4,Unlicense OR MIT,4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36,https://crates.io/crates/memchr/2.8.4
+num-traits,0.2.19,MIT OR Apache-2.0,071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841,https://crates.io/crates/num-traits/0.2.19
+proc-macro2,1.0.107,MIT OR Apache-2.0,985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9,https://crates.io/crates/proc-macro2/1.0.107
+quote,1.0.47,MIT OR Apache-2.0,1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001,https://crates.io/crates/quote/1.0.47
+ryu,1.0.23,Apache-2.0 OR BSL-1.0,9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f,https://crates.io/crates/ryu/1.0.23
+serde,1.0.230,MIT OR Apache-2.0,8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9,https://crates.io/crates/serde/1.0.230
+serde_core,1.0.230,MIT OR Apache-2.0,10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28,https://crates.io/crates/serde_core/1.0.230
+serde_derive,1.0.230,MIT OR Apache-2.0,b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e,https://crates.io/crates/serde_derive/1.0.230
+serde_json,1.0.157,MIT OR Apache-2.0,debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc,https://crates.io/crates/serde_json/1.0.157
+sha2,0.10.9,MIT OR Apache-2.0,a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283,https://crates.io/crates/sha2/0.10.9
+strsim,0.11.1,MIT,7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f,https://crates.io/crates/strsim/0.11.1
+syn,3.0.10,MIT OR Apache-2.0,4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79,https://crates.io/crates/syn/3.0.10
+typenum,1.20.1,MIT OR Apache-2.0,b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20,https://crates.io/crates/typenum/1.20.1
+unicode-ident,1.0.27,(MIT OR Apache-2.0) AND Unicode-3.0,a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563,https://crates.io/crates/unicode-ident/1.0.27
+version_check,0.9.5,MIT/Apache-2.0,0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a,https://crates.io/crates/version_check/0.9.5
+zmij,1.0.23,MIT,29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b,https://crates.io/crates/zmij/1.0.23

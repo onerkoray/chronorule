@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>ChronoRule · Joint effects</title>
+<!-- cr:head -->
+<meta name="description" content="Separate changes to inputs and linked rules by replaying every combination.">
+<meta name="author" content="Koray Öner">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="korayoner.dev">
+<meta property="og:title" content="ChronoRule · decision replay">
+<meta property="og:description" content="Separate changes to inputs and linked rules by replaying every combination.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="kit.css">
+<!-- /cr:head -->
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/batch.css">
+<link rel="stylesheet" href="assets/effects.css">
+<script defer src="assets/coalition-engine.js"></script>
+<script defer src="assets/coalition-api.js"></script>
+<script defer src="assets/coalition-data.js"></script>
+<link rel="stylesheet" href="assets/policy.css">
+<script defer src="assets/policy-data.js"></script>
+<script defer src="assets/policy.js"></script>
+<script defer src="assets/independent.js"></script>
+<link rel="stylesheet" href="assets/recheck.css">
+<script defer src="assets/effects.js"></script>
+<link rel="stylesheet" href="assets/validation.css">
+<script defer src="assets/validation.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- cr:header -->
+<header class="top">
+<a href="index.html" class="brand kd-brand" aria-label="ChronoRule"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#14171d"/><path d="M23 8a10.5 10.5 0 1 0 0 16" stroke="#7d93f0" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M16 9v7l4.5 3" stroke="#e7e9ee" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="26" cy="16" r="2.5" fill="#c88626"/></svg><span>ChronoRule</span><small>replay decisions as of a date</small></a>
+<nav aria-label="Main"><a href="index.html">Dashboard</a><a href="replay.html">Replay</a><a href="study.html">Study</a><a href="rules.html">Rules</a><a href="registry.html">Registry</a><a href="verify.html">Verify</a><a href="batch.html">Batch</a><a href="margins.html">Margins</a><a href="effects.html" aria-current="page">Effects</a></nav>
+<div class="navtools">
+<span class="status" id="status">Loading engine</span>
+<button type="button" class="icon" id="theme" aria-label="Switch theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15Z" fill="currentColor"/></svg></button>
+<a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
+</div></header>
+<!-- /cr:header -->
+<main id="main" class="wrap">
+<div class="hero"><div><h1>Joint effects</h1><p>Which changes matter when several inputs and rules move together?</p></div>
+<div class="tools"><input hidden type="file" id="file" accept=".json,application/json"><button id="open">Open query</button><button id="save" class="primary" disabled>Save certificate</button></div></div>
+<details class="panel" id="validation">
+<summary>Validation lab <span>Proof checks, timing data and comparison kit</span></summary>
+<p role="status" id="studyStatus">Open to load the local evidence.</p>
+<div id="studyBody" hidden>
+<div class="row"><h2>Request latency</h2><div class="tools">
+<label>Rule graph<select id="graph11"><option value="diamond">Shared subtotal</option><option value="flat">Flat sum</option></select></label>
+<label>Changed inputs<select id="count11"></select></label></div></div>
+<div class="cols">
+<section><div id="plot11" aria-live="polite"></div>
+<p>Each bar shows the median of six process medians. The range shows the lowest and highest process medians. Bar lengths use a common scale within this view.</p>
+<p>Linux x86-64 · 1,944 timed replies. Includes local pipes and serialization. Python averages permutations. Wasm runs in Node. Times describe one host and workload.</p>
+</section>
+<section><h3>Arithmetic boundary</h3><p id="size11"></p><strong id="bound11"></strong>
+<p>Maximum uniform absolute table value that keeps every modeled intermediate within signed 128-bit range. Larger values can still succeed. This limit applies after rule evaluation.</p>
+<label>Solver check<select id="claim11"></select></label>
+<p id="detail11" aria-live="polite"></p><button id="smt11">Save SMT-LIB</button>
+</section></div>
+<div class="row end11"><p>These archived checks concern the mathematical model. The compiled kernel was tested separately.</p>
+<div class="tools"><button id="csv11">Timing CSV</button><button id="kit11" class="primary">Comparison kit ↓</button></div></div>
+</div></details>
+<div class="panel filters10">
+<label>Source<select id="source"><option value="example">Linked rules · example</option><option value="policy">Policy · VAT and GST</option><option value="atlas">World Bank · income bands</option><option value="nass">USDA · production gap</option></select></label>
+<label>Response<select id="pattern"><option value="">All patterns</option><option value="offset">Offsetting changes</option><option value="changed">Changed result</option><option value="constant">Constant result</option><option value="interaction">With interaction</option></select></label>
+<label>Find a series<input type="search" id="search" placeholder="Code or name" maxlength="64"></label>
+<label>Decision pair<select id="pair"></select></label>
+</div>
+<div class="row info"><span id="caption"></span><span role="status" id="check"></span></div>
+<section id="policy12" class="panel" hidden aria-label="Policy replay">
+<div class="row">
+<div><h2 id="title12"></h2><p id="kind12"></p></div>
+<div class="tools"><label>Illustrative net base<select id="mode12"><option value="fixed">Fixed · 10,000 units</option><option value="joint">Increase · 10,000 → 12,000</option></select></label><button id="csv12">Panel CSV</button></div>
+</div>
+<div class="clocks12" id="clocks12"></div>
+<p id="interpret12"></p>
+<details id="evidence12"><summary>Sources and measurement details</summary><p id="scope12"></p><p id="grid12"></p><ul id="links12"></ul>
+<p>Official records are linked for inspection. The registry models a three-day window. Units and rounding are illustrative. This is not a tax calculator.</p></details>
+</section>
+<div id="results" hidden>
+<section class="panel" id="recheck13" aria-labelledby="heading13">
+<div class="row"><div><h2 id="heading13">Independent replay</h2><p id="state13" role="status"></p></div>
+<div class="tools">
+<input type="file" id="upload13" hidden>
+<button id="choose13">Check a certificate</button>
+<button id="reset13" hidden>Use generated result</button>
+<button id="report13" disabled>Save check</button>
+</div></div>
+<details><summary>Evidence and verification method</summary>
+<p><a id="kit13" download="cr13-kit.zip" href="assets/cr13-kit.zip">Download comparison kit ↓</a> · 351 synthetic cases with a Node.js verifier</p>
+<p>The browser rebuilds both registry receipts and every substitution using JavaScript integer arithmetic. It compares the full certificate against this result. The archive check above concerns the generated certificate.</p>
+<p>Choose a certificate to verify it against the active query. A rejected file never replaces the generated calculation below. Use an independently trusted query. A match cannot establish the origin or completeness of the inputs.</p>
+<div class="digests13"><div>Query · SHA-256<code id="hashq13"></code></div><div>Certificate · SHA-256<code id="hashc13"></code></div></div>
+<p>Save the query, matching certificate and check. To reproduce the comparison with Node.js, run <code>node conformance/cli.mjs check QUERY CLAIM CHECK</code>.</p>
+</details>
+</section>
+<section class="panel totals" aria-live="polite"><div><span>Baseline · A</span><b id="first"></b></div><div><span>Selected combination</span><b id="previewValue"></b></div>
+<div><span>Revised · B</span><b id="last"></b></div><div><span>Net change · B − A</span><b id="net"></b></div></section>
+<div class="cols">
+<section class="panel"><div class="row"><h2>Choose revised factors</h2><div class="tools"><button id="none">All A</button><button id="all">All B</button></div></div>
+<p>Check a factor to use its revised value. Linked rules run together.</p>
+<div id="factors"></div><div class="row note10"><span id="active"></span><strong id="direction"></strong></div></section>
+<section class="panel"><div class="row"><h2>Contribution to net change</h2><span class="small">Shapley values</span></div>
+<p>Each share averages the factor’s effect across every order of changes.</p>
+<div id="chart"></div><div class="row note10"><span>Largest joint term by magnitude</span><strong id="largest"></strong></div></section>
+</div>
+<section class="panel">
+<div class="row"><h2>All combinations</h2><span id="count" class="small"></span></div>
+<p id="summary"></p><p id="minimal"></p>
+<div class="tablebox"><table><thead><tr><th>Use B for</th><th>Output</th><th>Change from A</th><th>Subset term</th></tr></thead><tbody id="records"></tbody></table></div>
+<p>A subset term removes all lower-order effects. The empty set gives the baseline. Select a row to replay that combination.</p>
+</section>
+<section class="panel guide"><div class="row"><h2>Evidence and interpretation</h2><button id="query">Save query</button></div>
+<p id="context"></p><p id="dates"></p><p id="explain"></p>
+<p>Mixed cases are hypothetical. They keep inputs outside the selected changes fixed and recalculate all downstream rules. A contribution describes the chosen arithmetic and factor grouping. It cannot establish cause.</p>
+<p>Open a local eight-field query to calculate a new comparison. For independent verification save both files, then run <code>python coalitions/check.py QUERY.json CLAIM.json</code> from the project root. Only the selected endpoints and derived calculations enter the certificate. The query file may include additional history.</p>
+<details><summary>Inspect certificate</summary><pre id="raw"></pre></details>
+<details><summary>Data credits</summary><p>The policy study links to official national sources in its measurement details. Its numerical illustrations are synthetic.</p><p>Adapted from <a href="registry.html">World Bank income classifications and WDI NY.GNP.PCAP.CD</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> with <a href="https://www.worldbank.org/ext/en/legal/terms-conditions/datasets">additional terms</a>, and <a href="study.html">USDA-NASS Crop Production reports</a>. The two studies use different units and selection criteria.</p></details>
+</section></div></main>
+<!-- cr:foot -->
+<footer class="foot kd-foot">
+<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-grow">Joint effects · CR-10 · Processing stays on this device</span>
+<a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
+<a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
+<details class="kd-family"><summary>More projects</summary><nav aria-label="Related projects">
+<a href="https://asof.korayoner.dev/"><b>asof-contract</b><span>Temporal data contracts</span></a>
+<a href="https://gird.korayoner.dev/"><b>GIRD</b><span>Indicator revisions</span></a>
+<a href="https://agc.korayoner.dev/"><b>AGC</b><span>Global communications</span></a>
+<a href="https://research.korayoner.dev/"><b>Research</b><span>Publications and datasets</span></a>
+<a class="kd-home" href="https://oss.korayoner.dev/"><span>All open-source projects ↗</span></a></nav></details>
+</footer>
+<!-- /cr:foot -->
+</body></html>

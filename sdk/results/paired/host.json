@@ -1,0 +1,11 @@
+{
+  "os": "Linux",
+  "arch": "x86_64",
+  "node": "v24.24.0",
+  "checksums": {
+    "sdk/benchmarks/paired.mjs": "5fc3d59d0ae227742680839618c18b75fdffb460e93a92f7bffdbce406f9405b",
+    "sdk/chronorule_sdk.wasm": "cb78b9c7713bd22592ea838b28d1d50d302609a0fc7e292b9d59a76da0d26aad",
+    "sdk/typescript/dist/index.js": "ac767b3cefc88678040a20641afcd6cff9fbc4ace92ddce895dccb964a8879e4",
+    "public/assets/registry-data.js": "3571804a8b60b04f5ab4d0324f0daf8acf224e044ad6f560e9b1767cc7c8c0c3"
+  }
+}

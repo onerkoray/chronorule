@@ -1,0 +1,6 @@
+(set-logic QF_LIA)
+(declare-const ok0 Bool)
+(define-fun pick0 () Bool (and ok0 (not false)))
+(assert true)
+(assert (not (= pick0 (and ok0 (not false)))))
+(check-sat)

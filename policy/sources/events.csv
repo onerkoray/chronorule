@@ -1,0 +1,14 @@
+event,country,rate_class,admitted,boundary,prior_bps,scheduled_bps,annex,anchor,corroboration
+CA06,Canada,Federal GST,2006-05-02,2006-07-01,700,600,,ca06,caCheck
+CA08,Canada,Federal GST,2007-10-30,2008-01-01,600,500,,ca08,caCheck
+NZ10,New Zealand,GST,2010-05-21,2010-10-01,1250,1500,,nz10,nzCheck
+EC16,Ecuador,General IVA,2016-05-25,2016-06-01,1200,1400,,ec16,ecStart ec17
+EC17,Ecuador,General IVA,2017-05-29,2017-06-01,1400,1200,,ec17,ecCheck ec16
+ZA18,South Africa,Standard VAT,2018-02-21,2018-04-01,1400,1500,,za18,zaCheck
+DE20S,Germany,Standard VAT,2020-06-29,2020-07-01,1900,1600,,de20,deCheck
+DE20R,Germany,Reduced VAT,2020-06-29,2020-07-01,700,500,,de20,deCheck
+DE21S,Germany,Standard VAT,2020-06-29,2021-01-01,1600,1900,,de20,deCheck
+DE21R,Germany,Reduced VAT,2020-06-29,2021-01-01,500,700,,de20,deCheck
+SG23,Singapore,GST,2022-02-18,2023-01-01,700,800,,sg22,sgCheck
+SG24,Singapore,GST,2022-02-18,2024-01-01,800,900,,sg22,sgCheck
+ZA25,South Africa,Standard VAT,2025-03-12,2025-05-01,1500,1550,2025-04-24,zaPlan,zaStop zaHistory zaCourt

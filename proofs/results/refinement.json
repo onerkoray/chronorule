@@ -1,0 +1,174 @@
+{
+  "effect_overflows": 9,
+  "format": "cr15-refinement/1",
+  "mutants": 8,
+  "requests": "6317d81a63179b780449f83e95b6578fb156ea8e8ae614a1127518f3fafb290c",
+  "responses": "97aae73de0debe5b11f3ebd39e76f3d4d4d203eb676791fe0629949cd27ce1a9",
+  "rows": {
+    "A": 3233,
+    "C": 24576,
+    "M": 726
+  },
+  "sha256": {
+    "coalitions/src/effects.rs": "7e3be87fa350353b148ecce1f37c9ee4a0ebea1252a9e4d793f0c079d5e87924",
+    "crates/core/src/lib.rs": "931b5cb744158a8cc4510970ef6971cb5d186eea7a2ffc8474e4a3d70ff8da3f",
+    "proofs/Refinement/Arithmetic.lean": "71f6eb21df7f2c662d6ef16a29d82f43b1a94866ca61be05536af3614d40dba8",
+    "proofs/Refinement/Bounded.lean": "964890f8c08b7fcae705e0e570cfadb81fe554459aa08b960007776d66604c74",
+    "proofs/Refinement/Generated.lean": "b6f801c4a8cd6b4c3fbd1bce4b8a03d792c563ae04bf1b8a3402bd9e2f00b0f4",
+    "proofs/Refinement/Replay.lean": "bb4a2e51ebae4cffccc3caa940d5ab4f2a6b9800351aee08ccc252c6b43849d8",
+    "proofs/extract.py": "fff31f163925cf069575bbf5a8db0d7910e8329bf7441665c9596745e51f5459",
+    "proofs/refinement.py": "3da676038f8c3a3ee364bd90e783c9ae5f843e27a173b2c58480f37cfd206932",
+    "proofs/results/bridge.json": "fe95d6e40fdf79c69876434d4e710ed59b311d01e9696b74d65503339b33bdf0",
+    "proofs/results/theorems.json": "d67dd8a5a85924c164cf74443d961ad989e9894123b3bf44a9a0567f6229b8e8",
+    "rules/src/lib.rs": "93b4abe0990105e45cf7fa4a859f4a3e9afff758872ded704b7dcf8e3af86c65",
+    "tests/numeric.py": "1585584abab4f17a49f9913400caa5e1259be914a91259bd9fa5cdf829357b77"
+  },
+  "theorems": {
+    "accepted_total": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 88,
+      "module": "Bounded",
+      "statement": "theorem accepted_total (v : Array Int) (n : Nat) (ds ss : Array Int)\n    (h : analyze v n = some (ds,ss)) :\n    total id ss.toList = (v.back! - v[0]!) * (scale n : Int)"
+    },
+    "accumulation_sound": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 9,
+      "module": "Bounded",
+      "statement": "theorem accumulation_sound (xs : List Int) (a z : Int)\n    (h : accumulate a xs = some z) : z = a + total id xs"
+    },
+    "balance_sound": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 27,
+      "module": "Bounded",
+      "statement": "theorem balance_sound (delta scale z : Int) (shares : List Int)\n    (h : balanced delta scale shares = some z) :\n    total id shares = delta * scale \u2227 fits z \u2227 z = delta * scale"
+    },
+    "core_invalid": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 77,
+      "module": "Arithmetic",
+      "statement": "theorem core_invalid (x d : Int) (bad : d \u2264 0) : core x d = none"
+    },
+    "core_refines": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 60,
+      "module": "Arithmetic",
+      "statement": "theorem core_refines (x d : Int) (hd : 0 < d) (hx : fits x) :\n    core x d = checked (rounded x d .even)"
+    },
+    "division_bounds": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 80,
+      "module": "Arithmetic",
+      "statement": "theorem division_bounds (x d : Int) (hx : fits x) (hd : 0 < d) (bd : d < 2^127) :\n    fits (x.tdiv d) \u2227 fits (x.tmod d) \u2227 fits ((x.tmod d).natAbs : Int) \u2227\n    fits (d - ((x.tmod d).natAbs : Int))"
+    },
+    "magnitude": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 13,
+      "module": "Arithmetic",
+      "statement": "theorem magnitude (x d : Int) (hd : 0 < d) :\n    ((x.tmod d).natAbs : Int) = if 0 \u2264 x \u2228 x % d = 0 then x % d else d - x % d"
+    },
+    "parity": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 5,
+      "module": "Arithmetic",
+      "statement": "theorem parity (q : Int) : q.tmod 2 \u2260 0 \u2194 q % 2 \u2260 0"
+    },
+    "product_refines": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 106,
+      "module": "Arithmetic",
+      "statement": "theorem product_refines (a b : Int) (d : Nat) (m : Mode) (hd : 0 < d) :\n    product a b d m = applyOp (.mul d m) a b"
+    },
+    "quotient": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 9,
+      "module": "Arithmetic",
+      "statement": "theorem quotient (x d : Int) (hd : 0 < d) :\n    x.tdiv d = x / d + if 0 \u2264 x \u2228 x % d = 0 then 0 else 1"
+    },
+    "rounding_range": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 42,
+      "module": "Arithmetic",
+      "statement": "theorem rounding_range (x d : Int) (m : Mode) (hd : 0 < d) (hx : fits x) :\n    fits (rounded x d m)"
+    },
+    "scale_efficiency": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 54,
+      "module": "Bounded",
+      "statement": "theorem scale_efficiency (n : Nat) (bound : n \u2264 8) (v : Nat \u2192 Int) :\n    total (share n (scale n) v) (List.range n) = (v (2^n-1) - v 0) * (scale n : Int)"
+    },
+    "scale_exact": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 45,
+      "module": "Bounded",
+      "statement": "theorem scale_exact (n : Nat) (bound : n \u2264 8) :\n    0 < scale n \u2227 scale n \u2223 840 \u2227 CommonScale n (Int.ofNat (scale n))"
+    },
+    "signed_round": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 20,
+      "module": "Arithmetic",
+      "statement": "theorem signed_round (x d : Int) (m : Mode) (hd : 0 < d) :\n    typed x d m = rounded x d m"
+    },
+    "twice_safe": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 95,
+      "module": "Arithmetic",
+      "statement": "theorem twice_safe (x d : Int) (hd : 0 < d) (small : d \u2264 10000) :\n    fits (2 * ((x.tmod d).natAbs : Int))"
+    }
+  },
+  "toolchain": "leanprover/lean4:v4.19.0"
+}

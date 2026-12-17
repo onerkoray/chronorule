@@ -1,0 +1,46 @@
+name: Registry conformance
+on: [push, pull_request, workflow_dispatch]
+env:
+  PYTHONUTF8: "1"
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - run: rustup show active-toolchain
+      - run: cargo fetch --locked --manifest-path registry/Cargo.toml
+      - run: cargo fmt --manifest-path registry/Cargo.toml --check
+      - run: python registry/reproduce.py --native
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - run: rustup target add wasm32-unknown-unknown
+      - run: cargo fetch --locked --manifest-path registry/Cargo.toml
+      - run: python -m pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Check the bundled module
+        run: python registry/reproduce.py --browser --signatures
+      - name: Recompile the WebAssembly module and compare all series
+        run: |
+          python registry/build.py
+          python registry/reproduce.py --rebuilt
+

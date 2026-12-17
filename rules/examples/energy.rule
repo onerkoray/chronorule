@@ -1,0 +1,7 @@
+rule energy_v1
+input power watt
+input duration hour
+mul energy power duration even
+const allowance wh 1000
+sub balance allowance energy
+emit energy balance

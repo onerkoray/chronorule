@@ -1,0 +1,71 @@
+registry credits award
+edition E1 2026-01-01 demo.start
+node gross rate1000 2026-01-01 -
+rule gross
+input quantity count
+const rate bps 1000
+mul credits quantity rate even
+emit credits
+end
+node award cap1300 2026-01-01 -
+use earned gross credits
+rule award
+input earned count
+const limit count 1300
+min total earned limit
+emit total
+end
+edition E2 2026-03-03 demo.rate
+node gross rate1200 2026-01-01 2026-03-01
+rule gross
+input quantity count
+const rate bps 1200
+mul credits quantity rate even
+emit credits
+end
+node gross rate1000 2026-03-01 -
+rule gross
+input quantity count
+const rate bps 1000
+mul credits quantity rate even
+emit credits
+end
+node award cap1300 2026-01-01 -
+use earned gross credits
+rule award
+input earned count
+const limit count 1300
+min total earned limit
+emit total
+end
+edition E3 2026-04-01 demo.cap
+node gross rate1200 2026-01-01 2026-03-01
+rule gross
+input quantity count
+const rate bps 1200
+mul credits quantity rate even
+emit credits
+end
+node gross rate1000 2026-03-01 -
+rule gross
+input quantity count
+const rate bps 1000
+mul credits quantity rate even
+emit credits
+end
+node award cap1300 2026-01-01 2026-02-01
+use earned gross credits
+rule award
+input earned count
+const limit count 1300
+min total earned limit
+emit total
+end
+node award cap1100 2026-02-01 -
+use earned gross credits
+rule award
+input earned count
+const limit count 1100
+min total earned limit
+emit total
+end

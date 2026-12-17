@@ -1,0 +1,290 @@
+{
+  "digests": {
+    "Audit.lean": "eb7b0ae93e019d7fc15b647d43fdbf269d770de8b4a308d12ea3a7afc5e0eef4",
+    "ChronoRule.lean": "e04b8b7e90391dc2b64bfa479f5732cb0e7f384f01126b444d3c00e8c70e1741",
+    "ChronoRule/Attribution.lean": "de329aaa334d11fe43e1adab35bfe294418ad3b20709066e1c12ab3243b64316",
+    "ChronoRule/Execution.lean": "88e519200a83bbdb57a2a8347e86291065f8b4e75c7b73384543c338495d8899",
+    "ChronoRule/Temporal.lean": "47ce8e1bbd6318ba8a572daa209c6b0b7357c207c0e1295090023745c0538f2e",
+    "Probe.lean": "57c4bbb466462b473c67bf5217d1325923ca6552f05f15951748d797b07044ba",
+    "lake-manifest.json": "879ecdaa621555f763346ac7b37a3d96ba0bd56770824215cae9f437cfce93d4",
+    "lakefile.toml": "583a4fdd62ca38948e619bf94fa4a4590c1fc53857739986341b12c405022f18",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "results/axioms.txt": "34cf7251139110408af520c1926020ce03538fac65d0188f5c87c6df28863025",
+    "tests/Counterexamples.lean": "dd94e45f24d3948263ed5153ac4d609a6df6e39f0a0eff689933daa7f97a16fc"
+  },
+  "format": "cr14-lean/1",
+  "negative_controls": 11,
+  "theorems": {
+    "bounded_efficiency": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 198,
+      "module": "Attribution",
+      "statement": "theorem bounded_efficiency (n : Nat) (h : n \u2264 8) (v : Nat \u2192 Int) :\n    total (share n 840 v) (List.range n) = (v (2^n-1) - v 0) * 840"
+    },
+    "checked_range": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 121,
+      "module": "Execution",
+      "statement": "theorem checked_range {v z : Int} (h : checked v = some z) :\n    v = z \u2227 -(2^127) \u2264 z \u2227 z < 2^127"
+    },
+    "closure_hidden": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 68,
+      "module": "Temporal",
+      "statement": "theorem closure_hidden (cut s e : Nat) (h : cut < e) :\n    maskEnd cut \u27e8s,some e\u27e9 = maskEnd cut \u27e8s,none\u27e9"
+    },
+    "complete": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 77,
+      "module": "Execution",
+      "statement": "theorem complete {env : Env} {e : Expr} {z : Int} (h : eval env e = some z) :\n    Derives env e z"
+    },
+    "context_equivalent": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 148,
+      "module": "Execution",
+      "statement": "theorem context_equivalent (t cut : Nat) (xs ys : Ledger)\n    (same : \u2200 k, (view cut (xs k)).Perm (view cut (ys k))) :\n    environment t cut xs = environment t cut ys"
+    },
+    "deterministic": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 109,
+      "module": "Execution",
+      "statement": "theorem deterministic {env : Env} {e : Expr} {x y : Int}\n    (a : Derives env e x) (b : Derives env e y) : x = y"
+    },
+    "disjoint_unique": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 120,
+      "module": "Temporal",
+      "statement": "theorem disjoint_unique {xs : List Row} (h : xs.Pairwise Disjoint) (t cut : Nat) :\n    (candidates t cut xs).length \u2264 1"
+    },
+    "efficiency": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 187,
+      "module": "Attribution",
+      "statement": "theorem efficiency (n : Nat) (s : Int) (v : Nat \u2192 Int) (scale : CommonScale n s) :\n    total (share n s v) (List.range n) = (v (2^n-1) - v 0) * s"
+    },
+    "future_invisible": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 72,
+      "module": "Temporal",
+      "statement": "theorem future_invisible {cut : Nat} (t : Nat) (r : Row) (h : cut < r.known.start) :\n    visible t cut r = false"
+    },
+    "halfOpen": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 50,
+      "module": "Temporal",
+      "statement": "theorem halfOpen (t s e : Nat) :\n    inside t \u27e8s,some e\u27e9 = true \u2194 s \u2264 t \u2227 t < e"
+    },
+    "latest_maximal": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 172,
+      "module": "Temporal",
+      "statement": "theorem latest_maximal {cut : Nat} {eds : List Edition} {chosen : Edition}\n    (sorted : eds.Pairwise (fun a b => b.admitted < a.admitted))\n    (found : latest cut eds = some chosen) :\n    chosen \u2208 eds \u2227 chosen.admitted \u2264 cut \u2227\n    \u2200 e \u2208 eds, e.admitted \u2264 cut \u2192 e.admitted \u2264 chosen.admitted"
+    },
+    "mask_idempotent": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 62,
+      "module": "Temporal",
+      "statement": "theorem mask_idempotent (cut : Nat) (r : Row) :\n    redact cut (redact cut r) = redact cut r"
+    },
+    "mask_preserves": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 54,
+      "module": "Temporal",
+      "statement": "theorem mask_preserves (cut : Nat) (w : Window) :\n    inside cut (maskEnd cut w) = inside cut w"
+    },
+    "no_fallback": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 206,
+      "module": "Temporal",
+      "statement": "theorem no_fallback {t cut : Nat} {e : Edition} {eds : List Edition}\n    (h : latest cut eds = some e) (gap : candidates t cut e.rows = []) :\n    replay t cut eds = none"
+    },
+    "no_future_effect": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 156,
+      "module": "Execution",
+      "statement": "theorem no_future_effect (t cut : Nat) (xs later : Ledger) (e : Expr)\n    (future : \u2200 k, \u2200 r \u2208 later k, cut < r.known.start) :\n    eval (environment t cut (fun k => xs k ++ later k)) e =\n    eval (environment t cut xs) e"
+    },
+    "product_before_scale": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 113,
+      "module": "Execution",
+      "statement": "theorem product_before_scale (d : Nat) (m : Mode) (a b : Int)\n    (overflow : a*b < -(2^127) \u2228 2^127 \u2264 a*b) :\n    applyOp (.mul d m) a b = none"
+    },
+    "projected_candidates": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 95,
+      "module": "Temporal",
+      "statement": "theorem projected_candidates (t cut : Nat) (xs : List Row) :\n    candidates t cut (view cut xs) = (candidates t cut xs).map (redact cut)"
+    },
+    "reconstruct_any": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 77,
+      "module": "Attribution",
+      "statement": "theorem reconstruct_any (n : Nat) (v : Nat \u2192 Int) (keep : Nat \u2192 Bool) :\n    total (restrictTerm keep) (transform n v) = v (encode keep n)"
+    },
+    "reconstruct_base": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 96,
+      "module": "Attribution",
+      "statement": "theorem reconstruct_base (n : Nat) (v : Nat \u2192 Int) :\n    total baseline (transform n v) = v 0"
+    },
+    "reconstruct_top": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 53,
+      "module": "Attribution",
+      "statement": "theorem reconstruct_top (n : Nat) (v : Nat \u2192 Int) :\n    total Prod.snd (transform n v) = v (2^n-1)"
+    },
+    "replay_future": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 196,
+      "module": "Temporal",
+      "statement": "theorem replay_future (t cut : Nat) (new old : List Edition)\n    (hf : \u2200 e \u2208 new, cut < e.admitted) :\n    replay t cut (new ++ old) = replay t cut old"
+    },
+    "result_in_range": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 126,
+      "module": "Execution",
+      "statement": "theorem result_in_range {env : Env} {e : Expr} {z : Int} (h : Derives env e z) :\n    -(2^127) \u2264 z \u2227 z < 2^127"
+    },
+    "scale840": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 193,
+      "module": "Attribution",
+      "statement": "theorem scale840 (n : Nat) (h : n \u2264 8) : CommonScale n 840"
+    },
+    "select_append_future": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 85,
+      "module": "Temporal",
+      "statement": "theorem select_append_future (t cut : Nat) (xs ys : List Row)\n    (hf : \u2200 r \u2208 ys, cut < r.known.start) :\n    selectRow t cut (xs ++ ys) = selectRow t cut xs"
+    },
+    "select_view": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 112,
+      "module": "Temporal",
+      "statement": "theorem select_view (t cut : Nat) (xs : List Row) :\n    selectRow t cut (view cut xs) = selectRow t cut xs"
+    },
+    "selection_exact": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 132,
+      "module": "Temporal",
+      "statement": "theorem selection_exact {xs : List Row} (h : xs.Pairwise Disjoint) (t cut : Nat) (out : Row) :\n    selectRow t cut xs = some out \u2194\n    \u2203 r \u2208 xs, visible t cut r = true \u2227 redact cut r = out"
+    },
+    "selection_perm": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 155,
+      "module": "Temporal",
+      "statement": "theorem selection_perm (t cut : Nat) {xs ys : List Row} (h : xs.Perm ys) :\n    selectRow t cut xs = selectRow t cut ys"
+    },
+    "sound": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 69,
+      "module": "Execution",
+      "statement": "theorem sound {env : Env} {e : Expr} {z : Int} (h : Derives env e z) :\n    eval env e = some z"
+    },
+    "support_bound": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "line": 105,
+      "module": "Attribution",
+      "statement": "theorem support_bound (n : Nat) (v : Nat \u2192 Int) (p : Term) (h : p \u2208 transform n v) :\n    p.1.length \u2264 n \u2227 (\u2200 i \u2208 p.1, i < n) \u2227 p.1.Nodup"
+    },
+    "transform_length": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 47,
+      "module": "Attribution",
+      "statement": "theorem transform_length (n : Nat) (v : Nat \u2192 Int) :\n    (transform n v).length = 2^n"
+    },
+    "view_append_future": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "line": 76,
+      "module": "Temporal",
+      "statement": "theorem view_append_future (cut : Nat) (xs ys : List Row)\n    (hf : \u2200 r \u2208 ys, cut < r.known.start) :\n    view cut (xs ++ ys) = view cut xs"
+    }
+  },
+  "toolchain": "leanprover/lean4:v4.19.0"
+}

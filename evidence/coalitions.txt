@@ -1,0 +1,33 @@
+ChronoRule 0.10.0-preview.1 · 17 December 2026
+Linux x86-64 local execution, selected output. No native Windows or macOS execution claimed.
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+v24.24.0
+python coalitions/tests/conformance.py
+PASS 256 Boolean games, 2048 cells, 8-factor limit, diamond, future extension, permutation
+PASS 21 altered certificates, 6 rejected requests, 2 invalid frames, 5 invalid streams
+python coalitions/reproduce.py --native
+PASS 2225 research pairs and one synthetic example, independent permutation verification
+PASS archived study cells 8377 stream ab6bb56210d62fe6c0346a2f7579fc55b2f25266de692e1e549b2250bdcdf002
+python coalitions/check.py --stream local-run/queries.jsonl local-run/claims.jsonl
+PASS cr-coalition/1 rows 2225
+python coalitions/build.py
+PASS Wasm rebuild 419582 bytes
+node coalitions/tests/wasm.mjs
+PASS Wasm: 2226 byte-identical claims, malformed and oversized requests, error recovery
+python coalitions/tests/web.py
+PASS Chromium 158.0.8127.0 16 combinations, 3 independent downloads, local replay, filters, tamper rejection and no remote requests
+python sdk/tests/web.py
+PASS 158.0.8127.0 eight offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads
+Earlier study and browser regressions
+PASS Chromium 158.0.8127.0 30 budget views, 2 independent file pairs, CSV, edits, missingness, mobile and changed archive
+PASS signed replay, strict extension and signing round trip, five negative checks
+PASS offline Wasm 3018 cases, two views at seven widths, exports and invalidation
+PASS requested Phase 5 checks
+PASS requested Phase 4 checks
+PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+PASS requested Phase 6 checks
+PASS 982 independent certificates and nested receipts, 1090 SQL rows, 3493 additional full registry replays
+7fca25e9f31fc9b73e9e09e6e725d7adfdedb3b98eedc9e1f0b11595a4563e9b  public/kit.css
+cf1691dc4a45159b5666c3c82e390dd661730151c80520850fc7ace134763394  public/assets/coalition-engine.js
+Two checkout paths and separate Cargo target directories on the same host produced identical Wasm bundles after workspace staging.

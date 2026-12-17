@@ -1,0 +1,4 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+m1,power,2026-01-01,,2026-01-02,2026-03-01,120,watt,reading.initial
+m2,power,2026-01-01,,2026-03-01,,135,watt,reading.corrected
+h1,duration,2026-01-01,,2026-01-02,,8,hour,clock.total

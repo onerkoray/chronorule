@@ -1,0 +1,98 @@
+ChronoRule 0.15.0-preview.1 · 17 December 2026 · Linux x86_64
+Selected local terminal lines. Hosted checks and native non-Linux runs remain unverified.
+Python 3.12.16
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+v24.24.0
+
+$ python reproduce.py --report ../native-run
+PASS
+PASS locked dependency inventory 35
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 2.20s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS 80 fixed cases, digest 86c34cdf819a9216da6eeb9135f82143e36ff55fca22b4a6694189a234ca704c
+PASS 8 canonical receipts and both verifiers
+PASS 5 comparisons and 5 forged explanations per verifier, including unchanged totals
+PASS append invariance, closure redaction, 20 input permutations and stable computation ID
+PASS 22 mutations per verifier, trusted context, output protection and limits
+PASS 128 reproducible arithmetic probes against fractions.Fraction
+CONFORMANCE PASS
+PASS four historical ledgers, ten altered histories per verifier and calendar extremes
+PASS maximum ledger and one-row excess
+PASS 96 histories, 2400 calendar cells, 64 prefix comparisons {'missing_rate': 633, 'missing_basis': 270, 'overflow': 254, 'ok': 1243}
+PASS 12 archived 0.1.0-alpha.1 artifacts and original 80-case digest
+PASS 16 archived 0.1.0-alpha.2 artifacts and original 80-case digest
+PASS 65536 differential arithmetic probes d6c0b6afec2ad690f2360953619eff750febb7693017f6472f4dd59595def712
+PASS published timing summaries rebuilt from 288 pairs
+PASS platform evidence Linux x86_64-unknown-linux-gnu
+
+$ python proofs/refinement.py --all --freeze
+PASS fresh Lean build, 11 valid witnesses and 11 rejected false goals
+PASS 31 public theorems, fresh Lean audit
+PASS 15 refinement theorems and assumption reports
+PASS 8 altered Rust bodies and 8 corresponding rejected Lean claims
+PASS Rust full effect records 3233
+PASS Rust complete registry replies 1062
+PASS Lean projection 4286
+PASS Rust CR1 rounding 24576
+PASS Lean bounded projections 28535
+PASS CR15 28535 vectors including nine checked effect overflows executed
+
+$ python proofs/tests/web.py
+PASS Chromium 158.0.8127.0 46 proof texts, nine widths, offline navigation and three exact downloads
+
+$ python verification/tests/web.py && python sdk/tests/web.py
+PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+PASS 158.0.8127.0 eight offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads
+
+$ python conformance/run.py --all
+PASS crcoalition 351 exact responses
+PASS wasm_worker.mjs 351 exact responses
+PASS produce 351 exact responses
+PASS 89 rejections and 4 acceptance controls
+PASS 648 kernel replies against CR11 bridge
+PASS research 2225 complete certificates
+PASS policy 32 complete certificates
+PASS stream failures, altered evidence and recovery
+PASS standalone kit 7648b78c3b8f9ef3871024d260b0784fc022b2771b1b11b267910a8714db6a38
+PASS Chromium 158.0.8127.0 offline round trip, malformed claims, stale state, faulty producer, 7 widths
+PASS CR13
+
+$ python validation/run.py --all
+PASS dual execution 59 claims and 11 controls
+PASS Rust vs Python 648 effect tables
+PASS synthetic fixtures 78
+PASS rust 78 byte-exact replies
+PASS wasm 78 byte-exact replies
+PASS python 78 byte-exact replies
+PASS paired design 1944 samples
+PASS offline evidence, formulas and comparison ZIP
+PASS shared site kit and 8 offline pages
+PASS Chromium 158.0.8127.0 offline, 5 widths, 18 chart states, 70 options, 4 downloads
+PASS Chromium 158.0.8127.0 16 combinations, 3 independent downloads, local replay, filters, tamper rejection and no remote requests
+PASS CR11. Timings were audited without remeasurement.
+
+$ python policy/run.py --all
+PASS JavaScript 3212 replies match Python
+PASS native 3212 replies match Python
+PASS Wasm 3212 replies match Python
+PASS 16 contrasts, 32 certificates, 3212 reference replies, 25 artifacts
+PASS JavaScript 720 fault probes
+PASS native 720 fault probes
+PASS Wasm 720 fault probes
+PASS altered schedules {'early_rate': 27, 'future_leak': 6, 'late_rate': 27, 'late_withdrawal': 2, 'stale_plan': 4, 'strict_admission': 65}
+PASS shared site kit and 8 offline pages
+PASS Chromium 158.0.8127.0 32 policy replays, 19 references, 9 downloads, 9 widths, no external requests
+PASS Chromium 158.0.8127.0 16 combinations, 3 independent downloads, local replay, filters, tamper rejection and no remote requests
+PASS Chromium 158.0.8127.0 offline, 5 widths, 18 chart states, 70 options, 4 downloads
+PASS CR12
+
+$ python scripts/platforms.py evidence/native
+INCOMPLETE missing platforms ['Darwin', 'Windows']
+Expected incomplete status for Linux-only evidence

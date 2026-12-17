@@ -1,0 +1,9 @@
+{
+  "name": "chronorule-replication",
+  "version": "0.6.0-preview.1",
+  "private": true,
+  "description": "Local comparison of three income policy evaluators",
+  "license": "MIT",
+  "scripts": { "test": "node compare.cjs", "measure": "node compare.cjs --measure" },
+  "dependencies": { "json-logic-js": "2.0.5", "json-rules-engine": "7.3.1" }
+}

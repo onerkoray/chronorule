@@ -1,0 +1,503 @@
+window,series,panel,crop,year,geo,first,last,reversal,return_to_start,any_round_trip
+full,corn.2021.alabama,state,corn,2021,Alabama,56100,52160,1,0,0
+full,corn.2021.arkansas,state,corn,2021,Arkansas,129940,152720,1,0,1
+full,corn.2021.california,state,corn,2021,California,20000,9400,0,0,0
+full,corn.2021.colorado,state,corn,2021,Colorado,145600,147060,1,0,0
+full,corn.2021.delaware,state,corn,2021,Delaware,27200,30728,1,0,0
+full,corn.2021.georgia,state,corn,2021,Georgia,71400,79170,1,0,0
+full,corn.2021.idaho,state,corn,2021,Idaho,22880,24150,1,0,0
+full,corn.2021.illinois,state,corn,2021,Illinois,2354000,2191700,0,0,0
+full,corn.2021.indiana,state,corn,2021,Indiana,1018500,1027650,1,0,1
+full,corn.2021.iowa,state,corn,2021,Iowa,2441450,2539800,1,0,0
+full,corn.2021.kansas,state,corn,2021,Kansas,745200,750600,1,0,0
+full,corn.2021.kentucky,state,corn,2021,Kentucky,265350,272640,1,0,0
+full,corn.2021.louisiana,state,corn,2021,Louisiana,101205,103395,1,0,0
+full,corn.2021.maryland,state,corn,2021,Maryland,63960,72625,1,0,0
+full,corn.2021.michigan,state,corn,2021,Michigan,319410,346260,1,0,0
+full,corn.2021.minnesota,state,corn,2021,Minnesota,1328000,1378830,1,0,0
+full,corn.2021.mississippi,state,corn,2021,Mississippi,111020,126700,1,0,0
+full,corn.2021.missouri,state,corn,2021,Missouri,530100,545370,1,0,0
+full,corn.2021.nebraska,state,corn,2021,Nebraska,1748400,1854640,0,0,0
+full,corn.2021.new_york,state,corn,2021,New York,83000,96025,1,0,0
+full,corn.2021.north_carolina,state,corn,2021,North Carolina,128310,134845,0,0,0
+full,corn.2021.north_dakota,state,corn,2021,North Dakota,355100,381150,1,0,1
+full,corn.2021.ohio,state,corn,2021,Ohio,652340,644620,1,0,0
+full,corn.2021.oklahoma,state,corn,2021,Oklahoma,43500,44250,1,0,0
+full,corn.2021.pennsylvania,state,corn,2021,Pennsylvania,147600,143650,1,0,0
+full,corn.2021.south_carolina,state,corn,2021,South Carolina,53600,51430,1,0,1
+full,corn.2021.south_dakota,state,corn,2021,South Dakota,738150,734320,1,0,0
+full,corn.2021.tennessee,state,corn,2021,Tennessee,169540,158100,1,0,0
+full,corn.2021.texas,state,corn,2021,Texas,246500,236800,0,0,0
+full,corn.2021.united_states,national,corn,2021,United States,14750368,15017788,1,0,0
+full,corn.2021.virginia,state,corn,2021,Virginia,60000,55200,1,0,0
+full,corn.2021.washington,state,corn,2021,Washington,16875,21080,1,0,1
+full,corn.2021.wisconsin,state,corn,2021,Wisconsin,484300,540000,1,0,0
+full,corn.2022.alabama,state,corn,2022,Alabama,38860,34220,1,0,0
+full,corn.2022.arkansas,state,corn,2022,Arkansas,122820,120235,0,0,0
+full,corn.2022.california,state,corn,2022,California,4400,3540,0,0,0
+full,corn.2022.colorado,state,corn,2022,Colorado,142780,117370,1,0,0
+full,corn.2022.delaware,state,corn,2022,Delaware,27864,26520,1,0,1
+full,corn.2022.georgia,state,corn,2022,Georgia,64740,65625,1,0,0
+full,corn.2022.idaho,state,corn,2022,Idaho,25200,22680,1,0,0
+full,corn.2022.illinois,state,corn,2022,Illinois,2121350,2268400,0,0,0
+full,corn.2022.indiana,state,corn,2022,Indiana,935550,974700,0,0,0
+full,corn.2022.iowa,state,corn,2022,Iowa,2511250,2470000,1,0,0
+full,corn.2022.kansas,state,corn,2022,Kansas,621150,510600,1,0,0
+full,corn.2022.kentucky,state,corn,2022,Kentucky,204330,207480,1,0,0
+full,corn.2022.louisiana,state,corn,2022,Louisiana,84875,73950,1,0,0
+full,corn.2022.maryland,state,corn,2022,Maryland,70520,59400,1,0,0
+full,corn.2022.michigan,state,corn,2022,Michigan,321300,325920,1,0,0
+full,corn.2022.minnesota,state,corn,2022,Minnesota,1486100,1460550,1,0,0
+full,corn.2022.mississippi,state,corn,2022,Mississippi,105020,93225,1,0,0
+full,corn.2022.missouri,state,corn,2022,Missouri,524790,500710,1,0,0
+full,corn.2022.nebraska,state,corn,2022,Nebraska,1701400,1455300,0,0,0
+full,corn.2022.new_york,state,corn,2022,New York,88500,80230,1,0,0
+full,corn.2022.north_carolina,state,corn,2022,North Carolina,90720,97650,1,0,0
+full,corn.2022.north_dakota,state,corn,2022,North Dakota,398750,344500,1,0,0
+full,corn.2022.ohio,state,corn,2022,Ohio,602300,594660,1,0,1
+full,corn.2022.oklahoma,state,corn,2022,Oklahoma,42900,24400,1,0,0
+full,corn.2022.pennsylvania,state,corn,2022,Pennsylvania,139830,90300,0,0,0
+full,corn.2022.south_carolina,state,corn,2022,South Carolina,38400,36600,0,0,0
+full,corn.2022.south_dakota,state,corn,2022,South Dakota,793800,661320,1,0,0
+full,corn.2022.tennessee,state,corn,2022,Tennessee,119600,102050,1,0,0
+full,corn.2022.texas,state,corn,2022,Texas,228000,152950,0,0,0
+full,corn.2022.united_states,national,corn,2022,United States,14358679,13650531,1,0,0
+full,corn.2022.virginia,state,corn,2022,Virginia,62400,54275,1,0,0
+full,corn.2022.washington,state,corn,2022,Washington,24225,17600,1,0,0
+full,corn.2022.wisconsin,state,corn,2022,Wisconsin,555000,538200,1,0,0
+full,corn.2023.alabama,state,corn,2023,Alabama,55650,52480,1,0,0
+full,corn.2023.arkansas,state,corn,2023,Arkansas,156600,151890,1,0,0
+full,corn.2023.california,state,corn,2023,California,6880,7120,1,0,1
+full,corn.2023.colorado,state,corn,2023,Colorado,130000,123830,1,0,0
+full,corn.2023.delaware,state,corn,2023,Delaware,33196,32508,1,0,0
+full,corn.2023.georgia,state,corn,2023,Georgia,74820,76560,1,0,0
+full,corn.2023.idaho,state,corn,2023,Idaho,26520,23345,1,0,0
+full,corn.2023.illinois,state,corn,2023,Illinois,2271300,2276300,1,0,0
+full,corn.2023.indiana,state,corn,2023,Indiana,1049100,1077930,1,0,0
+full,corn.2023.iowa,state,corn,2023,Iowa,2618700,2522550,1,0,1
+full,corn.2023.kansas,state,corn,2023,Kansas,632400,612850,1,0,0
+full,corn.2023.kentucky,state,corn,2023,Kentucky,269700,280500,1,0,0
+full,corn.2023.louisiana,state,corn,2023,Louisiana,95485,119000,0,0,0
+full,corn.2023.maryland,state,corn,2023,Maryland,70310,72600,1,0,0
+full,corn.2023.michigan,state,corn,2023,Michigan,348500,346080,1,0,1
+full,corn.2023.minnesota,state,corn,2023,Minnesota,1464000,1513300,1,0,0
+full,corn.2023.mississippi,state,corn,2023,Mississippi,125300,139370,1,0,0
+full,corn.2023.missouri,state,corn,2023,Missouri,497640,561510,1,0,0
+full,corn.2023.nebraska,state,corn,2023,Nebraska,1685440,1729000,1,0,0
+full,corn.2023.new_york,state,corn,2023,New York,104000,95400,1,0,0
+full,corn.2023.north_carolina,state,corn,2023,North Carolina,138180,132300,1,0,1
+full,corn.2023.north_dakota,state,corn,2023,North Dakota,468000,543400,1,0,0
+full,corn.2023.ohio,state,corn,2023,Ohio,624570,673200,0,0,0
+full,corn.2023.oklahoma,state,corn,2023,Oklahoma,44550,50660,0,0,0
+full,corn.2023.pennsylvania,state,corn,2023,Pennsylvania,139230,106760,0,0,0
+full,corn.2023.south_carolina,state,corn,2023,South Carolina,51060,52500,1,0,0
+full,corn.2023.south_dakota,state,corn,2023,South Dakota,797500,854240,0,0,0
+full,corn.2023.tennessee,state,corn,2023,Tennessee,162540,153970,1,0,0
+full,corn.2023.texas,state,corn,2023,Texas,292600,256200,0,0,0
+full,corn.2023.united_states,national,corn,2023,United States,15110787,15340520,1,0,0
+full,corn.2023.virginia,state,corn,2023,Virginia,62400,58090,1,0,0
+full,corn.2023.washington,state,corn,2023,Washington,22050,18000,1,0,0
+full,corn.2023.wisconsin,state,corn,2023,Wisconsin,514600,552640,1,0,0
+full,corn.2024.alabama,state,corn,2024,Alabama,31590,30240,1,0,0
+full,corn.2024.arkansas,state,corn,2024,Arkansas,90210,89760,0,0,0
+full,corn.2024.colorado,state,corn,2024,Colorado,150400,136880,1,0,0
+full,corn.2024.delaware,state,corn,2024,Delaware,24786,27531,1,0,0
+full,corn.2024.georgia,state,corn,2024,Georgia,50660,49715,1,0,1
+full,corn.2024.idaho,state,corn,2024,Idaho,27500,22660,0,0,0
+full,corn.2024.illinois,state,corn,2024,Illinois,2396250,2311050,0,0,0
+full,corn.2024.indiana,state,corn,2024,Indiana,1047420,999900,1,0,0
+full,corn.2024.iowa,state,corn,2024,Iowa,2581150,2626950,1,0,0
+full,corn.2024.kansas,state,corn,2024,Kansas,742400,748200,1,0,0
+full,corn.2024.kentucky,state,corn,2024,Kentucky,239360,227840,0,0,0
+full,corn.2024.louisiana,state,corn,2024,Louisiana,82325,81400,1,0,0
+full,corn.2024.maryland,state,corn,2024,Maryland,55485,54340,1,0,0
+full,corn.2024.michigan,state,corn,2024,Michigan,336300,352950,1,0,0
+full,corn.2024.minnesota,state,corn,2024,Minnesota,1415250,1345020,0,0,0
+full,corn.2024.mississippi,state,corn,2024,Mississippi,88350,87420,1,0,0
+full,corn.2024.missouri,state,corn,2024,Missouri,590060,613050,1,0,0
+full,corn.2024.nebraska,state,corn,2024,Nebraska,1881800,1802920,1,0,1
+full,corn.2024.new_york,state,corn,2024,New York,94050,93795,1,0,0
+full,corn.2024.north_carolina,state,corn,2024,North Carolina,84000,70470,0,0,0
+full,corn.2024.north_dakota,state,corn,2024,North Dakota,524160,542360,1,0,1
+full,corn.2024.ohio,state,corn,2024,Ohio,595960,566400,1,0,0
+full,corn.2024.oklahoma,state,corn,2024,Oklahoma,55380,40180,0,0,0
+full,corn.2024.pennsylvania,state,corn,2024,Pennsylvania,91125,96600,1,0,0
+full,corn.2024.south_carolina,state,corn,2024,South Carolina,30875,30805,1,0,1
+full,corn.2024.south_dakota,state,corn,2024,South Dakota,852120,883960,0,0,0
+full,corn.2024.tennessee,state,corn,2024,Tennessee,105600,100320,0,0,0
+full,corn.2024.texas,state,corn,2024,Texas,208260,211680,1,0,0
+full,corn.2024.united_states,national,corn,2024,United States,15146590,14891756,1,0,0
+full,corn.2024.virginia,state,corn,2024,Virginia,35000,33060,1,0,0
+full,corn.2024.washington,state,corn,2024,Washington,22250,24205,1,0,0
+full,corn.2024.wisconsin,state,corn,2024,Wisconsin,538020,515040,0,0,0
+full,soybeans.2021.alabama,state,soybeans,2021,Alabama,13545,14030,1,0,0
+full,soybeans.2021.arkansas,state,soybeans,2021,Arkansas,149450,156000,0,0,0
+full,soybeans.2021.delaware,state,soybeans,2021,Delaware,7742,7803,1,0,0
+full,soybeans.2021.georgia,state,soybeans,2021,Georgia,5040,6210,0,0,0
+full,soybeans.2021.illinois,state,soybeans,2021,Illinois,681600,683150,1,0,0
+full,soybeans.2021.indiana,state,soybeans,2021,Indiana,341400,338400,1,0,0
+full,soybeans.2021.iowa,state,soybeans,2021,Iowa,569560,631890,1,0,0
+full,soybeans.2021.kansas,state,soybeans,2021,Kansas,186550,192000,1,0,1
+full,soybeans.2021.kentucky,state,soybeans,2021,Kentucky,104760,103040,1,0,0
+full,soybeans.2021.louisiana,state,soybeans,2021,Louisiana,55120,55120,1,1,1
+full,soybeans.2021.maryland,state,soybeans,2021,Maryland,24480,25705,0,0,0
+full,soybeans.2021.michigan,state,soybeans,2021,Michigan,109920,109140,1,0,0
+full,soybeans.2021.minnesota,state,soybeans,2021,Minnesota,328090,356260,1,0,0
+full,soybeans.2021.mississippi,state,soybeans,2021,Mississippi,119880,117180,1,0,0
+full,soybeans.2021.missouri,state,soybeans,2021,Missouri,292500,276360,0,0,0
+full,soybeans.2021.nebraska,state,soybeans,2021,Nebraska,321000,350910,0,0,0
+full,soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,4116,4554,1,0,1
+full,soybeans.2021.new_york,state,soybeans,2021,New York,17550,16960,0,0,0
+full,soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,61620,65200,1,0,1
+full,soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,171600,181560,1,0,0
+full,soybeans.2021.ohio,state,soybeans,2021,Ohio,283040,278160,1,0,0
+full,soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,14840,12305,1,0,0
+full,soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,33390,31535,1,0,0
+full,soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,12210,14630,0,0,0
+full,soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,212550,215600,1,0,0
+full,soybeans.2021.tennessee,state,soybeans,2021,Tennessee,79380,76000,1,0,0
+full,soybeans.2021.texas,state,soybeans,2021,Texas,5360,3800,1,0,0
+full,soybeans.2021.united_states,national,soybeans,2021,United States,4338853,4464492,1,0,0
+full,soybeans.2021.virginia,state,soybeans,2021,Virginia,26230,27140,1,0,0
+full,soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,106330,113850,1,0,0
+full,soybeans.2022.alabama,state,soybeans,2022,Alabama,14490,14555,1,0,0
+full,soybeans.2022.arkansas,state,soybeans,2022,Arkansas,168010,163280,0,0,0
+full,soybeans.2022.delaware,state,soybeans,2022,Delaware,7038,6794,0,0,0
+full,soybeans.2022.georgia,state,soybeans,2022,Georgia,5500,6478,1,0,0
+full,soybeans.2022.illinois,state,soybeans,2022,Illinois,732600,677250,0,0,0
+full,soybeans.2022.indiana,state,soybeans,2022,Indiana,349800,335225,0,0,0
+full,soybeans.2022.iowa,state,soybeans,2022,Iowa,592760,586755,1,0,1
+full,soybeans.2022.kansas,state,soybeans,2022,Kansas,198000,129800,0,0,0
+full,soybeans.2022.kentucky,state,soybeans,2022,Kentucky,110160,98940,1,0,0
+full,soybeans.2022.louisiana,state,soybeans,2022,Louisiana,58760,56870,0,0,0
+full,soybeans.2022.maryland,state,soybeans,2022,Maryland,25705,21930,0,0,0
+full,soybeans.2022.michigan,state,soybeans,2022,Michigan,104810,105280,1,0,0
+full,soybeans.2022.minnesota,state,soybeans,2022,Minnesota,371500,369500,1,0,0
+full,soybeans.2022.mississippi,state,soybeans,2022,Mississippi,124850,123660,1,0,0
+full,soybeans.2022.missouri,state,soybeans,2022,Missouri,286650,274820,1,0,0
+full,soybeans.2022.nebraska,state,soybeans,2022,Nebraska,305250,276850,1,0,0
+full,soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,3888,3024,0,0,0
+full,soybeans.2022.new_york,state,soybeans,2022,New York,16575,14625,1,0,0
+full,soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,66230,64680,1,0,1
+full,soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,197750,198450,1,0,1
+full,soybeans.2022.ohio,state,soybeans,2022,Ohio,281010,281940,1,0,0
+full,soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,8740,6460,1,0,0
+full,soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,29750,25370,1,0,0
+full,soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,13475,14615,1,0,0
+full,soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,230050,192660,0,0,0
+full,soybeans.2022.tennessee,state,soybeans,2022,Tennessee,77880,77760,1,0,0
+full,soybeans.2022.texas,state,soybeans,2022,Texas,2400,1700,1,0,0
+full,soybeans.2022.united_states,national,soybeans,2022,United States,4530561,4270381,1,0,0
+full,soybeans.2022.virginia,state,soybeans,2022,Virginia,31490,25010,1,0,0
+full,soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,115440,116100,1,0,0
+full,soybeans.2023.alabama,state,soybeans,2023,Alabama,16590,14620,1,0,1
+full,soybeans.2023.arkansas,state,soybeans,2023,Arkansas,152110,159300,0,0,0
+full,soybeans.2023.delaware,state,soybeans,2023,Delaware,7400,6808,1,0,1
+full,soybeans.2023.georgia,state,soybeans,2023,Georgia,6930,6665,1,0,0
+full,soybeans.2023.illinois,state,soybeans,2023,Illinois,616900,648900,0,0,0
+full,soybeans.2023.indiana,state,soybeans,2023,Indiana,328800,334280,0,0,0
+full,soybeans.2023.iowa,state,soybeans,2023,Iowa,557960,573040,0,0,0
+full,soybeans.2023.kansas,state,soybeans,2023,Kansas,147000,103480,0,0,0
+full,soybeans.2023.kentucky,state,soybeans,2023,Kentucky,103950,100100,1,0,0
+full,soybeans.2023.louisiana,state,soybeans,2023,Louisiana,53410,39200,0,0,0
+full,soybeans.2023.maryland,state,soybeans,2023,Maryland,23520,21620,1,0,0
+full,soybeans.2023.michigan,state,soybeans,2023,Michigan,93840,92920,1,0,0
+full,soybeans.2023.minnesota,state,soybeans,2023,Minnesota,364070,349440,0,0,0
+full,soybeans.2023.mississippi,state,soybeans,2023,Mississippi,127120,119280,0,0,0
+full,soybeans.2023.missouri,state,soybeans,2023,Missouri,249750,264960,0,0,0
+full,soybeans.2023.nebraska,state,soybeans,2023,Nebraska,316100,266770,1,0,0
+full,soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,4860,4214,1,0,1
+full,soybeans.2023.new_york,state,soybeans,2023,New York,17940,17340,1,0,1
+full,soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,65600,62370,0,0,0
+full,soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,184800,218680,0,0,0
+full,soybeans.2023.ohio,state,soybeans,2023,Ohio,278160,274340,1,0,1
+full,soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,16120,10400,1,0,0
+full,soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,29890,26320,1,0,0
+full,soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,16150,15015,1,0,0
+full,soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,220500,223080,1,0,0
+full,soybeans.2023.tennessee,state,soybeans,2023,Tennessee,76930,80070,1,0,0
+full,soybeans.2023.texas,state,soybeans,2023,Texas,3150,2125,1,0,0
+full,soybeans.2023.united_states,national,soybeans,2023,United States,4205450,4162057,1,0,0
+full,soybeans.2023.virginia,state,soybeans,2023,Virginia,22400,21660,1,0,1
+full,soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,103500,105060,1,0,0
+full,soybeans.2024.alabama,state,soybeans,2024,Alabama,13135,10850,1,0,0
+full,soybeans.2024.arkansas,state,soybeans,2024,Arkansas,172140,166100,0,0,0
+full,soybeans.2024.delaware,state,soybeans,2024,Delaware,6273,6885,1,0,0
+full,soybeans.2024.georgia,state,soybeans,2024,Georgia,7095,7426,1,0,0
+full,soybeans.2024.illinois,state,soybeans,2024,Illinois,709500,688000,1,0,1
+full,soybeans.2024.indiana,state,soybeans,2024,Indiana,358360,341020,1,0,1
+full,soybeans.2024.iowa,state,soybeans,2024,Iowa,608170,597600,1,0,1
+full,soybeans.2024.kansas,state,soybeans,2024,Kansas,170240,155050,1,0,1
+full,soybeans.2024.kentucky,state,soybeans,2024,Kentucky,112200,97440,0,0,0
+full,soybeans.2024.louisiana,state,soybeans,2024,Louisiana,51940,55120,0,0,0
+full,soybeans.2024.maryland,state,soybeans,2024,Maryland,22310,21340,1,0,1
+full,soybeans.2024.michigan,state,soybeans,2024,Michigan,106820,108290,1,0,1
+full,soybeans.2024.minnesota,state,soybeans,2024,Minnesota,359170,329400,0,0,0
+full,soybeans.2024.mississippi,state,soybeans,2024,Mississippi,131660,127120,0,0,0
+full,soybeans.2024.missouri,state,soybeans,2024,Missouri,297330,288610,1,0,1
+full,soybeans.2024.nebraska,state,soybeans,2024,Nebraska,309750,301300,0,0,0
+full,soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,3502,4429,1,0,0
+full,soybeans.2024.new_york,state,soybeans,2024,New York,18615,18615,1,1,1
+full,soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,58320,62400,1,0,0
+full,soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,237600,245625,1,0,0
+full,soybeans.2024.ohio,state,soybeans,2024,Ohio,296770,254000,1,0,0
+full,soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,13650,8100,0,0,0
+full,soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,27000,27900,1,0,1
+full,soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,14440,12920,1,0,1
+full,soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,253800,231340,0,0,0
+full,soybeans.2024.tennessee,state,soybeans,2024,Tennessee,88200,75600,1,0,0
+full,soybeans.2024.texas,state,soybeans,2024,Texas,3040,2368,1,0,0
+full,soybeans.2024.united_states,national,soybeans,2024,United States,4589190,4374228,1,0,0
+full,soybeans.2024.virginia,state,soybeans,2024,Virginia,25800,26180,1,0,0
+full,soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,112360,103200,1,0,1
+first_annual,corn.2021.alabama,state,corn,2021,Alabama,56100,56235,1,0,0
+first_annual,corn.2021.arkansas,state,corn,2021,Arkansas,129940,152720,1,0,1
+first_annual,corn.2021.california,state,corn,2021,California,20000,9400,0,0,0
+first_annual,corn.2021.colorado,state,corn,2021,Colorado,145600,148350,1,0,0
+first_annual,corn.2021.delaware,state,corn,2021,Delaware,27200,31648,0,0,0
+first_annual,corn.2021.georgia,state,corn,2021,Georgia,71400,80990,0,0,0
+first_annual,corn.2021.idaho,state,corn,2021,Idaho,22880,25200,1,0,0
+first_annual,corn.2021.illinois,state,corn,2021,Illinois,2354000,2191700,0,0,0
+first_annual,corn.2021.indiana,state,corn,2021,Indiana,1018500,1027650,1,0,1
+first_annual,corn.2021.iowa,state,corn,2021,Iowa,2441450,2552250,0,0,0
+first_annual,corn.2021.kansas,state,corn,2021,Kansas,745200,750600,1,0,0
+first_annual,corn.2021.kentucky,state,corn,2021,Kentucky,265350,276480,0,0,0
+first_annual,corn.2021.louisiana,state,corn,2021,Louisiana,101205,103395,1,0,0
+first_annual,corn.2021.maryland,state,corn,2021,Maryland,63960,74375,1,0,0
+first_annual,corn.2021.michigan,state,corn,2021,Michigan,319410,346260,1,0,0
+first_annual,corn.2021.minnesota,state,corn,2021,Minnesota,1328000,1395520,1,0,0
+first_annual,corn.2021.mississippi,state,corn,2021,Mississippi,111020,126700,1,0,0
+first_annual,corn.2021.missouri,state,corn,2021,Missouri,530100,548800,1,0,0
+first_annual,corn.2021.nebraska,state,corn,2021,Nebraska,1748400,1854640,0,0,0
+first_annual,corn.2021.new_york,state,corn,2021,New York,83000,97695,0,0,0
+first_annual,corn.2021.north_carolina,state,corn,2021,North Carolina,128310,134845,0,0,0
+first_annual,corn.2021.north_dakota,state,corn,2021,North Dakota,355100,381150,1,0,1
+first_annual,corn.2021.ohio,state,corn,2021,Ohio,652340,644620,1,0,0
+first_annual,corn.2021.oklahoma,state,corn,2021,Oklahoma,43500,44250,1,0,0
+first_annual,corn.2021.pennsylvania,state,corn,2021,Pennsylvania,147600,167310,1,0,0
+first_annual,corn.2021.south_carolina,state,corn,2021,South Carolina,53600,52820,1,0,1
+first_annual,corn.2021.south_dakota,state,corn,2021,South Dakota,738150,739800,1,0,0
+first_annual,corn.2021.tennessee,state,corn,2021,Tennessee,169540,163200,1,0,0
+first_annual,corn.2021.texas,state,corn,2021,Texas,246500,236800,0,0,0
+first_annual,corn.2021.united_states,national,corn,2021,United States,14750368,15115170,0,0,0
+first_annual,corn.2021.virginia,state,corn,2021,Virginia,60000,59200,1,0,0
+first_annual,corn.2021.washington,state,corn,2021,Washington,16875,21080,1,0,1
+first_annual,corn.2021.wisconsin,state,corn,2021,Wisconsin,484300,547200,0,0,0
+first_annual,corn.2022.alabama,state,corn,2022,Alabama,38860,34220,1,0,0
+first_annual,corn.2022.arkansas,state,corn,2022,Arkansas,122820,120235,0,0,0
+first_annual,corn.2022.california,state,corn,2022,California,4400,3540,0,0,0
+first_annual,corn.2022.colorado,state,corn,2022,Colorado,142780,118580,1,0,0
+first_annual,corn.2022.delaware,state,corn,2022,Delaware,27864,28390,1,0,1
+first_annual,corn.2022.georgia,state,corn,2022,Georgia,64740,67375,1,0,0
+first_annual,corn.2022.idaho,state,corn,2022,Idaho,25200,23760,1,0,0
+first_annual,corn.2022.illinois,state,corn,2022,Illinois,2121350,2268400,0,0,0
+first_annual,corn.2022.indiana,state,corn,2022,Indiana,935550,974700,0,0,0
+first_annual,corn.2022.iowa,state,corn,2022,Iowa,2511250,2480000,1,0,0
+first_annual,corn.2022.kansas,state,corn,2022,Kansas,621150,510600,1,0,0
+first_annual,corn.2022.kentucky,state,corn,2022,Kentucky,204330,210600,1,0,0
+first_annual,corn.2022.louisiana,state,corn,2022,Louisiana,84875,73950,1,0,0
+first_annual,corn.2022.maryland,state,corn,2022,Maryland,70520,62700,1,0,0
+first_annual,corn.2022.michigan,state,corn,2022,Michigan,321300,336000,1,0,0
+first_annual,corn.2022.minnesota,state,corn,2022,Minnesota,1486100,1460550,1,0,0
+first_annual,corn.2022.mississippi,state,corn,2022,Mississippi,105020,93225,1,0,0
+first_annual,corn.2022.missouri,state,corn,2022,Missouri,524790,502320,1,0,0
+first_annual,corn.2022.nebraska,state,corn,2022,Nebraska,1701400,1455300,0,0,0
+first_annual,corn.2022.new_york,state,corn,2022,New York,88500,80500,1,0,0
+first_annual,corn.2022.north_carolina,state,corn,2022,North Carolina,90720,98910,1,0,0
+first_annual,corn.2022.north_dakota,state,corn,2022,North Dakota,398750,349770,1,0,0
+first_annual,corn.2022.ohio,state,corn,2022,Ohio,602300,594660,1,0,1
+first_annual,corn.2022.oklahoma,state,corn,2022,Oklahoma,42900,24400,1,0,0
+first_annual,corn.2022.pennsylvania,state,corn,2022,Pennsylvania,139830,117600,0,0,0
+first_annual,corn.2022.south_carolina,state,corn,2022,South Carolina,38400,36600,0,0,0
+first_annual,corn.2022.south_dakota,state,corn,2022,South Dakota,793800,661320,1,0,0
+first_annual,corn.2022.tennessee,state,corn,2022,Tennessee,119600,103350,1,0,0
+first_annual,corn.2022.texas,state,corn,2022,Texas,228000,152950,0,0,0
+first_annual,corn.2022.united_states,national,corn,2022,United States,14358679,13729719,1,0,0
+first_annual,corn.2022.virginia,state,corn,2022,Virginia,62400,56780,1,0,0
+first_annual,corn.2022.washington,state,corn,2022,Washington,24225,16500,1,0,0
+first_annual,corn.2022.wisconsin,state,corn,2022,Wisconsin,555000,545400,1,0,0
+first_annual,corn.2023.alabama,state,corn,2023,Alabama,55650,52480,1,0,0
+first_annual,corn.2023.arkansas,state,corn,2023,Arkansas,156600,151890,1,0,0
+first_annual,corn.2023.california,state,corn,2023,California,6880,7120,1,0,1
+first_annual,corn.2023.colorado,state,corn,2023,Colorado,130000,123830,1,0,0
+first_annual,corn.2023.delaware,state,corn,2023,Delaware,33196,32508,1,0,0
+first_annual,corn.2023.georgia,state,corn,2023,Georgia,74820,76560,1,0,0
+first_annual,corn.2023.idaho,state,corn,2023,Idaho,26520,23345,1,0,0
+first_annual,corn.2023.illinois,state,corn,2023,Illinois,2271300,2276300,1,0,0
+first_annual,corn.2023.indiana,state,corn,2023,Indiana,1049100,1077930,1,0,0
+first_annual,corn.2023.iowa,state,corn,2023,Iowa,2618700,2522550,1,0,1
+first_annual,corn.2023.kansas,state,corn,2023,Kansas,632400,612850,1,0,0
+first_annual,corn.2023.kentucky,state,corn,2023,Kentucky,269700,280500,1,0,0
+first_annual,corn.2023.louisiana,state,corn,2023,Louisiana,95485,119000,0,0,0
+first_annual,corn.2023.maryland,state,corn,2023,Maryland,70310,72600,1,0,0
+first_annual,corn.2023.michigan,state,corn,2023,Michigan,348500,346080,1,0,1
+first_annual,corn.2023.minnesota,state,corn,2023,Minnesota,1464000,1513300,1,0,0
+first_annual,corn.2023.mississippi,state,corn,2023,Mississippi,125300,139370,1,0,0
+first_annual,corn.2023.missouri,state,corn,2023,Missouri,497640,561510,1,0,0
+first_annual,corn.2023.nebraska,state,corn,2023,Nebraska,1685440,1729000,1,0,0
+first_annual,corn.2023.new_york,state,corn,2023,New York,104000,95400,1,0,0
+first_annual,corn.2023.north_carolina,state,corn,2023,North Carolina,138180,132300,1,0,1
+first_annual,corn.2023.north_dakota,state,corn,2023,North Dakota,468000,543400,1,0,0
+first_annual,corn.2023.ohio,state,corn,2023,Ohio,624570,673200,0,0,0
+first_annual,corn.2023.oklahoma,state,corn,2023,Oklahoma,44550,50660,0,0,0
+first_annual,corn.2023.pennsylvania,state,corn,2023,Pennsylvania,139230,106760,0,0,0
+first_annual,corn.2023.south_carolina,state,corn,2023,South Carolina,51060,52500,1,0,0
+first_annual,corn.2023.south_dakota,state,corn,2023,South Dakota,797500,854240,0,0,0
+first_annual,corn.2023.tennessee,state,corn,2023,Tennessee,162540,153970,1,0,0
+first_annual,corn.2023.texas,state,corn,2023,Texas,292600,256200,0,0,0
+first_annual,corn.2023.united_states,national,corn,2023,United States,15110787,15341595,1,0,0
+first_annual,corn.2023.virginia,state,corn,2023,Virginia,62400,58875,1,0,0
+first_annual,corn.2023.washington,state,corn,2023,Washington,22050,18000,1,0,0
+first_annual,corn.2023.wisconsin,state,corn,2023,Wisconsin,514600,552640,1,0,0
+first_annual,corn.2024.alabama,state,corn,2024,Alabama,31590,29120,1,0,0
+first_annual,corn.2024.arkansas,state,corn,2024,Arkansas,90210,89760,0,0,0
+first_annual,corn.2024.colorado,state,corn,2024,Colorado,150400,136880,1,0,0
+first_annual,corn.2024.delaware,state,corn,2024,Delaware,24786,27702,1,0,0
+first_annual,corn.2024.georgia,state,corn,2024,Georgia,50660,49715,1,0,1
+first_annual,corn.2024.idaho,state,corn,2024,Idaho,27500,24720,0,0,0
+first_annual,corn.2024.illinois,state,corn,2024,Illinois,2396250,2311050,0,0,0
+first_annual,corn.2024.indiana,state,corn,2024,Indiana,1047420,999900,1,0,0
+first_annual,corn.2024.iowa,state,corn,2024,Iowa,2581150,2626950,1,0,0
+first_annual,corn.2024.kansas,state,corn,2024,Kansas,742400,748200,1,0,0
+first_annual,corn.2024.kentucky,state,corn,2024,Kentucky,239360,227840,0,0,0
+first_annual,corn.2024.louisiana,state,corn,2024,Louisiana,82325,81400,1,0,0
+first_annual,corn.2024.maryland,state,corn,2024,Maryland,55485,55770,1,0,0
+first_annual,corn.2024.michigan,state,corn,2024,Michigan,336300,345710,1,0,0
+first_annual,corn.2024.minnesota,state,corn,2024,Minnesota,1415250,1345020,0,0,0
+first_annual,corn.2024.mississippi,state,corn,2024,Mississippi,88350,87420,1,0,0
+first_annual,corn.2024.missouri,state,corn,2024,Missouri,590060,603900,1,0,0
+first_annual,corn.2024.nebraska,state,corn,2024,Nebraska,1881800,1802920,1,0,1
+first_annual,corn.2024.new_york,state,corn,2024,New York,94050,96330,1,0,0
+first_annual,corn.2024.north_carolina,state,corn,2024,North Carolina,84000,70905,0,0,0
+first_annual,corn.2024.north_dakota,state,corn,2024,North Dakota,524160,542360,1,0,1
+first_annual,corn.2024.ohio,state,corn,2024,Ohio,595960,566400,1,0,0
+first_annual,corn.2024.oklahoma,state,corn,2024,Oklahoma,55380,40180,0,0,0
+first_annual,corn.2024.pennsylvania,state,corn,2024,Pennsylvania,91125,91080,1,0,0
+first_annual,corn.2024.south_carolina,state,corn,2024,South Carolina,30875,29795,1,0,1
+first_annual,corn.2024.south_dakota,state,corn,2024,South Dakota,852120,883960,0,0,0
+first_annual,corn.2024.tennessee,state,corn,2024,Tennessee,105600,100320,0,0,0
+first_annual,corn.2024.texas,state,corn,2024,Texas,208260,208320,1,0,0
+first_annual,corn.2024.united_states,national,corn,2024,United States,15146590,14866744,1,0,0
+first_annual,corn.2024.virginia,state,corn,2024,Virginia,35000,34770,1,0,0
+first_annual,corn.2024.washington,state,corn,2024,Washington,22250,20680,0,0,0
+first_annual,corn.2024.wisconsin,state,corn,2024,Wisconsin,538020,515040,0,0,0
+first_annual,soybeans.2021.alabama,state,soybeans,2021,Alabama,13545,14030,1,0,0
+first_annual,soybeans.2021.arkansas,state,soybeans,2021,Arkansas,149450,153510,0,0,0
+first_annual,soybeans.2021.delaware,state,soybeans,2021,Delaware,7742,7803,1,0,0
+first_annual,soybeans.2021.georgia,state,soybeans,2021,Georgia,5040,6210,0,0,0
+first_annual,soybeans.2021.illinois,state,soybeans,2021,Illinois,681600,672640,0,0,0
+first_annual,soybeans.2021.indiana,state,soybeans,2021,Indiana,341400,335580,1,0,0
+first_annual,soybeans.2021.iowa,state,soybeans,2021,Iowa,569560,621860,1,0,0
+first_annual,soybeans.2021.kansas,state,soybeans,2021,Kansas,186550,189600,1,0,0
+first_annual,soybeans.2021.kentucky,state,soybeans,2021,Kentucky,104760,103040,1,0,0
+first_annual,soybeans.2021.louisiana,state,soybeans,2021,Louisiana,55120,55120,1,1,1
+first_annual,soybeans.2021.maryland,state,soybeans,2021,Maryland,24480,25705,0,0,0
+first_annual,soybeans.2021.michigan,state,soybeans,2021,Michigan,109920,109140,1,0,0
+first_annual,soybeans.2021.minnesota,state,soybeans,2021,Minnesota,328090,356260,1,0,0
+first_annual,soybeans.2021.mississippi,state,soybeans,2021,Mississippi,119880,117720,1,0,0
+first_annual,soybeans.2021.missouri,state,soybeans,2021,Missouri,292500,276850,0,0,0
+first_annual,soybeans.2021.nebraska,state,soybeans,2021,Nebraska,321000,350910,0,0,0
+first_annual,soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,4116,4554,1,0,1
+first_annual,soybeans.2021.new_york,state,soybeans,2021,New York,17550,16960,0,0,0
+first_annual,soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,61620,65600,0,0,0
+first_annual,soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,171600,181560,1,0,0
+first_annual,soybeans.2021.ohio,state,soybeans,2021,Ohio,283040,275720,1,0,0
+first_annual,soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,14840,12305,1,0,0
+first_annual,soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,33390,31535,1,0,0
+first_annual,soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,12210,14630,0,0,0
+first_annual,soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,212550,215600,1,0,0
+first_annual,soybeans.2021.tennessee,state,soybeans,2021,Tennessee,79380,76000,1,0,0
+first_annual,soybeans.2021.texas,state,soybeans,2021,Texas,5360,3800,1,0,0
+first_annual,soybeans.2021.united_states,national,soybeans,2021,United States,4338853,4435232,1,0,0
+first_annual,soybeans.2021.virginia,state,soybeans,2021,Virginia,26230,27140,1,0,0
+first_annual,soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,106330,113850,1,0,0
+first_annual,soybeans.2022.alabama,state,soybeans,2022,Alabama,14490,14555,1,0,0
+first_annual,soybeans.2022.arkansas,state,soybeans,2022,Arkansas,168010,163800,0,0,0
+first_annual,soybeans.2022.delaware,state,soybeans,2022,Delaware,7038,6794,0,0,0
+first_annual,soybeans.2022.georgia,state,soybeans,2022,Georgia,5500,6560,1,0,0
+first_annual,soybeans.2022.illinois,state,soybeans,2022,Illinois,732600,677250,0,0,0
+first_annual,soybeans.2022.indiana,state,soybeans,2022,Indiana,349800,335225,0,0,0
+first_annual,soybeans.2022.iowa,state,soybeans,2022,Iowa,592760,586755,1,0,1
+first_annual,soybeans.2022.kansas,state,soybeans,2022,Kansas,198000,132275,0,0,0
+first_annual,soybeans.2022.kentucky,state,soybeans,2022,Kentucky,110160,98940,1,0,0
+first_annual,soybeans.2022.louisiana,state,soybeans,2022,Louisiana,58760,56870,0,0,0
+first_annual,soybeans.2022.maryland,state,soybeans,2022,Maryland,25705,21930,0,0,0
+first_annual,soybeans.2022.michigan,state,soybeans,2022,Michigan,104810,105280,1,0,0
+first_annual,soybeans.2022.minnesota,state,soybeans,2022,Minnesota,371500,369500,1,0,0
+first_annual,soybeans.2022.mississippi,state,soybeans,2022,Mississippi,124850,123660,1,0,0
+first_annual,soybeans.2022.missouri,state,soybeans,2022,Missouri,286650,275730,1,0,0
+first_annual,soybeans.2022.nebraska,state,soybeans,2022,Nebraska,305250,278320,1,0,0
+first_annual,soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,3888,3024,0,0,0
+first_annual,soybeans.2022.new_york,state,soybeans,2022,New York,16575,14625,1,0,0
+first_annual,soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,66230,65065,1,0,1
+first_annual,soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,197750,198450,1,0,1
+first_annual,soybeans.2022.ohio,state,soybeans,2022,Ohio,281010,281940,1,0,0
+first_annual,soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,8740,6545,1,0,0
+first_annual,soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,29750,25370,1,0,0
+first_annual,soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,13475,14430,1,0,0
+first_annual,soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,230050,192660,0,0,0
+first_annual,soybeans.2022.tennessee,state,soybeans,2022,Tennessee,77880,77760,1,0,0
+first_annual,soybeans.2022.texas,state,soybeans,2022,Texas,2400,1700,1,0,0
+first_annual,soybeans.2022.united_states,national,soybeans,2022,United States,4530561,4276123,1,0,0
+first_annual,soybeans.2022.virginia,state,soybeans,2022,Virginia,31490,25010,1,0,0
+first_annual,soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,115440,116100,1,0,0
+first_annual,soybeans.2023.alabama,state,soybeans,2023,Alabama,16590,14835,1,0,1
+first_annual,soybeans.2023.arkansas,state,soybeans,2023,Arkansas,152110,159300,0,0,0
+first_annual,soybeans.2023.delaware,state,soybeans,2023,Delaware,7400,6808,1,0,1
+first_annual,soybeans.2023.georgia,state,soybeans,2023,Georgia,6930,6665,1,0,0
+first_annual,soybeans.2023.illinois,state,soybeans,2023,Illinois,616900,648900,0,0,0
+first_annual,soybeans.2023.indiana,state,soybeans,2023,Indiana,328800,334280,0,0,0
+first_annual,soybeans.2023.iowa,state,soybeans,2023,Iowa,557960,573040,0,0,0
+first_annual,soybeans.2023.kansas,state,soybeans,2023,Kansas,147000,104780,0,0,0
+first_annual,soybeans.2023.kentucky,state,soybeans,2023,Kentucky,103950,100100,1,0,0
+first_annual,soybeans.2023.louisiana,state,soybeans,2023,Louisiana,53410,39200,0,0,0
+first_annual,soybeans.2023.maryland,state,soybeans,2023,Maryland,23520,21620,1,0,0
+first_annual,soybeans.2023.michigan,state,soybeans,2023,Michigan,93840,93380,1,0,0
+first_annual,soybeans.2023.minnesota,state,soybeans,2023,Minnesota,364070,349440,0,0,0
+first_annual,soybeans.2023.mississippi,state,soybeans,2023,Mississippi,127120,119280,0,0,0
+first_annual,soybeans.2023.missouri,state,soybeans,2023,Missouri,249750,264960,0,0,0
+first_annual,soybeans.2023.nebraska,state,soybeans,2023,Nebraska,316100,266770,1,0,0
+first_annual,soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,4860,4214,1,0,1
+first_annual,soybeans.2023.new_york,state,soybeans,2023,New York,17940,17340,1,0,1
+first_annual,soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,65600,62755,0,0,0
+first_annual,soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,184800,218680,0,0,0
+first_annual,soybeans.2023.ohio,state,soybeans,2023,Ohio,278160,274340,1,0,1
+first_annual,soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,16120,10660,1,0,0
+first_annual,soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,29890,26320,1,0,0
+first_annual,soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,16150,15015,1,0,0
+first_annual,soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,220500,223080,1,0,0
+first_annual,soybeans.2023.tennessee,state,soybeans,2023,Tennessee,76930,80070,1,0,0
+first_annual,soybeans.2023.texas,state,soybeans,2023,Texas,3150,2125,1,0,0
+first_annual,soybeans.2023.united_states,national,soybeans,2023,United States,4205450,4164677,1,0,0
+first_annual,soybeans.2023.virginia,state,soybeans,2023,Virginia,22400,21660,1,0,1
+first_annual,soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,103500,105060,1,0,0
+first_annual,soybeans.2024.alabama,state,soybeans,2024,Alabama,13135,10850,1,0,0
+first_annual,soybeans.2024.arkansas,state,soybeans,2024,Arkansas,172140,166100,0,0,0
+first_annual,soybeans.2024.delaware,state,soybeans,2024,Delaware,6273,6885,1,0,0
+first_annual,soybeans.2024.georgia,state,soybeans,2024,Georgia,7095,7614,1,0,0
+first_annual,soybeans.2024.illinois,state,soybeans,2024,Illinois,709500,688000,1,0,1
+first_annual,soybeans.2024.indiana,state,soybeans,2024,Indiana,358360,341020,1,0,1
+first_annual,soybeans.2024.iowa,state,soybeans,2024,Iowa,608170,597600,1,0,1
+first_annual,soybeans.2024.kansas,state,soybeans,2024,Kansas,170240,154700,1,0,1
+first_annual,soybeans.2024.kentucky,state,soybeans,2024,Kentucky,112200,97920,0,0,0
+first_annual,soybeans.2024.louisiana,state,soybeans,2024,Louisiana,51940,55120,0,0,0
+first_annual,soybeans.2024.maryland,state,soybeans,2024,Maryland,22310,21340,1,0,1
+first_annual,soybeans.2024.michigan,state,soybeans,2024,Michigan,106820,106820,1,1,1
+first_annual,soybeans.2024.minnesota,state,soybeans,2024,Minnesota,359170,329400,0,0,0
+first_annual,soybeans.2024.mississippi,state,soybeans,2024,Mississippi,131660,127120,0,0,0
+first_annual,soybeans.2024.missouri,state,soybeans,2024,Missouri,297330,286160,1,0,1
+first_annual,soybeans.2024.nebraska,state,soybeans,2024,Nebraska,309750,301300,0,0,0
+first_annual,soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,3502,4429,1,0,0
+first_annual,soybeans.2024.new_york,state,soybeans,2024,New York,18615,18615,1,1,1
+first_annual,soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,58320,62790,0,0,0
+first_annual,soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,237600,245625,1,0,0
+first_annual,soybeans.2024.ohio,state,soybeans,2024,Ohio,296770,251500,0,0,0
+first_annual,soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,13650,8100,0,0,0
+first_annual,soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,27000,27000,1,1,1
+first_annual,soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,14440,12920,1,0,1
+first_annual,soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,253800,231340,0,0,0
+first_annual,soybeans.2024.tennessee,state,soybeans,2024,Tennessee,88200,75600,1,0,0
+first_annual,soybeans.2024.texas,state,soybeans,2024,Texas,3040,2464,1,0,0
+first_annual,soybeans.2024.united_states,national,soybeans,2024,United States,4589190,4366492,0,0,0
+first_annual,soybeans.2024.virginia,state,soybeans,2024,Virginia,25800,26400,0,0,0
+first_annual,soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,112360,101760,1,0,1

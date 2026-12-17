@@ -1,0 +1,8 @@
+(set-logic QF_LIA)
+(declare-const v0 Int)
+(declare-const v1 Int)
+(define-fun m0_1 () Int (- v1 v0))
+(define-fun s0 () Int (* 1 m0_1))
+(assert true)
+(assert (not (and (= v0 v0) (= (+ m0_1 v0) v1))))
+(check-sat)

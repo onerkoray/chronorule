@@ -1,0 +1,37 @@
+registry example award
+edition A 2026-01-01 example.first
+node gross r10 2026-01-01 -
+rule gross
+input quantity count
+const rate bps 1000
+mul earned quantity rate even
+emit earned
+end
+node award c1400 2026-01-01 -
+use subtotal gross earned
+rule award
+input subtotal count
+input bonus count
+const limit count 1400
+add gross_total subtotal bonus
+min total gross_total limit
+emit total
+end
+edition B 2026-04-01 example.revision
+node gross r12 2026-01-01 -
+rule gross
+input quantity count
+const rate bps 1200
+mul earned quantity rate even
+emit earned
+end
+node award c1200 2026-01-01 -
+use subtotal gross earned
+rule award
+input subtotal count
+input bonus count
+const limit count 1200
+add gross_total subtotal bonus
+min total gross_total limit
+emit total
+end

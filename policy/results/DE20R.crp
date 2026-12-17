@@ -1,0 +1,16 @@
+registry DE20R levy
+edition original 2020-06-29 de20
+node levy r700 2020-06-30 2020-07-01
+rule computation
+input base count
+const rate bps 700
+mul amount base rate even
+emit amount
+end
+node levy r500 2020-07-01 2020-07-03
+rule computation
+input base count
+const rate bps 500
+mul amount base rate even
+emit amount
+end

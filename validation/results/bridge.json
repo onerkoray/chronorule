@@ -1,0 +1,15 @@
+{
+  "inputs": "db525497f9441e596569232b622418c832c6df7efc0cde458dbe86bd355be99d",
+  "kinds": {
+    "basis": 511,
+    "min_i128": 2,
+    "negative": 9,
+    "overflow": 9,
+    "safe": 9,
+    "signed": 108
+  },
+  "outputs": "2b03ba3b607f511ac89e32156941b0df6ea194fd004688bd4858679e97f4f4f7",
+  "probe": "d3a8c661fb194d20010bd846720ef5236ed46a09b0989c1c23b6d2069638e48f",
+  "source": "7e3be87fa350353b148ecce1f37c9ee4a0ebea1252a9e4d793f0c079d5e87924",
+  "total": 648
+}

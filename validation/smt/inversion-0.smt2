@@ -1,0 +1,5 @@
+(set-logic QF_LIA)
+(declare-const v0 Int)
+(assert true)
+(assert (not (= v0 v0)))
+(check-sat)

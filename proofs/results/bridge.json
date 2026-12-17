@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "arithmetic_overflows": 75,
+    "kernel": 639,
+    "ledger-forward": 36,
+    "ledger-future": 18,
+    "ledger-original": 36,
+    "ledger-reverse": 36,
+    "overflow": 9,
+    "policy": 32,
+    "policy-window": 210,
+    "research": 2225,
+    "round-away": 242,
+    "round-even": 242,
+    "round-floor": 242,
+    "synthetic": 328
+  },
+  "effect_records": 3233,
+  "lean_rows": 4286,
+  "registry_records": 1062,
+  "sha256": {
+    "effect_replies": "3e4b296689b53aa77f42369acecdcf69ade0912823c132e9e2a755eb97125caf",
+    "effect_requests": "da4b9b1dfa2ade525e71a8839632731b02ce2166d3963c0d852609e9567241c7",
+    "lean_replies": "4ff11bbe2187cf8c6300210cbbc08f388d2d27368e66a6d18ba25a5f63947004",
+    "lean_requests": "9c006941346b9f94e186621354881934c81f5b8f4a660f5578b57582113118f8",
+    "registry_replies": "2c560611e9ebc23b84a58c87b0d7c1142c9a79459ea46e003493c930d5312a66",
+    "registry_requests": "61ab8f1b349b60eee52e2dd92903e5c98b6dcdca5b4b1f5cd35e543b842e57fe"
+  }
+}

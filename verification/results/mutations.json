@@ -1,0 +1,163 @@
+[
+  {
+    "id": "cut_exclusive",
+    "unit": "registry",
+    "original": "e.admitted <= cut",
+    "mutant": "e.admitted < cut",
+    "index": 4,
+    "candidates": 12,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p a 2024-02-28 2024-03-01\nrule p\ninput x count\nconst k count 1\nadd y x k\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,2024-03-01,0,count,s\n",
+      "m",
+      "2024-02-28",
+      "2024-02-28"
+    ],
+    "expected": "value 1, known end open",
+    "observed": "ERROR no_edition",
+    "baseline_sha256": "0ecf913461996a4c1e8563b941949fe4e7e3c2fdbb4e9591109b68b999245587",
+    "mutant_sha256": "0eaccf95c560145a7a8fd50d29867ab31311102eb8e08e1e2395e4cf89825754"
+  },
+  {
+    "id": "closed_end",
+    "unit": "registry",
+    "original": "on < r.end",
+    "mutant": "on <= r.end",
+    "index": 6,
+    "candidates": 12,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p a 2024-02-28 2024-03-01\nrule p\ninput x count\nconst k count 1\nadd y x k\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,2024-03-01,0,count,s\n",
+      "m",
+      "2024-03-01",
+      "2024-02-28"
+    ],
+    "expected": "ERROR no_rule",
+    "observed": "value 1, known end open",
+    "baseline_sha256": "3f4eebfc035e0e27317188052382c4f0a3c8dd20f52830c8b6fa96456fcae3bd",
+    "mutant_sha256": "02761f8877f453eaf46b31ec6673851f517eabeb3960ae867ffd9a08b6aa1b78"
+  },
+  {
+    "id": "discard_tail",
+    "unit": "registry",
+    "original": "points.insert(b.admitted);",
+    "mutant": "// omitted clipping boundary",
+    "index": 1,
+    "candidates": 2,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p a 2024-02-28 2024-03-01\nrule p\ninput x count\nconst k count 1\nadd y x k\nemit y\nend\nedition B 2024-02-29 demo\nnode p b 2024-02-28 2024-03-01\nrule p\ninput x count\nconst k count 2\nadd y x k\nemit y\nend\n",
+    "arguments": [],
+    "expected": "1 change slice",
+    "observed": "0 change slices",
+    "baseline_sha256": "4438efd7a9b5d2a71c22232ac8126ba19c2ef241c4e68dbc7eb5ad9d678081dd",
+    "mutant_sha256": "9f0442caee4ed1c384d7a5940423139c47af38e54e4f6878beba4255687838cc"
+  },
+  {
+    "id": "ignore_dependency",
+    "unit": "registry",
+    "original": "if old == new {",
+    "mutant": "if old.get(self.root) == new.get(self.root) {",
+    "index": 2,
+    "candidates": 3,
+    "package": "registry credits award\nedition E1 2026-01-01 demo.start\nnode gross rate1000 2026-01-01 -\nrule gross\ninput quantity count\nconst rate bps 1000\nmul credits quantity rate even\nemit credits\nend\nnode award cap1300 2026-01-01 -\nuse earned gross credits\nrule award\ninput earned count\nconst limit count 1300\nmin total earned limit\nemit total\nend\nedition E2 2026-03-03 demo.rate\nnode gross rate1200 2026-01-01 2026-03-01\nrule gross\ninput quantity count\nconst rate bps 1200\nmul credits quantity rate even\nemit credits\nend\nnode gross rate1000 2026-03-01 -\nrule gross\ninput quantity count\nconst rate bps 1000\nmul credits quantity rate even\nemit credits\nend\nnode award cap1300 2026-01-01 -\nuse earned gross credits\nrule award\ninput earned count\nconst limit count 1300\nmin total earned limit\nemit total\nend\n",
+    "arguments": [],
+    "expected": "1 change slice",
+    "observed": "0 change slices",
+    "baseline_sha256": "489349f4c4b580f0355a19e56e64de7b14ef1514cec8f6a184c07fae83b77d09",
+    "mutant_sha256": "e5873b30221f20f1e7344d600350b3f2cbd616fc9e1c39658afe0f808206f511"
+  },
+  {
+    "id": "future_closure",
+    "unit": "rules",
+    "original": "if end > cut {",
+    "mutant": "if end < cut {",
+    "index": 4,
+    "candidates": 12,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p a 2024-02-28 2024-03-01\nrule p\ninput x count\nconst k count 1\nadd y x k\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,2024-03-01,0,count,s\n",
+      "m",
+      "2024-02-28",
+      "2024-02-28"
+    ],
+    "expected": "value 1, known end open",
+    "observed": "value 1, known end 2024-03-01",
+    "baseline_sha256": "0ecf913461996a4c1e8563b941949fe4e7e3c2fdbb4e9591109b68b999245587",
+    "mutant_sha256": "651c160a73ca1a2ae4b7092f34d2dcd56d7ac9dbea4975306875557454712e64"
+  },
+  {
+    "id": "strict_branch",
+    "unit": "rules",
+    "original": "v(0) >= v(1)",
+    "mutant": "v(0) > v(1)",
+    "index": 4,
+    "candidates": 9,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p v 2024-02-28 -\nrule p\ninput x count\nconst k count 3\nconst z count 0\nchoose_ge y x k k z\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,,3,count,s\n",
+      "m",
+      "2024-02-28",
+      "2024-02-28"
+    ],
+    "expected": "value 3, known end open",
+    "observed": "value 0, known end open",
+    "baseline_sha256": "7614ace80ff3d3e29080c4198231f75865adc06004033ba907379f38143f2dd7",
+    "mutant_sha256": "a9cfd3681a0aa6bc629874e05fca85e5c8d3b7a1318a7411256690678a7ccfe2"
+  },
+  {
+    "id": "wrong_parity",
+    "unit": "rules",
+    "original": "q % 2 != 0",
+    "mutant": "q % 2 == 0",
+    "index": 6,
+    "candidates": 16,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p v 2024-02-28 -\nrule p\ninput x count\nconst rate bps 1000\nmul y x rate even\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,,5,count,s\n",
+      "m",
+      "2024-02-28",
+      "2024-02-28"
+    ],
+    "expected": "value 0, known end open",
+    "observed": "value 1, known end open",
+    "baseline_sha256": "6e08090febe7fe475075d846cda326d33ac6ad5be8c0c4d560a6fcddad990111",
+    "mutant_sha256": "bb811e3a9c4aae379d0f71e1fa431c12fed0026a2a8297fcc0caa31db7040c45"
+  },
+  {
+    "id": "truncate_floor",
+    "unit": "rules",
+    "original": "return x.div_euclid(d);",
+    "mutant": "return x / d;",
+    "index": 2,
+    "candidates": 12,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p v 2024-02-28 -\nrule p\ninput x count\nconst z count 0\nsub diff z x\nconst rate bps 1000\nmul y diff rate floor\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,,1,count,s\n",
+      "m",
+      "2024-02-28",
+      "2024-02-28"
+    ],
+    "expected": "value -1, known end open",
+    "observed": "value 0, known end open",
+    "baseline_sha256": "a07b7da9b1b7184705a2b35db11060455f79a07922a8840b67d075f7aa0143a7",
+    "mutant_sha256": "6100a1c430cb0b72427d32ef38e4aadec7de3b96b6416025f9d4124f2066937f"
+  },
+  {
+    "id": "wrap_product",
+    "unit": "rules",
+    "original": "v(0).checked_mul(v(1)).ok_or(\"overflow\")?",
+    "mutant": "v(0).wrapping_mul(v(1))",
+    "index": 4,
+    "candidates": 5,
+    "package": "registry sample p\nedition A 2024-02-28 demo\nnode p v 2024-02-28 -\nrule p\ninput x count\nconst rate bps 2\nmul y x rate even\nemit y\nend\n",
+    "arguments": [
+      "id,key,valid_from,valid_until,known_from,known_until,value,unit,source\nx,x,2024-02-28,,2024-02-28,,85070591730234615865843651857942052864,count,s\n",
+      "m",
+      "2024-02-28",
+      "2024-02-28"
+    ],
+    "expected": "ERROR overflow",
+    "observed": "value -17014118346046923173168730371588411, known end open",
+    "baseline_sha256": "818a50b1d8db02c33e0ecc47fcf1a23eb0fba34e67fe2fafa73c08d0a070aca9",
+    "mutant_sha256": "59ad9c2676716ade641d6c2c8863ed5963913fe68fba0cbbf229c1f151498dbc"
+  }
+]

@@ -1,0 +1,7 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+a.cropan23,area,2022-01-01,2023-01-01,2023-01-12,2024-01-12,86336,kac,cropan23.L2510
+y.cropan23,yield,2022-01-01,2023-01-01,2023-01-12,2024-01-12,495,dbu_per_ac,cropan23.L2555
+p.cropan23,published,2022-01-01,2023-01-01,2023-01-12,2024-01-12,4276123,kbu,cropan23.L2555
+a.cropan24,area,2022-01-01,2023-01-01,2024-01-12,,86174,kac,cropan24.L2512
+y.cropan24,yield,2022-01-01,2023-01-01,2024-01-12,,496,dbu_per_ac,cropan24.L2557
+p.cropan24,published,2022-01-01,2023-01-01,2024-01-12,,4270381,kbu,cropan24.L2557

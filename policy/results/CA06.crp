@@ -1,0 +1,16 @@
+registry CA06 levy
+edition original 2006-05-02 ca06
+node levy r700 2006-06-30 2006-07-01
+rule computation
+input base count
+const rate bps 700
+mul amount base rate even
+emit amount
+end
+node levy r600 2006-07-01 2006-07-03
+rule computation
+input base count
+const rate bps 600
+mul amount base rate even
+emit amount
+end

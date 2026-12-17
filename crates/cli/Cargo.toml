@@ -1,0 +1,18 @@
+[package]
+name = "chronorule-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chronorule-asof.workspace = true
+chronorule-receipt.workspace = true
+
+[[bin]]
+name = "chronorule"
+path = "src/main.rs"

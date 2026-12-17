@@ -1,0 +1,482 @@
+[
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2025-12-31",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-01",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-14",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-09",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-10",
+    "expected": "1250"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-02",
+    "expected": "1250"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "1500"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-04-01",
+    "expected": "1500"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2025-12-31",
+    "cut": "2026-03-03",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-01",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-14",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-01-16",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/retroactive-credit.csv",
+    "on": "2026-02-10",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2025-12-31",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-01",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-14",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-09",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-10",
+    "expected": "800"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-02",
+    "expected": "800"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-15",
+    "cut": "2026-04-01",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2025-12-31",
+    "cut": "2026-03-03",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-01",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-14",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-01-16",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/unchanged-result.csv",
+    "on": "2026-02-10",
+    "cut": "2026-03-03",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "examples/rule-only.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-01",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/rule-only.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/rule-only.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-10",
+    "expected": "1000"
+  },
+  {
+    "ledger": "examples/rule-only.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "1200"
+  },
+  {
+    "ledger": "examples/mixed-overflow.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "0"
+  },
+  {
+    "ledger": "examples/mixed-overflow.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "17014118346046923173168730371588411"
+  },
+  {
+    "ledger": "tests/fixtures/adjacent.csv",
+    "on": "2025-12-31",
+    "cut": "2026-01-01",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "tests/fixtures/adjacent.csv",
+    "on": "2026-01-01",
+    "cut": "2026-01-01",
+    "expected": "3000"
+  },
+  {
+    "ledger": "tests/fixtures/adjacent.csv",
+    "on": "2026-02-09",
+    "cut": "2026-01-01",
+    "expected": "3000"
+  },
+  {
+    "ledger": "tests/fixtures/adjacent.csv",
+    "on": "2026-02-10",
+    "cut": "2026-01-01",
+    "expected": "4000"
+  },
+  {
+    "ledger": "tests/fixtures/adjacent.csv",
+    "on": "2026-03-03",
+    "cut": "2026-01-01",
+    "expected": "4000"
+  },
+  {
+    "ledger": "tests/fixtures/gap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/gap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-10",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "tests/fixtures/gap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-02",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "tests/fixtures/gap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "2000"
+  },
+  {
+    "ledger": "tests/fixtures/overlap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/overlap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-10",
+    "expected": "overlap"
+  },
+  {
+    "ledger": "tests/fixtures/overlap.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "overlap"
+  },
+  {
+    "ledger": "tests/fixtures/withdrawal.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-01",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "tests/fixtures/withdrawal.csv",
+    "on": "2026-01-15",
+    "cut": "2026-01-15",
+    "expected": "300"
+  },
+  {
+    "ledger": "tests/fixtures/withdrawal.csv",
+    "on": "2026-01-15",
+    "cut": "2026-02-10",
+    "expected": "missing_basis"
+  },
+  {
+    "ledger": "tests/fixtures/leap.csv",
+    "on": "2024-02-29",
+    "cut": "2024-02-28",
+    "expected": "8"
+  },
+  {
+    "ledger": "tests/fixtures/leap.csv",
+    "on": "2024-02-28",
+    "cut": "2024-02-28",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "tests/fixtures/leap.csv",
+    "on": "2025-02-29",
+    "cut": "2026-01-01",
+    "expected": "invalid_day"
+  },
+  {
+    "ledger": "tests/fixtures/duplicate.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "duplicate_id"
+  },
+  {
+    "ledger": "tests/fixtures/bad-valid.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_interval"
+  },
+  {
+    "ledger": "tests/fixtures/bad-known.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_interval"
+  },
+  {
+    "ledger": "tests/fixtures/bad-unit.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "unit_mismatch"
+  },
+  {
+    "ledger": "tests/fixtures/bad-key.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "unknown_key"
+  },
+  {
+    "ledger": "tests/fixtures/empty.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "missing_rate"
+  },
+  {
+    "ledger": "tests/fixtures/tie-even.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "2"
+  },
+  {
+    "ledger": "tests/fixtures/tie-odd.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "4"
+  },
+  {
+    "ledger": "tests/fixtures/zero.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "0"
+  },
+  {
+    "ledger": "tests/fixtures/overflow.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "overflow"
+  },
+  {
+    "ledger": "tests/fixtures/large.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_value"
+  },
+  {
+    "ledger": "tests/fixtures/negative.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_value"
+  },
+  {
+    "ledger": "tests/fixtures/noncanonical.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_value"
+  },
+  {
+    "ledger": "tests/fixtures/source-only.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/no-value.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_value"
+  },
+  {
+    "ledger": "tests/fixtures/bad-token.csv",
+    "on": "2026-01-15",
+    "cut": "2026-03-03",
+    "expected": "invalid_token"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-28",
+    "cut": "2024-02-28",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-29",
+    "cut": "2024-02-28",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-03-01",
+    "cut": "2024-02-28",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-28",
+    "cut": "2024-03-09",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-29",
+    "cut": "2024-03-09",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-03-01",
+    "cut": "2024-03-09",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-28",
+    "cut": "2024-03-10",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-29",
+    "cut": "2024-03-10",
+    "expected": "1350"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-03-01",
+    "cut": "2024-03-10",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-28",
+    "cut": "2024-12-31",
+    "expected": "1000"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-02-29",
+    "cut": "2024-12-31",
+    "expected": "1350"
+  },
+  {
+    "ledger": "tests/fixtures/partial-correction.csv",
+    "on": "2024-03-01",
+    "cut": "2024-12-31",
+    "expected": "1000"
+  }
+]

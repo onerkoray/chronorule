@@ -1,0 +1,11 @@
+rule capped_credit_v1
+input basis credit
+input rate bps
+const cap credit 1250
+const threshold credit 11000
+const minimum credit 900
+mul gross basis rate even
+min limited gross cap
+max guaranteed limited minimum
+choose_ge payout basis threshold guaranteed gross
+emit payout

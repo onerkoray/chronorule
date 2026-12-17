@@ -1,0 +1,235 @@
+{
+  "z3": "4.15.4",
+  "cvc5": "1.3.2",
+  "logic": "QF_LIA",
+  "claims": [
+    {
+      "id": "disjoint_selection",
+      "sha256": "77304c6e70ad01cf813d053f1273bca0ed2a4a5c9fda4da1208cf143637b320e",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "adjacent_coverage",
+      "sha256": "d77759c514ffdfc2dabf40a70eb5cdb9683baaa1bf124dd7f62d910d5b619867",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "partition_constancy",
+      "sha256": "78fb444dff4675b73fc1dc0fdacb25943cea93c3ed8bd9b6f7498b037c5fa026",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "clip_before_admission",
+      "sha256": "e79438dc3a607a58475151e3d489dcd4f0722052283b9046a6166c07d034bb4d",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "latest_admitted",
+      "sha256": "1624255d17b113a7b1738cc3d1b4b6492066f1725c9def6d4286ecea07495c87",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "future_append_step",
+      "sha256": "63b5c625d811792a8617a28f0df63713649e5eb073495f1620041aee76a65614",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "redacted_closure",
+      "sha256": "4919addd6db5ff8ee609b960781d8a9fd5459c86aabfe26265b083be4f6702d1",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "nonoverlapping_rectangles",
+      "sha256": "608d6f9f2c00a3c98dee8362de0c456ee565bda9905a4a515fa85d377421db79",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "income_equivalence",
+      "sha256": "9b5b42a179852f110e26888485e88a7649693c6a0e663b4edb07476e8b556c4b",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "income_monotonicity",
+      "sha256": "ecc37975aefd347f65581c00f59c5c2f9cf1b1a7c34c7c867a66b87466a47255",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_even_1",
+      "sha256": "156ae1b8d56b3dffd105da3336822a601ec002a65dd1ba2cda3c840b120b6e45",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_away_1",
+      "sha256": "16228e5e219db82ae98817fbc0b61c87eb0e9fe3a0de8ee70c9a24b57b77d4a9",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_floor_1",
+      "sha256": "7edd3cb5344da61713d09b9ef5fee17924915d093ca005d9d84cd3504cf670bd",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_even_10",
+      "sha256": "acb3660a39dc36830ce05f248cd7cdd52cedec43614addafe665cf49d5e8bda3",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_away_10",
+      "sha256": "682bc7c559d1ff2b6a7aeec4ec7f274fc3cf635a932964f87a35b3e7b9c1b6a9",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_floor_10",
+      "sha256": "2ddbc2bfbaef03be3c9d52a86e632a77b8451b62daf6c2e5824b00429eb54c6c",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_even_10000",
+      "sha256": "db3cb797e4ab6d45a54e4f8c9aee3154f27af42da2ea2d3267c5cb57cdc4b13b",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_away_10000",
+      "sha256": "6f2f96ae496959261d384601621a4f4e52a80c926f88c107576ffbacda6b4157",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    },
+    {
+      "id": "round_floor_10000",
+      "sha256": "9e808e55c80f34e94ae191f6d69ed201ad69e168d8945d6cf0c2e62b421f3eb6",
+      "premises": [
+        "sat",
+        "sat"
+      ],
+      "counterexample": [
+        "unsat",
+        "unsat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+registry SG23 levy
+edition original 2022-02-18 sg22
+node levy r700 2022-12-31 2023-01-01
+rule computation
+input base count
+const rate bps 700
+mul amount base rate even
+emit amount
+end
+node levy r800 2023-01-01 2023-01-03
+rule computation
+input base count
+const rate bps 800
+mul amount base rate even
+emit amount
+end

@@ -1,0 +1,19 @@
+rule harvest_change_v1
+input a0 kac
+input y0 dbu_per_ac
+input p0 kbu
+input a1 kac
+input y1 dbu_per_ac
+input p1 kbu
+mul start a0 y0 even
+mul end a1 y1 even
+mul mixed_y a0 y1 even
+mul mixed_a a1 y0 even
+sub yield_effect mixed_y start
+sub area_effect mixed_a start
+sub delta end start
+sub published_delta p1 p0
+sub remainder_change published_delta delta
+sub after_yield delta yield_effect
+sub interaction after_yield area_effect
+emit delta published_delta yield_effect area_effect interaction remainder_change

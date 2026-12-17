@@ -1,0 +1,119 @@
+ChronoRule 0.11.0-preview.1 · Linux x86-64 · 2026-12-17
+Python 3.12.16 · Rust 1.100.1 · Node 24.24.0 · Playwright 1.62.0
+Z3 4.15.4 · cvc5 1.3.2
+Selected output. Each solver row gives the premise pair and the challenge pair in Z3, cvc5 order.
+
+$ python validation/timing.py --collect validation/results/paired
+PASS rust 78 byte-exact replies
+PASS wasm 78 byte-exact replies
+PASS python 78 byte-exact replies
+completed 1 1 rust
+completed 1 2 wasm
+completed 1 3 python
+completed 2 1 rust
+completed 2 2 python
+completed 2 3 wasm
+completed 3 1 wasm
+completed 3 2 rust
+completed 3 3 python
+completed 4 1 wasm
+completed 4 2 python
+completed 4 3 rust
+completed 5 1 python
+completed 5 2 rust
+completed 5 3 wasm
+completed 6 1 python
+completed 6 2 wasm
+completed 6 3 rust
+PASS paired design 1944 samples
+
+$ python validation/run.py --all
+safe_extreme-0 ('sat', 'sat') ('unsat', 'unsat')
+safe_extreme-1 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-1 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-2 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-2 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-3 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-3 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-4 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-4 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-5 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-5 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-6 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-6 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-7 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-7 ('sat', 'sat') ('sat', 'sat')
+safe_extreme-8 ('sat', 'sat') ('unsat', 'unsat')
+one_beyond-8 ('sat', 'sat') ('sat', 'sat')
+inversion-0 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-0 ('sat', 'sat') ('unsat', 'unsat')
+minimality-0 ('sat', 'sat') ('unsat', 'unsat')
+inversion-1 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-1 ('sat', 'sat') ('unsat', 'unsat')
+minimality-1 ('sat', 'sat') ('unsat', 'unsat')
+order_average-1 ('sat', 'sat') ('unsat', 'unsat')
+dummy-1 ('sat', 'sat') ('unsat', 'unsat')
+inversion-2 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-2 ('sat', 'sat') ('unsat', 'unsat')
+minimality-2 ('sat', 'sat') ('unsat', 'unsat')
+order_average-2 ('sat', 'sat') ('unsat', 'unsat')
+dummy-2 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-2 ('sat', 'sat') ('unsat', 'unsat')
+inversion-3 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-3 ('sat', 'sat') ('unsat', 'unsat')
+minimality-3 ('sat', 'sat') ('unsat', 'unsat')
+order_average-3 ('sat', 'sat') ('unsat', 'unsat')
+dummy-3 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-3 ('sat', 'sat') ('unsat', 'unsat')
+inversion-4 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-4 ('sat', 'sat') ('unsat', 'unsat')
+minimality-4 ('sat', 'sat') ('unsat', 'unsat')
+order_average-4 ('sat', 'sat') ('unsat', 'unsat')
+dummy-4 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-4 ('sat', 'sat') ('unsat', 'unsat')
+inversion-5 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-5 ('sat', 'sat') ('unsat', 'unsat')
+minimality-5 ('sat', 'sat') ('unsat', 'unsat')
+order_average-5 ('sat', 'sat') ('unsat', 'unsat')
+dummy-5 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-5 ('sat', 'sat') ('unsat', 'unsat')
+inversion-6 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-6 ('sat', 'sat') ('unsat', 'unsat')
+minimality-6 ('sat', 'sat') ('unsat', 'unsat')
+order_average-6 ('sat', 'sat') ('unsat', 'unsat')
+dummy-6 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-6 ('sat', 'sat') ('unsat', 'unsat')
+inversion-7 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-7 ('sat', 'sat') ('unsat', 'unsat')
+minimality-7 ('sat', 'sat') ('unsat', 'unsat')
+order_average-7 ('sat', 'sat') ('unsat', 'unsat')
+dummy-7 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-7 ('sat', 'sat') ('unsat', 'unsat')
+inversion-8 ('sat', 'sat') ('unsat', 'unsat')
+efficiency-8 ('sat', 'sat') ('unsat', 'unsat')
+minimality-8 ('sat', 'sat') ('unsat', 'unsat')
+order_average-8 ('sat', 'sat') ('unsat', 'unsat')
+dummy-8 ('sat', 'sat') ('unsat', 'unsat')
+symmetry-8 ('sat', 'sat') ('unsat', 'unsat')
+wrong_sign-2 ('sat', 'sat') ('sat', 'sat')
+lost_interaction-2 ('sat', 'sat') ('sat', 'sat')
+neighbors_only-3 ('sat', 'sat') ('sat', 'sat')
+PASS dual execution 59 claims and 11 controls
+PASS Rust vs Python 648 effect tables
+PASS synthetic fixtures 78
+PASS rust 78 byte-exact replies
+PASS wasm 78 byte-exact replies
+PASS python 78 byte-exact replies
+PASS paired design 1944 samples
+PASS offline evidence, formulas and comparison ZIP
+Ran 7 tests in 0.557s
+OK
+PASS shared site kit and 8 offline pages
+PASS Chromium 158.0.8127.0 offline, 5 widths, 18 chart states, 70 options, 4 downloads
+PASS Chromium 158.0.8127.0 16 combinations, 3 independent downloads, local replay, filters, tamper rejection and no remote requests
+PASS CR11. Timings were audited without remeasurement.
+
+$ python coalitions/reproduce.py --native && node coalitions/tests/wasm.mjs
+PASS 2225 research pairs and one synthetic example, independent permutation verification
+PASS archived study cells 8377 stream ab6bb56210d62fe6c0346a2f7579fc55b2f25266de692e1e549b2250bdcdf002
+PASS Wasm: 2226 byte-identical claims, malformed and oversized requests, error recovery

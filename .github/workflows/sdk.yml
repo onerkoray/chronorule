@@ -1,0 +1,36 @@
+name: Prepared SDK and shared site
+on: [push, pull_request, workflow_dispatch]
+env:
+  PYTHONUTF8: "1"
+permissions:
+  contents: read
+jobs:
+  sdk:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+      - run: cargo fetch --manifest-path sdk/Cargo.toml --locked
+      - run: cargo fmt --manifest-path sdk/Cargo.toml --check
+      - run: python sdk/reproduce.py --native
+      - if: runner.os == 'Linux'
+        run: |
+          rustup target add wasm32-unknown-unknown
+          npm ci --prefix sdk/typescript --ignore-scripts --no-audit --no-fund
+          python sdk/build.py
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          python sdk/tests/web.py
+      - run: git diff --exit-code

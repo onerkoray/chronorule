@@ -1,0 +1,7 @@
+rule harvest_v1
+input area kac
+input yield dbu_per_ac
+input published kbu
+mul production area yield even
+sub remainder published production
+emit production remainder

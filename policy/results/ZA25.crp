@@ -1,0 +1,24 @@
+registry ZA25 levy
+edition original 2025-03-12 zaPlan
+node levy r1500 2025-04-30 2025-05-01
+rule computation
+input base count
+const rate bps 1500
+mul amount base rate even
+emit amount
+end
+node levy r1550 2025-05-01 2025-05-03
+rule computation
+input base count
+const rate bps 1550
+mul amount base rate even
+emit amount
+end
+edition withdrawal 2025-04-24 zaStop
+node levy r1500 2025-04-30 2025-05-03
+rule computation
+input base count
+const rate bps 1500
+mul amount base rate even
+emit amount
+end

@@ -1,0 +1,56 @@
+ChronoRule 0.16.0-preview.1 · 17 December 2026 · Local test excerpts
+Linux x86_64 · Playwright 1.62.0 · No hosted workflow or deployment
+Python 3.12.16
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+$ python dashboard/build.py
+PASS 2,257 archived endpoint pairs, SHA-256 links and outcome classes
+$ python dashboard/economies.py PATH_TO_GNI_RESPONSE
+PASS 201 WDI economy labels from pinned study input
+$ python scripts/site.py
+PASS shared site kit and 9 offline pages
+
+Dashboard, shared navigation, independent replay and policy tests
+PASS Rust and independent JavaScript 2225 coalitions certificates, audit and CSV
+PASS Rust and independent JavaScript 32 policy certificates, audit and CSV
+PASS 158.0.8127.0 offline, 12 widths, both themes, mixed values, pin, cancel, fragments, invalid result and three Effects links
+PASS 158.0.8127.0 nine offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads
+PASS Chromium 158.0.8127.0 offline round trip, malformed claims, stale state, faulty producer, 7 widths
+PASS Chromium 158.0.8127.0 32 policy replays, 19 references, 9 downloads, 9 widths, no external requests
+
+Replay, verification, proof and typed rule interface tests
+Linux x86_64 Chromium 158.0.8127.0 Python 3.12.16
+PASS WebAssembly 191949 bytes, zero imports 2d292b8e4cc94db2b3d0225cb16b3fb71182b5c42c99298dfef6059b479d95a0
+PASS expected 80 outputs 86c34cdf819a9216da6eeb9135f82143e36ff55fca22b4a6694189a234ca704c
+PASS history 96 outputs 8138ea7d6e6f82c2eca6f202c66822b12d34f0eacb3095b0804ced3f0fdafc3a
+PASS 20 native comparisons, 15 matching and 15 modified claims
+PASS 1,024 rows, 2,049 states, one-row excess rejected
+PASS authorized earlier snapshot, closure redaction and receipt digest
+PASS replay, attribution, gaps, overflow, date rejection, file import, CSV, keyboard, theme and responsive layout
+PASS all four downloaded JSON artifacts verified independently by Python and checked in the page
+PASS offline file page, no remote requests or console errors observed
+PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+PASS Chromium 158.0.8127.0 46 proof texts, nine widths, offline navigation and three exact downloads
+VERIFIED
+Chromium 158.0.8127.0
+PASS zero-import Wasm 231253 bytes 077e85f161dd44314b6c38902d82b6a0b591525d114ee9b32718b23fc71c1e11
+PASS lab, 5 widths, 4 examples, stale state, unit rejection, file import, export and tamper rejection
+PASS browser conformance 413 cases
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS typed browser vs Python, every serialized series, prefix replays, version mismatch 1e18780df79df9feb886decac5f0841cdb2075c25ca1ce957d2c12f0063470ee
+PASS no external requests or console errors observed
+
+Legacy native regression
+PASS 128 reproducible arithmetic probes against fractions.Fraction
+PASS four historical ledgers, ten altered histories per verifier and calendar extremes
+PASS maximum ledger and one-row excess
+PASS 96 histories, 2400 calendar cells, 64 prefix comparisons {'missing_rate': 633, 'missing_basis': 270, 'overflow': 254, 'ok': 1243}
+PASS 12 archived 0.1.0-alpha.1 artifacts and original 80-case digest
+PASS 16 archived 0.1.0-alpha.2 artifacts and original 80-case digest
+PASS 65536 differential arithmetic probes d6c0b6afec2ad690f2360953619eff750febb7693017f6472f4dd59595def712
+PASS published timing summaries rebuilt from 288 pairs
+PASS platform evidence Linux x86_64-unknown-linux-gnu
+
+Kit digests
+7fca25e9f31fc9b73e9e09e6e725d7adfdedb3b98eedc9e1f0b11595a4563e9b  public/kit.css
+7fca25e9f31fc9b73e9e09e6e725d7adfdedb3b98eedc9e1f0b11595a4563e9b  https://oss.korayoner.dev/kit.css

@@ -1,0 +1,34 @@
+    Blocking waiting for file lock on build directory
+   Compiling chronorule-receipt v0.1.0-alpha.2 (<project>/crates/receipt)
+    Finished `test` profile [unoptimized] target(s) in 3.64s
+     Running tests/lineage.rs (<target>/debug/build/chronorule-receipt/d2bd760819360a87/out/lineage-d2bd760819360a87)
+
+running 2 tests
+test a_rewritten_past_is_not_a_revision ... FAILED
+test a_changed_unselected_record_also_breaks_lineage ... FAILED
+
+failures:
+
+---- a_rewritten_past_is_not_a_revision stdout ----
+
+thread 'a_rewritten_past_is_not_a_revision' (39) panicked at crates/receipt/tests/lineage.rs:11:2:
+assertion `left == right` failed
+  left: None
+ right: Some("history_mismatch")
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- a_changed_unselected_record_also_breaks_lineage stdout ----
+
+thread 'a_changed_unselected_record_also_breaks_lineage' (38) panicked at crates/receipt/tests/lineage.rs:20:2:
+assertion `left == right` failed
+  left: None
+ right: Some("history_mismatch")
+
+
+failures:
+    a_changed_unselected_record_also_breaks_lineage
+    a_rewritten_past_is_not_a_revision
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p chronorule-receipt --test lineage`

@@ -1,0 +1,5 @@
+rule service_v1
+input rate bps
+input basis credit
+mul result rate basis even
+emit result

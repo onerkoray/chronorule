@@ -1,0 +1,8 @@
+(set-logic QF_LIA)
+(declare-const prior Int)
+(declare-const a Int)
+(declare-const cut Int)
+(define-fun next ((prev Int) (a Int) (cut Int)) Int (ite (<= a cut) a prev))
+(assert (and (<= 0 prior cut) (< cut a)))
+(assert (not (= prior (next prior a cut))))
+(check-sat)

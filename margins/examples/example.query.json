@@ -1,0 +1,1 @@
+["rule sample\ninput x count\nconst a count 11\nconst b count 12\nconst z count 0\nchoose_ge flag x a a z\nchoose_ge out x b z flag\nemit out\n","id,key,valid_from,valid_until,known_from,known_until,value,unit,source\na,x,2026-01-01,,2026-01-01,,4,count,example\n","sample","2026-01-01","2026-01-01","x","out","0","32"]

@@ -1,0 +1,152 @@
+.batchControls,
+.totals,
+.batchgrid {
+  display: grid;
+  gap: 18px;
+}
+.batchControls,
+.totals {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.batchgrid {
+  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+}
+#notice {
+  color: var(--muted);
+  margin: -2px 0 16px;
+  font-size: 13px;
+}
+.totals div + div {
+  border-left: 1px solid var(--kd-line2);
+  padding-left: 20px;
+}
+.totals span {
+  color: var(--muted);
+  font-size: 13px;
+}
+.totals b {
+  display: block;
+  margin-top: 5px;
+  font: 550 25px var(--kd-mono);
+}
+#matches,
+.good {
+  color: var(--green);
+}
+.bad {
+  color: var(--red);
+}
+.tablebox {
+  overflow: auto;
+  margin: 12px 0;
+}
+.tablebox table {
+  width: 100%;
+  min-width: 410px;
+}
+.tablebox td,
+.tablebox th {
+  text-align: right;
+  padding: 8px 6px;
+}
+.tablebox td:first-child,
+.tablebox th:first-child {
+  text-align: left;
+}
+.tablebox td button {
+  font: 600 13px var(--kd-mono);
+  height: 22px;
+  color: var(--blue);
+}
+#records .chosen {
+  background: var(--active);
+  box-shadow: inset 2px 0 var(--blue);
+}
+.batchgrid p,
+main > p.small {
+  margin-top: 8px;
+}
+#years {
+  margin: 22px 0;
+}
+#years div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font: 12px var(--kd-mono);
+}
+#years progress {
+  flex: 1;
+  min-width: 0;
+  accent-color: var(--blue);
+  height: 9px;
+}
+#reason {
+  font-size: 13px;
+}
+#digest {
+  display: block;
+  font-family: var(--kd-mono);
+  margin: 10px 0 18px;
+}
+details {
+  margin-top: 15px;
+}
+summary {
+  cursor: pointer;
+  color: var(--blue);
+}
+#page {
+  font: 12px var(--kd-mono);
+  color: var(--muted);
+}
+@media (max-width: 915px) {
+  .batchgrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .batchControls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 720px) {
+  .totals {
+    grid-template-columns: 1fr 1fr;
+  }
+  .totals div + div {
+    padding-left: 0;
+    border: 0;
+  }
+  .totals b {
+    font-size: 20px;
+  }
+  .tools {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 490px) {
+  .batchControls {
+    grid-template-columns: 1fr;
+  }
+  .tablebox table {
+    min-width: 0;
+  }
+  .tablebox td,
+  .tablebox th {
+    padding: 7px 2px;
+    font-size: 11px;
+  }
+  .tablebox td button {
+    font-size: 11px;
+    padding: 0 2px;
+  }
+  .tablebox th:first-child {
+    max-width: 48px;
+    overflow: hidden;
+  }
+  .tablebox {
+    margin-inline: -4px;
+  }
+}

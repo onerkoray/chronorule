@@ -1,0 +1,30 @@
+[package]
+name = "chronorule-sdk"
+version = "0.7.0-preview.1"
+edition = "2024"
+rust-version = "1.89"
+publish = false
+license = "MIT"
+
+[workspace]
+resolver = "3"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "crbatch"
+path = "src/main.rs"
+
+[dependencies]
+chronorule-registry = { path = "../registry", features = ["prepared"] }
+serde_json = "1"
+sha2 = "0.10.9"
+
+[profile.release]
+opt-level = "s"
+strip = "symbols"
+lto = true
+codegen-units = 1
+panic = "abort"
+

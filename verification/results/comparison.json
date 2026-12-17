@@ -1,0 +1,15 @@
+{
+  "cases": 2589,
+  "distinct": 2312,
+  "input_sha256": "4744a066fa0172e908ae7588106f4be42761a50dbdc45ef1254715a6b74ce6e4",
+  "modules": {
+    "registry": "2beabccd74cab5bef52fefca9013bb8e6d28dfd27a53eb6d9a8515ccacea98dd",
+    "typed": "077e85f161dd44314b6c38902d82b6a0b591525d114ee9b32718b23fc71c1e11"
+  },
+  "outputs": {
+    "registry": "3854166303fc294744995c42cdb1c1fa8e0c8afb27b2e552df78fa5912eab126",
+    "typed": "3854166303fc294744995c42cdb1c1fa8e0c8afb27b2e552df78fa5912eab126",
+    "jsonlogic": "3854166303fc294744995c42cdb1c1fa8e0c8afb27b2e552df78fa5912eab126",
+    "events": "3854166303fc294744995c42cdb1c1fa8e0c8afb27b2e552df78fa5912eab126"
+  }
+}

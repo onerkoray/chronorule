@@ -1,0 +1,117 @@
+ChronoRule 0.4.0-preview.1 · Linux x86_64 · 2026-12-16
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+python rules/reproduce.py --native --browser
++ browser/check_records.py
+PASS early (732 bytes)
+PASS late (728 bytes)
+PASS diff (1796 bytes)
+PASS history (794 bytes)
++ research/nass/reproduce.py
++ tests/independent.py
+PASS independent SQLite observations 1889
+PASS independent SQLite estimates 1695
+PASS independent SQLite transitions 1444
+PASS independent SQLite composition 54
++ tests/robustness.py
+test_aggregate_and_scale (__main__.TestStudy.test_aggregate_and_scale) ... ok
+test_exhaustive_change_accounting (__main__.TestStudy.test_exhaustive_change_accounting) ... ok
+test_identical_operands (__main__.TestStudy.test_identical_operands) ... ok
+test_missing_denominators (__main__.TestStudy.test_missing_denominators) ... ok
+test_nearest_even (__main__.TestStudy.test_nearest_even) ... ok
+test_no_imputation (__main__.TestStudy.test_no_imputation) ... ok
+test_order_and_duplicate (__main__.TestStudy.test_order_and_duplicate) ... ok
+test_sign (__main__.TestStudy.test_sign) ... ok
+test_tamper (__main__.TestStudy.test_tamper) ... ok
+test_transient_and_constant (__main__.TestStudy.test_transient_and_constant) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.245s
+
+OK
++ audit.py
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS 10 artifacts
+PASS 3 artifacts
+PASS Python 251 series d6bdbb5cba00ab90080898120a414468967aec5246877ec3724737bb665ab693
+PASS requested study checks
++ rules/reference/check_rule.py
+VERIFIED
++ cargo test
+    Finished `test` profile [unoptimized] target(s) in 0.03s
+     Running unittests src/lib.rs (TARGET/debug/build/chronorule-rules/f5c82883b28b21a2/out/chronorule_rules-f5c82883b28b21a2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (TARGET/debug/build/chronorule-rules/2446cdd6de9b202e/out/crule-2446cdd6de9b202e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/contract.rs (TARGET/debug/build/chronorule-rules/6cf51d857b61aeac/out/contract-6cf51d857b61aeac)
+
+running 12 tests
+test bad_rows ... ok
+test equivalent_spacing ... ok
+test hard_overflow ... ok
+test date_boundaries ... ok
+test changed_spec_same_value ... ok
+test fixture ... ok
+test limits ... ok
+test no_future_leakage ... ok
+test threshold_equal ... ok
+test unit_contract ... ok
+test tamper ... ok
+test signed_ties ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests chronorule_rules
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ cargo build
+    Finished `release` profile [optimized] target(s) in 0.05s
++ rules/tests/parity.py
+PASS 413 cases, 23 rejections, 2a7437f5a87b5daa6caec2726bad0ff1199fa037b3ae0f35f6e3fa0771c7b7c4
+PASS native run and verify, 9 modified claims rejected by both checkers
++ rules/migrate.py
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS 10 artifacts
+PASS 3 artifacts
+PASS legacy panel d6bdbb5cba00ab90080898120a414468967aec5246877ec3724737bb665ab693
+PASS typed panel 1e18780df79df9feb886decac5f0841cdb2075c25ca1ce957d2c12f0063470ee native Rust + Python
++ rules/tests/web.py
+VERIFIED
+Chromium 158.0.8127.0
+PASS zero-import Wasm 231253 bytes 077e85f161dd44314b6c38902d82b6a0b591525d114ee9b32718b23fc71c1e11
+PASS lab, 5 widths, 4 examples, stale state, unit rejection, file import, export and tamper rejection
+PASS browser conformance 413 cases
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS typed browser vs Python, every serialized series, prefix replays, version mismatch 1e18780df79df9feb886decac5f0841cdb2075c25ca1ce957d2c12f0063470ee
+PASS no external requests or console errors observed
++ research/nass/tests/browser.py
+Chromium 158.0.8127.0 offline
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+PASS browser Wasm vs Python, every series, all adjacent diffs and truncated-prefix replays d6bdbb5cba00ab90080898120a414468967aec5246877ec3724737bb665ab693
+Panel 1889 observations, 251 complete series, 1695 eligible cuts, 1444 adjacent pairs
+VERIFIED soybeans.2022.united_states
+PASS UI, 5 widths, real source cases, download and altered published total rejection
+PASS no external request or console error observed
+PASS requested Phase 4 checks
+Additional original CR1 browser acceptance
+Linux x86_64 Chromium 158.0.8127.0 Python 3.12.16
+PASS WebAssembly 191949 bytes, zero imports 2d292b8e4cc94db2b3d0225cb16b3fb71182b5c42c99298dfef6059b479d95a0
+PASS expected 80 outputs 86c34cdf819a9216da6eeb9135f82143e36ff55fca22b4a6694189a234ca704c
+PASS history 96 outputs 8138ea7d6e6f82c2eca6f202c66822b12d34f0eacb3095b0804ced3f0fdafc3a
+PASS 20 native comparisons, 15 matching and 15 modified claims
+PASS 1,024 rows, 2,049 states, one-row excess rejected
+PASS authorized earlier snapshot, closure redaction and receipt digest
+PASS replay, attribution, gaps, overflow, date rejection, file import, CSV, keyboard, theme and responsive layout
+PASS all four downloaded JSON artifacts verified independently by Python and checked in the page
+PASS offline file page, no remote requests or console errors observed

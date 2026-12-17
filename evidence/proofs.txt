@@ -1,0 +1,49 @@
+ChronoRule 0.14.0-preview.1 · Local reproduction · 17 December 2026
+Linux x86_64 · Playwright 1.62.0 · selected output lines only
+Python 3.12.16
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+v24.24.0
+
+$ python proofs/run.py --all --freeze
+PASS fresh Lean build, 11 valid witnesses and 11 rejected false goals
+PASS 31 public theorems, fresh Lean audit
+PASS Rust full effect records 3233
+PASS Rust complete registry replies 1062
+PASS Lean projection 4286
+PASS regenerated Python vectors, six stream digests, proof kit and offline assets
+PASS shared site kit and 8 offline pages
+PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+PASS Chromium 158.0.8127.0 31 proof texts, nine widths, offline navigation and two exact downloads
+
+$ python sdk/tests/web.py
+PASS 158.0.8127.0 eight offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads
+
+$ python -S proofs/run.py
+PASS 31 public theorems, archived inventory only
+PASS reconstructed bridge expectations only 4286
+PASS regenerated Python vectors, six stream digests, proof kit and offline assets
+Execution flags: Lean=False, Rust=False. Use --all for full replay.
+
+$ python -S kernel.py (standalone proof kit after extraction)
+PASS fresh Lean build, 11 valid witnesses and 11 rejected false goals
+PASS 31 public theorems, fresh Lean audit
+
+$ python conformance/run.py --all
+PASS crcoalition 351 exact responses
+PASS wasm_worker.mjs 351 exact responses
+PASS produce 351 exact responses
+PASS 89 rejections and 4 acceptance controls
+PASS 648 kernel replies against CR11 bridge
+PASS research 2225 complete certificates
+PASS policy 32 complete certificates
+PASS Chromium 158.0.8127.0 offline round trip, malformed claims, stale state, faulty producer, 7 widths
+PASS stream failures, altered evidence and recovery
+PASS standalone kit 7648b78c3b8f9ef3871024d260b0784fc022b2771b1b11b267910a8714db6a38
+PASS CR13
+
+Recorded file digests
+34cf7251139110408af520c1926020ce03538fac65d0188f5c87c6df28863025  proofs/results/axioms.txt
+fe95d6e40fdf79c69876434d4e710ed59b311d01e9696b74d65503339b33bdf0  proofs/results/bridge.json
+d67dd8a5a85924c164cf74443d961ad989e9894123b3bf44a9a0567f6229b8e8  proofs/results/theorems.json
+ac0afbc866e1b3ddd85db036c91f7d56c50955d3481492ae86ea25e4965c461b  public/assets/cr14-proofs.zip

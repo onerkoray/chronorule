@@ -1,0 +1,35 @@
+ChronoRule 0.12.0-preview.1 · 17 December 2026 · Linux x86-64
+Python 3.12.16 · Node 24.24.0 · Rust 1.100.1 · Playwright 1.62.0
+Selected output of local executions. No hosted CI result is claimed.
+
+$ python policy/run.py --all
+PASS native 3212 replies match Python
+PASS Wasm 3212 replies match Python
+PASS 16 contrasts, 32 certificates, 3212 reference replies, 25 artifacts
+PASS native 720 fault probes
+PASS Wasm 720 fault probes
+PASS altered schedules {'early_rate': 27, 'future_leak': 6, 'late_rate': 27, 'late_withdrawal': 2, 'stale_plan': 4, 'strict_admission': 65}
+Ran 8 tests in 0.055s
+OK
+PASS shared site kit and 8 offline pages
+PASS Chromium 158.0.8127.0 32 policy replays, 19 references, 9 downloads, 9 widths, no external requests
+PASS Chromium 158.0.8127.0 16 combinations, 3 independent downloads, local replay, filters, tamper rejection and no remote requests
+PASS Chromium 158.0.8127.0 offline, 5 widths, 18 chart states, 70 options, 4 downloads
+PASS CR12
+
+$ python validation/run.py --all && python sdk/tests/web.py
+PASS dual execution 59 claims and 11 controls
+PASS Rust vs Python 648 effect tables
+PASS synthetic fixtures 78
+PASS rust 78 byte-exact replies
+PASS wasm 78 byte-exact replies
+PASS python 78 byte-exact replies
+PASS paired design 1944 samples
+PASS offline evidence, formulas and comparison ZIP
+Ran 7 tests in 0.426s
+OK
+PASS shared site kit and 8 offline pages
+PASS Chromium 158.0.8127.0 offline, 5 widths, 18 chart states, 70 options, 4 downloads
+PASS Chromium 158.0.8127.0 16 combinations, 3 independent downloads, local replay, filters, tamper rejection and no remote requests
+PASS CR11. Timings were audited without remeasurement.
+PASS 158.0.8127.0 eight offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads

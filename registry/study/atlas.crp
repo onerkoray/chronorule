@@ -1,0 +1,231 @@
+registry atlas income
+edition FY23 2022-07-01 WB.DR0095334.FY23
+node income FY23 2022-07-01 2023-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1086
+const um_floor count 4256
+const h_floor count 13206
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+edition FY24 2023-07-01 WB.DR0095334.FY24
+node income FY23 2022-07-01 2023-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1086
+const um_floor count 4256
+const h_floor count 13206
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY24 2023-07-01 2024-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1136
+const um_floor count 4466
+const h_floor count 13846
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+edition FY25 2024-07-01 WB.DR0095334.FY25
+node income FY23 2022-07-01 2023-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1086
+const um_floor count 4256
+const h_floor count 13206
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY24 2023-07-01 2024-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1136
+const um_floor count 4466
+const h_floor count 13846
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY25 2024-07-01 2025-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1146
+const um_floor count 4516
+const h_floor count 14006
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+edition FY26 2025-07-01 WB.DR0095334.FY26
+node income FY23 2022-07-01 2023-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1086
+const um_floor count 4256
+const h_floor count 13206
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY24 2023-07-01 2024-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1136
+const um_floor count 4466
+const h_floor count 13846
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY25 2024-07-01 2025-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1146
+const um_floor count 4516
+const h_floor count 14006
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY26 2025-07-01 2026-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1136
+const um_floor count 4496
+const h_floor count 13936
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+edition FY27 2026-07-01 WB.DR0095334.FY27
+node income FY23 2022-07-01 2023-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1086
+const um_floor count 4256
+const h_floor count 13206
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY24 2023-07-01 2024-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1136
+const um_floor count 4466
+const h_floor count 13846
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY25 2024-07-01 2025-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1146
+const um_floor count 4516
+const h_floor count 14006
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY26 2025-07-01 2026-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1136
+const um_floor count 4496
+const h_floor count 13936
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end
+node income FY27 2026-07-01 2027-07-01
+rule atlas_band
+input atlas_usd count
+const lm_floor count 1176
+const um_floor count 4636
+const h_floor count 14376
+const low count 1
+const lm count 2
+const um count 3
+const high count 4
+choose_ge first atlas_usd lm_floor lm low
+choose_ge second atlas_usd um_floor um first
+choose_ge band atlas_usd h_floor high second
+emit band
+end

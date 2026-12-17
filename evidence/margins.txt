@@ -1,0 +1,44 @@
+ChronoRule 0.9.0-preview.1 · local results · Linux x86-64
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+v24.24.0
+SQLite 3.55.0
+python sensitivity/reproduce.py --native
+PASS exhaustive CR2 comparison {'programs': 96, 'cases': 3168, 'rejected_claims': 16, 'stream_sha256': 'e0f4afec3291cb0929ab20a6225065405799e9ca21c09e40267353c7c9822f5e'}
+PASS 982 independent certificates and nested receipts, 1090 SQL rows, 3493 additional full registry replays
+PASS archive 6fb07b1ccf6c43d2ee769468f7708092e9784a3f72208192666a52486b942001
+cargo test --locked --offline --manifest-path margins/Cargo.toml
+test never_certify_an_overflow ... ok
+test unresolved_dependency_budget ... ok
+test later_disclosure_does_not_change_margin ... ok
+test ports_and_domain ... ok
+test one_point_island ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+python margins/check.py --stream sensitivity/results/queries.jsonl sensitivity/results/certificates.jsonl
+PASS cr-margin/1 rows 982
+python sensitivity/tests/web.py
+PASS Chromium 158.0.8127.0 30 budget views, 2 independent file pairs, CSV, edits, missingness, mobile and changed archive
+Selected regression output
+python sdk/reproduce.py --all
+PASS Rust, Python, Node examples
+PASS Python / native 3018 cases, limits, tampering, shared worker and disposal
+PASS TypeScript / Wasm 3018 cases, limits, tampering, row isolation and disposal
+PASS 158.0.8127.0 seven offline pages, ten widths, persisted theme, 982 ordered receipts, filtering and downloads
+PASS requested Phase 7 checks
+python verification/reproduce.py --browser
+PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+PASS requested Phase 6 checks
+python registry/reproduce.py --browser --signatures
+PASS signed replay, strict extension and signing round trip, five negative checks
+PASS offline Wasm 3018 cases, two views at seven widths, exports and invalidation
+PASS requested Phase 5 checks
+python rules/reproduce.py --browser
+PASS browser Wasm vs Python, every series, all adjacent diffs and truncated-prefix replays d6bdbb5cba00ab90080898120a414468967aec5246877ec3724737bb665ab693
+PASS UI, 5 widths, real source cases, download and altered published total rejection
+PASS no external request or console error observed
+PASS requested Phase 4 checks
+python browser/tests/acceptance.py PATH_TO_LEGACY_CLI
+PASS replay, attribution, gaps, overflow, date rejection, file import, CSV, keyboard, theme and responsive layout
+PASS all four downloaded JSON artifacts verified independently by Python and checked in the page
+PASS offline file page, no remote requests or console errors observed
+The commands ran locally. No external CI result, peer review or cross-platform validation is implied.

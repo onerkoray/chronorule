@@ -1,0 +1,69 @@
+{
+  "atlas": {
+    "cells": 3114,
+    "classes": {
+      "changed": 22,
+      "constant": 741,
+      "offset": 18
+    },
+    "factors": {
+      "1": 5,
+      "2": 776
+    },
+    "interactions": 18,
+    "multiple_targets": 0,
+    "pairs": 781,
+    "series": 201
+  },
+  "nass": {
+    "cells": 5263,
+    "classes": {
+      "changed": 42,
+      "constant": 541,
+      "offset": 861
+    },
+    "factors": {
+      "0": 541,
+      "1": 1,
+      "2": 624,
+      "3": 278
+    },
+    "interactions": 278,
+    "multiple_targets": 0,
+    "pairs": 1444,
+    "series": 251
+  },
+  "national": {
+    "cells": 238,
+    "classes": {
+      "changed": 42,
+      "constant": 4
+    },
+    "factors": {
+      "0": 4,
+      "1": 1,
+      "2": 24,
+      "3": 17
+    },
+    "interactions": 17,
+    "multiple_targets": 0,
+    "pairs": 46,
+    "series": 8
+  },
+  "state": {
+    "cells": 5025,
+    "classes": {
+      "constant": 537,
+      "offset": 861
+    },
+    "factors": {
+      "0": 537,
+      "2": 600,
+      "3": 261
+    },
+    "interactions": 261,
+    "multiple_targets": 0,
+    "pairs": 1398,
+    "series": 243
+  }
+}

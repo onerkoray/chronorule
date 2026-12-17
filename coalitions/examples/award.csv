@@ -1,0 +1,5 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+a,quantity,2026-01-01,,2026-01-01,2026-04-01,10000,count,initial
+b,bonus,2026-01-01,,2026-01-01,2026-04-01,200,count,initial
+c,quantity,2026-01-01,,2026-04-01,,12000,count,corrected
+d,bonus,2026-01-01,,2026-04-01,,100,count,corrected

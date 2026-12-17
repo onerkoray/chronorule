@@ -1,0 +1,16 @@
+registry NZ10 levy
+edition original 2010-05-21 nz10
+node levy r1250 2010-09-30 2010-10-01
+rule computation
+input base count
+const rate bps 1250
+mul amount base rate even
+emit amount
+end
+node levy r1500 2010-10-01 2010-10-03
+rule computation
+input base count
+const rate bps 1500
+mul amount base rate even
+emit amount
+end

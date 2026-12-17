@@ -1,0 +1,70 @@
+{
+  "comparable": 977,
+  "counts": {
+    "different": 21,
+    "match": 956,
+    "missing_gni": 108,
+    "missing_group": 5
+  },
+  "cut": "2026-12-16",
+  "dac_headers": 2,
+  "recorded_by_replay": {
+    "H": {
+      "H": 347,
+      "L": 0,
+      "LM": 0,
+      "UM": 0
+    },
+    "L": {
+      "H": 0,
+      "L": 103,
+      "LM": 3,
+      "UM": 0
+    },
+    "LM": {
+      "H": 0,
+      "L": 0,
+      "LM": 246,
+      "UM": 9
+    },
+    "UM": {
+      "H": 5,
+      "L": 0,
+      "LM": 4,
+      "UM": 260
+    }
+  },
+  "rows": 1090,
+  "threshold_checks": 45,
+  "years": {
+    "2021": {
+      "different": 7,
+      "match": 193,
+      "missing_gni": 17,
+      "missing_group": 1
+    },
+    "2022": {
+      "different": 4,
+      "match": 196,
+      "missing_gni": 17,
+      "missing_group": 1
+    },
+    "2023": {
+      "different": 6,
+      "match": 193,
+      "missing_gni": 18,
+      "missing_group": 1
+    },
+    "2024": {
+      "different": 2,
+      "match": 194,
+      "missing_gni": 20,
+      "missing_group": 2
+    },
+    "2025": {
+      "different": 2,
+      "match": 180,
+      "missing_gni": 36
+    }
+  }
+}

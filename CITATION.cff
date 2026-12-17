@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the distribution version, record format and producer version, corpus digest and study or example IDs used. Cite applicable USDA-NASS, World Bank, OECD and national policy sources separately."
+title: "ChronoRule. Bitemporal decision replay and verification"
+type: software
+repository-code: "https://github.com/onerkoray/chronorule"
+version: "0.16.0-preview.1"
+authors:
+  - family-names: "Öner"
+    given-names: "Koray"
+    orcid: "https://orcid.org/0009-0005-8730-3577"
+license: MIT
+keywords:
+  - bitemporal data
+  - reproducible computation
+  - decision provenance
+  - rule revision
+  - software verification
+  - mutation testing
+  - sensitivity analysis
+  - counterfactual analysis
+  - Shapley value

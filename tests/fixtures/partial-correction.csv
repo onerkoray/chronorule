@@ -1,0 +1,6 @@
+id,key,valid_from,valid_until,known_from,known_until,value,unit,source
+base,basis,2024-01-01,,2024-01-01,,10000,credit,usage
+old,rate,2024-01-01,,2024-01-01,2024-03-10,1000,bps,initial
+pre,rate,2024-01-01,2024-02-29,2024-03-10,,1000,bps,corrected
+day,rate,2024-02-29,2024-03-01,2024-03-10,,1350,bps,corrected
+post,rate,2024-03-01,,2024-03-10,,1000,bps,corrected

@@ -1,0 +1,1445 @@
+series,panel,crop,year,geo,from_doc,to_doc,stage,from_cut,to_cut,area_changed,yield_changed,published_delta,q_delta,yield_effect,area_effect,interaction,residual_change
+corn.2021.alabama,state,corn,2021,Alabama,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,340,340,340,0,0,0
+corn.2021.alabama,state,corn,2021,Alabama,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-1360,-1360,-1360,0,0,0
+corn.2021.alabama,state,corn,2021,Alabama,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.alabama,state,corn,2021,Alabama,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1155,1155,340,810,5,0
+corn.2021.alabama,state,corn,2021,Alabama,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,0,-815,-815,0,-815,0,0
+corn.2021.alabama,state,corn,2021,Alabama,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-3260,-3260,0,-3260,0,0
+corn.2021.arkansas,state,corn,2021,Arkansas,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,21120,21120,2920,17800,400,0
+corn.2021.arkansas,state,corn,2021,Arkansas,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1660,1660,1660,0,0,0
+corn.2021.arkansas,state,corn,2021,Arkansas,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-830,-830,-830,0,0,0
+corn.2021.arkansas,state,corn,2021,Arkansas,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,830,830,830,0,0,0
+corn.2021.arkansas,state,corn,2021,Arkansas,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.arkansas,state,corn,2021,Arkansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.california,state,corn,2021,California,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-1475,-1475,-500,-1000,25,0
+corn.2021.california,state,corn,2021,California,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.california,state,corn,2021,California,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.california,state,corn,2021,California,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-9125,-9125,-665,-8775,315,0
+corn.2021.california,state,corn,2021,California,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.california,state,corn,2021,California,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.colorado,state,corn,2021,Colorado,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,920,920,2240,-1300,-20,0
+corn.2021.colorado,state,corn,2021,Colorado,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,2220,2220,2220,0,0,0
+corn.2021.colorado,state,corn,2021,Colorado,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,2220,2220,2220,0,0,0
+corn.2021.colorado,state,corn,2021,Colorado,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-2610,-2610,-7770,5440,-280,0
+corn.2021.colorado,state,corn,2021,Colorado,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.colorado,state,corn,2021,Colorado,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1290,-1290,0,-1290,0,0
+corn.2021.delaware,state,corn,2021,Delaware,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,510,510,510,0,0,0
+corn.2021.delaware,state,corn,2021,Delaware,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1190,1190,1190,0,0,0
+corn.2021.delaware,state,corn,2021,Delaware,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,850,850,850,0,0,0
+corn.2021.delaware,state,corn,2021,Delaware,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1898,1898,1530,350,18,0
+corn.2021.delaware,state,corn,2021,Delaware,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.delaware,state,corn,2021,Delaware,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-920,-920,0,-920,0,0
+corn.2021.georgia,state,corn,2021,Georgia,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,4280,4280,840,3400,40,0
+corn.2021.georgia,state,corn,2021,Georgia,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1760,1760,1760,0,0,0
+corn.2021.georgia,state,corn,2021,Georgia,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1760,1760,1760,0,0,0
+corn.2021.georgia,state,corn,2021,Georgia,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1790,1790,880,900,10,0
+corn.2021.georgia,state,corn,2021,Georgia,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.georgia,state,corn,2021,Georgia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1820,-1820,0,-1820,0,0
+corn.2021.idaho,state,corn,2021,Idaho,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-935,-935,110,-1040,-5,0
+corn.2021.idaho,state,corn,2021,Idaho,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,525,525,525,0,0,0
+corn.2021.idaho,state,corn,2021,Idaho,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.idaho,state,corn,2021,Idaho,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,2730,2730,-420,3210,-60,0
+corn.2021.idaho,state,corn,2021,Idaho,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.idaho,state,corn,2021,Idaho,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1050,-1050,0,-1050,0,0
+corn.2021.illinois,state,corn,2021,Illinois,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-42800,-42800,0,-42800,0,0
+corn.2021.illinois,state,corn,2021,Illinois,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-43200,-43200,-43200,0,0,0
+corn.2021.illinois,state,corn,2021,Illinois,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-32400,-32400,-32400,0,0,0
+corn.2021.illinois,state,corn,2021,Illinois,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-43900,-43900,-54000,10350,-250,0
+corn.2021.illinois,state,corn,2021,Illinois,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.illinois,state,corn,2021,Illinois,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.indiana,state,corn,2021,Indiana,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,15750,15750,15750,0,0,0
+corn.2021.indiana,state,corn,2021,Indiana,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-15750,-15750,-15750,0,0,0
+corn.2021.indiana,state,corn,2021,Indiana,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-26250,-26250,-26250,0,0,0
+corn.2021.indiana,state,corn,2021,Indiana,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,35400,35400,31500,3780,120,0
+corn.2021.indiana,state,corn,2021,Indiana,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.indiana,state,corn,2021,Indiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.iowa,state,corn,2021,Iowa,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,23650,23650,63250,-38600,-1000,0
+corn.2021.iowa,state,corn,2021,Iowa,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,37350,37350,37350,0,0,0
+corn.2021.iowa,state,corn,2021,Iowa,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.iowa,state,corn,2021,Iowa,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,49800,49800,49800,0,0,0
+corn.2021.iowa,state,corn,2021,Iowa,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,-12450,-12450,-12450,0,0,0
+corn.2021.iowa,state,corn,2021,Iowa,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.kansas,state,corn,2021,Kansas,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-13800,-13800,0,-13800,0,0
+corn.2021.kansas,state,corn,2021,Kansas,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,10600,10600,10600,0,0,0
+corn.2021.kansas,state,corn,2021,Kansas,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-5300,-5300,-5300,0,0,0
+corn.2021.kansas,state,corn,2021,Kansas,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,13900,13900,0,13900,0,0
+corn.2021.kansas,state,corn,2021,Kansas,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.kansas,state,corn,2021,Kansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.kentucky,state,corn,2021,Kentucky,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,2900,2900,2900,0,0,0
+corn.2021.kentucky,state,corn,2021,Kentucky,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.kentucky,state,corn,2021,Kentucky,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,5800,5800,5800,0,0,0
+corn.2021.kentucky,state,corn,2021,Kentucky,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,2430,2430,4350,-1890,-30,0
+corn.2021.kentucky,state,corn,2021,Kentucky,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.kentucky,state,corn,2021,Kentucky,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-3840,-3840,0,-3840,0,0
+corn.2021.louisiana,state,corn,2021,Louisiana,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-70,-70,3510,-3460,-120,0
+corn.2021.louisiana,state,corn,2021,Louisiana,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1130,1130,1130,0,0,0
+corn.2021.louisiana,state,corn,2021,Louisiana,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.louisiana,state,corn,2021,Louisiana,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,1130,1130,1130,0,0,0
+corn.2021.louisiana,state,corn,2021,Louisiana,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.louisiana,state,corn,2021,Louisiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.maryland,state,corn,2021,Maryland,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,-780,-780,-780,0,0,0
+corn.2021.maryland,state,corn,2021,Maryland,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1560,1560,1560,0,0,0
+corn.2021.maryland,state,corn,2021,Maryland,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,2340,2340,2340,0,0,0
+corn.2021.maryland,state,corn,2021,Maryland,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,7295,7295,1170,6020,105,0
+corn.2021.maryland,state,corn,2021,Maryland,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.maryland,state,corn,2021,Maryland,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1750,-1750,0,-1750,0,0
+corn.2021.michigan,state,corn,2021,Michigan,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,23370,23370,9450,13520,400,0
+corn.2021.michigan,state,corn,2021,Michigan,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-5910,-5910,-5910,0,0,0
+corn.2021.michigan,state,corn,2021,Michigan,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,7880,7880,7880,0,0,0
+corn.2021.michigan,state,corn,2021,Michigan,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1510,1510,-1970,3500,-20,0
+corn.2021.michigan,state,corn,2021,Michigan,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.michigan,state,corn,2021,Michigan,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.minnesota,state,corn,2021,Minnesota,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,29200,29200,64000,-33200,-1600,0
+corn.2021.minnesota,state,corn,2021,Minnesota,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,31200,31200,31200,0,0,0
+corn.2021.minnesota,state,corn,2021,Minnesota,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,62400,62400,62400,0,0,0
+corn.2021.minnesota,state,corn,2021,Minnesota,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-55280,-55280,-62400,7440,-320,0
+corn.2021.minnesota,state,corn,2021,Minnesota,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,-7840,-7840,-7840,0,0,0
+corn.2021.minnesota,state,corn,2021,Minnesota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-8850,-8850,0,-8850,0,0
+corn.2021.mississippi,state,corn,2021,Mississippi,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,19880,19880,3050,16380,450,0
+corn.2021.mississippi,state,corn,2021,Mississippi,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-700,-700,-700,0,0,0
+corn.2021.mississippi,state,corn,2021,Mississippi,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-700,-700,-700,0,0,0
+corn.2021.mississippi,state,corn,2021,Mississippi,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,-2800,-2800,-2800,0,0,0
+corn.2021.mississippi,state,corn,2021,Mississippi,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.mississippi,state,corn,2021,Mississippi,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.missouri,state,corn,2021,Missouri,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,41120,41120,-6200,47880,-560,0
+corn.2021.missouri,state,corn,2021,Missouri,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-16900,-16900,-16900,0,0,0
+corn.2021.missouri,state,corn,2021,Missouri,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-13520,-13520,-13520,0,0,0
+corn.2021.missouri,state,corn,2021,Missouri,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,8000,8000,0,8000,0,0
+corn.2021.missouri,state,corn,2021,Missouri,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,-3430,-3430,-3430,0,0,0
+corn.2021.missouri,state,corn,2021,Missouri,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.nebraska,state,corn,2021,Nebraska,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,56400,56400,18800,37200,400,0
+corn.2021.nebraska,state,corn,2021,Nebraska,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,19200,19200,19200,0,0,0
+corn.2021.nebraska,state,corn,2021,Nebraska,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,9600,9600,9600,0,0,0
+corn.2021.nebraska,state,corn,2021,Nebraska,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,21040,21040,28800,-7640,-120,0
+corn.2021.nebraska,state,corn,2021,Nebraska,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.nebraska,state,corn,2021,Nebraska,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.new_york,state,corn,2021,New York,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,500,500,500,0,0,0
+corn.2021.new_york,state,corn,2021,New York,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.new_york,state,corn,2021,New York,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1500,1500,1500,0,0,0
+corn.2021.new_york,state,corn,2021,New York,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,12695,12695,-1500,14450,-255,0
+corn.2021.new_york,state,corn,2021,New York,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,0,-835,-835,0,-835,0,0
+corn.2021.new_york,state,corn,2021,New York,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-835,-835,0,-835,0,0
+corn.2021.north_carolina,state,corn,2021,North Carolina,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,910,910,910,0,0,0
+corn.2021.north_carolina,state,corn,2021,North Carolina,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,3640,3640,3640,0,0,0
+corn.2021.north_carolina,state,corn,2021,North Carolina,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.north_carolina,state,corn,2021,North Carolina,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1985,1985,2730,-730,-15,0
+corn.2021.north_carolina,state,corn,2021,North Carolina,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.north_carolina,state,corn,2021,North Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.north_dakota,state,corn,2021,North Dakota,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,57460,57460,6700,49820,940,0
+corn.2021.north_dakota,state,corn,2021,North Dakota,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-3820,-3820,-3820,0,0,0
+corn.2021.north_dakota,state,corn,2021,North Dakota,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,3820,3820,3820,0,0,0
+corn.2021.north_dakota,state,corn,2021,North Dakota,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-31410,-31410,-11460,-20520,570,0
+corn.2021.north_dakota,state,corn,2021,North Dakota,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.north_dakota,state,corn,2021,North Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.ohio,state,corn,2021,Ohio,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,-10140,-10140,-10140,0,0,0
+corn.2021.ohio,state,corn,2021,Ohio,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-6760,-6760,-6760,0,0,0
+corn.2021.ohio,state,corn,2021,Ohio,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.ohio,state,corn,2021,Ohio,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,9180,9180,16900,-7520,-200,0
+corn.2021.ohio,state,corn,2021,Ohio,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.ohio,state,corn,2021,Ohio,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.oklahoma,state,corn,2021,Oklahoma,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,1500,1500,0,1500,0,0
+corn.2021.oklahoma,state,corn,2021,Oklahoma,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.oklahoma,state,corn,2021,Oklahoma,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1500,1500,1500,0,0,0
+corn.2021.oklahoma,state,corn,2021,Oklahoma,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-2250,-2250,-1500,-775,25,0
+corn.2021.oklahoma,state,corn,2021,Oklahoma,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.oklahoma,state,corn,2021,Oklahoma,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.pennsylvania,state,corn,2021,Pennsylvania,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-2310,-2310,2700,-4920,-90,0
+corn.2021.pennsylvania,state,corn,2021,Pennsylvania,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1740,1740,1740,0,0,0
+corn.2021.pennsylvania,state,corn,2021,Pennsylvania,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.pennsylvania,state,corn,2021,Pennsylvania,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,20280,20280,0,20280,0,0
+corn.2021.pennsylvania,state,corn,2021,Pennsylvania,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.pennsylvania,state,corn,2021,Pennsylvania,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-23660,-23660,0,-23660,0,0
+corn.2021.south_carolina,state,corn,2021,South Carolina,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-1340,-1340,0,-1340,0,0
+corn.2021.south_carolina,state,corn,2021,South Carolina,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,780,780,780,0,0,0
+corn.2021.south_carolina,state,corn,2021,South Carolina,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-780,-780,-780,0,0,0
+corn.2021.south_carolina,state,corn,2021,South Carolina,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,560,560,1950,-1340,-50,0
+corn.2021.south_carolina,state,corn,2021,South Carolina,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.south_carolina,state,corn,2021,South Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1390,-1390,0,-1390,0,0
+corn.2021.south_dakota,state,corn,2021,South Dakota,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,13300,13300,0,13300,0,0
+corn.2021.south_dakota,state,corn,2021,South Dakota,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.south_dakota,state,corn,2021,South Dakota,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,22600,22600,22600,0,0,0
+corn.2021.south_dakota,state,corn,2021,South Dakota,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-34250,-34250,-11300,-23290,340,0
+corn.2021.south_dakota,state,corn,2021,South Dakota,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,-5480,-5480,-5480,0,0,0
+corn.2021.south_dakota,state,corn,2021,South Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.tennessee,state,corn,2021,Tennessee,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-2700,-2700,-980,-1730,10,0
+corn.2021.tennessee,state,corn,2021,Tennessee,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-1940,-1940,-1940,0,0,0
+corn.2021.tennessee,state,corn,2021,Tennessee,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,970,970,970,0,0,0
+corn.2021.tennessee,state,corn,2021,Tennessee,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-2670,-2670,-970,-1710,10,0
+corn.2021.tennessee,state,corn,2021,Tennessee,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,0,-1700,-1700,0,-1700,0,0
+corn.2021.tennessee,state,corn,2021,Tennessee,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-3400,-3400,0,-3400,0,0
+corn.2021.texas,state,corn,2021,Texas,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,-8500,-8500,-8500,0,0,0
+corn.2021.texas,state,corn,2021,Texas,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.texas,state,corn,2021,Texas,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.texas,state,corn,2021,Texas,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-1200,-1200,-20400,21000,-1800,0
+corn.2021.texas,state,corn,2021,Texas,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.texas,state,corn,2021,Texas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.united_states,national,corn,2021,United States,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,246049,247659,143641,103014,1004,-1610
+corn.2021.united_states,national,corn,2021,United States,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,22125,17016,17016,0,0,5109
+corn.2021.united_states,national,corn,2021,United States,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,43460,42543,42543,0,0,917
+corn.2021.united_states,national,corn,2021,United States,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,53168,53631,0,53631,0,-463
+corn.2021.united_states,national,corn,2021,United States,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,1,-41350,-37985,-25616,-12390,21,-3365
+corn.2021.united_states,national,corn,2021,United States,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-56032,-58311,0,-58311,0,2279
+corn.2021.virginia,state,corn,2021,Virginia,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-1890,-1890,-400,-1500,10,0
+corn.2021.virginia,state,corn,2021,Virginia,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,2340,2340,2340,0,0,0
+corn.2021.virginia,state,corn,2021,Virginia,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.virginia,state,corn,2021,Virginia,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-1250,-1250,1950,-3100,-100,0
+corn.2021.virginia,state,corn,2021,Virginia,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,0,-1600,-1600,0,-1600,0,0
+corn.2021.virginia,state,corn,2021,Virginia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-2400,-2400,0,-2400,0,0
+corn.2021.washington,state,corn,2021,Washington,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,-750,-750,-750,0,0,0
+corn.2021.washington,state,corn,2021,Washington,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,750,750,750,0,0,0
+corn.2021.washington,state,corn,2021,Washington,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.washington,state,corn,2021,Washington,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,4205,4205,1725,2250,230,0
+corn.2021.washington,state,corn,2021,Washington,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+corn.2021.washington,state,corn,2021,Washington,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2021.wisconsin,state,corn,2021,Wisconsin,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,21380,21380,14500,6680,200,0
+corn.2021.wisconsin,state,corn,2021,Wisconsin,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+corn.2021.wisconsin,state,corn,2021,Wisconsin,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+corn.2021.wisconsin,state,corn,2021,Wisconsin,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,41520,41520,23520,17200,800,0
+corn.2021.wisconsin,state,corn,2021,Wisconsin,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,0,-7200,-7200,0,-7200,0,0
+corn.2021.wisconsin,state,corn,2021,Wisconsin,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.alabama,state,corn,2022,Alabama,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-3480,-3480,-3480,0,0,0
+corn.2022.alabama,state,corn,2022,Alabama,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,2030,2030,2030,0,0,0
+corn.2022.alabama,state,corn,2022,Alabama,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-1450,-1450,-1450,0,0,0
+corn.2022.alabama,state,corn,2022,Alabama,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-1740,-1740,-1740,0,0,0
+corn.2022.alabama,state,corn,2022,Alabama,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.alabama,state,corn,2022,Alabama,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.arkansas,state,corn,2022,Arkansas,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-1380,-1380,-1380,0,0,0
+corn.2022.arkansas,state,corn,2022,Arkansas,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.arkansas,state,corn,2022,Arkansas,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.arkansas,state,corn,2022,Arkansas,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-1205,-1205,-2070,880,-15,0
+corn.2022.arkansas,state,corn,2022,Arkansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.arkansas,state,corn,2022,Arkansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.california,state,corn,2022,California,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-400,-400,-400,0,0,0
+corn.2022.california,state,corn,2022,California,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.california,state,corn,2022,California,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.california,state,corn,2022,California,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-460,-460,-460,0,0,0
+corn.2022.california,state,corn,2022,California,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.california,state,corn,2022,California,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.colorado,state,corn,2022,Colorado,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-7480,-7480,6050,-12980,-550,0
+corn.2022.colorado,state,corn,2022,Colorado,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,2200,2200,2200,0,0,0
+corn.2022.colorado,state,corn,2022,Colorado,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-1100,-1100,-1100,0,0,0
+corn.2022.colorado,state,corn,2022,Colorado,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-17820,-17820,-3300,-14880,360,0
+corn.2022.colorado,state,corn,2022,Colorado,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1210,-1210,0,-1210,0,0
+corn.2022.colorado,state,corn,2022,Colorado,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.delaware,state,corn,2022,Delaware,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-1134,-1134,-1134,0,0,0
+corn.2022.delaware,state,corn,2022,Delaware,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,810,810,810,0,0,0
+corn.2022.delaware,state,corn,2022,Delaware,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-810,-810,-810,0,0,0
+corn.2022.delaware,state,corn,2022,Delaware,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,1660,1660,810,825,25,0
+corn.2022.delaware,state,corn,2022,Delaware,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1870,-1870,0,-1870,0,0
+corn.2022.delaware,state,corn,2022,Delaware,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.georgia,state,corn,2022,Georgia,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,1095,1095,1950,-830,-25,0
+corn.2022.georgia,state,corn,2022,Georgia,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.georgia,state,corn,2022,Georgia,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-1155,-1155,-1155,0,0,0
+corn.2022.georgia,state,corn,2022,Georgia,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,2695,2695,2695,0,0,0
+corn.2022.georgia,state,corn,2022,Georgia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1750,-1750,0,-1750,0,0
+corn.2022.georgia,state,corn,2022,Georgia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.idaho,state,corn,2022,Idaho,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-4200,-4200,-1200,-3150,150,0
+corn.2022.idaho,state,corn,2022,Idaho,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.idaho,state,corn,2022,Idaho,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.idaho,state,corn,2022,Idaho,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,2760,2760,1680,1000,80,0
+corn.2022.idaho,state,corn,2022,Idaho,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1080,-1080,0,-1080,0,0
+corn.2022.idaho,state,corn,2022,Idaho,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.illinois,state,corn,2022,Illinois,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,30850,30850,10450,20300,100,0
+corn.2022.illinois,state,corn,2022,Illinois,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,63300,63300,63300,0,0,0
+corn.2022.illinois,state,corn,2022,Illinois,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,52750,52750,52750,0,0,0
+corn.2022.illinois,state,corn,2022,Illinois,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,150,150,-10550,10750,-50,0
+corn.2022.illinois,state,corn,2022,Illinois,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.illinois,state,corn,2022,Illinois,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.indiana,state,corn,2022,Indiana,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,3750,3750,-14850,18900,-300,0
+corn.2022.indiana,state,corn,2022,Indiana,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,5050,5050,5050,0,0,0
+corn.2022.indiana,state,corn,2022,Indiana,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,20200,20200,20200,0,0,0
+corn.2022.indiana,state,corn,2022,Indiana,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,10150,10150,-5050,15280,-80,0
+corn.2022.indiana,state,corn,2022,Indiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.indiana,state,corn,2022,Indiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.iowa,state,corn,2022,Iowa,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-21250,-21250,-61250,41000,-1000,0
+corn.2022.iowa,state,corn,2022,Iowa,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.iowa,state,corn,2022,Iowa,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,24900,24900,24900,0,0,0
+corn.2022.iowa,state,corn,2022,Iowa,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-34900,-34900,-24900,-10100,100,0
+corn.2022.iowa,state,corn,2022,Iowa,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-10000,-10000,0,-10000,0,0
+corn.2022.iowa,state,corn,2022,Iowa,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.kansas,state,corn,2022,Kansas,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,7150,7150,-5050,12300,-100,0
+corn.2022.kansas,state,corn,2022,Kansas,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-36050,-36050,-36050,0,0,0
+corn.2022.kansas,state,corn,2022,Kansas,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.kansas,state,corn,2022,Kansas,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,-81650,-81650,0,-81650,0,0
+corn.2022.kansas,state,corn,2022,Kansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.kansas,state,corn,2022,Kansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.kentucky,state,corn,2022,Kentucky,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-4830,-4830,4170,-8820,-180,0
+corn.2022.kentucky,state,corn,2022,Kentucky,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-1330,-1330,-1330,0,0,0
+corn.2022.kentucky,state,corn,2022,Kentucky,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,5320,5320,5320,0,0,0
+corn.2022.kentucky,state,corn,2022,Kentucky,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,7110,7110,3990,3060,60,0
+corn.2022.kentucky,state,corn,2022,Kentucky,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-3120,-3120,0,-3120,0,0
+corn.2022.kentucky,state,corn,2022,Kentucky,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.louisiana,state,corn,2022,Louisiana,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-13100,-13100,-4850,-8750,500,0
+corn.2022.louisiana,state,corn,2022,Louisiana,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.louisiana,state,corn,2022,Louisiana,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.louisiana,state,corn,2022,Louisiana,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,2175,2175,2175,0,0,0
+corn.2022.louisiana,state,corn,2022,Louisiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.louisiana,state,corn,2022,Louisiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.maryland,state,corn,2022,Maryland,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,0,-6020,-6020,0,-6020,0,0
+corn.2022.maryland,state,corn,2022,Maryland,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,750,750,750,0,0,0
+corn.2022.maryland,state,corn,2022,Maryland,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-1500,-1500,-1500,0,0,0
+corn.2022.maryland,state,corn,2022,Maryland,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-1050,-1050,-1875,850,-25,0
+corn.2022.maryland,state,corn,2022,Maryland,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-3300,-3300,0,-3300,0,0
+corn.2022.maryland,state,corn,2022,Maryland,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.michigan,state,corn,2022,Michigan,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,9660,9660,-3780,13600,-160,0
+corn.2022.michigan,state,corn,2022,Michigan,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-3940,-3940,-3940,0,0,0
+corn.2022.michigan,state,corn,2022,Michigan,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-3940,-3940,-3940,0,0,0
+corn.2022.michigan,state,corn,2022,Michigan,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,12920,12920,7880,4920,120,0
+corn.2022.michigan,state,corn,2022,Michigan,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-10080,-10080,0,-10080,0,0
+corn.2022.michigan,state,corn,2022,Michigan,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.minnesota,state,corn,2022,Minnesota,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-51600,-51600,-23100,-28950,450,0
+corn.2022.minnesota,state,corn,2022,Minnesota,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.minnesota,state,corn,2022,Minnesota,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,7550,7550,7550,0,0,0
+corn.2022.minnesota,state,corn,2022,Minnesota,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,18500,18500,30200,-11460,-240,0
+corn.2022.minnesota,state,corn,2022,Minnesota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.minnesota,state,corn,2022,Minnesota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.mississippi,state,corn,2022,Mississippi,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-10420,-10420,-3540,-7120,240,0
+corn.2022.mississippi,state,corn,2022,Mississippi,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-2750,-2750,-2750,0,0,0
+corn.2022.mississippi,state,corn,2022,Mississippi,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.mississippi,state,corn,2022,Mississippi,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,1375,1375,-1100,2505,-30,0
+corn.2022.mississippi,state,corn,2022,Mississippi,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.mississippi,state,corn,2022,Mississippi,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.missouri,state,corn,2022,Missouri,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-47990,-47990,-13720,-35190,920,0
+corn.2022.missouri,state,corn,2022,Missouri,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,6400,6400,6400,0,0,0
+corn.2022.missouri,state,corn,2022,Missouri,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,9600,9600,9600,0,0,0
+corn.2022.missouri,state,corn,2022,Missouri,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,9520,9520,22400,-12320,-560,0
+corn.2022.missouri,state,corn,2022,Missouri,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1610,-1610,0,-1610,0,0
+corn.2022.missouri,state,corn,2022,Missouri,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.nebraska,state,corn,2022,Nebraska,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-64600,-64600,-47000,-18100,500,0
+corn.2022.nebraska,state,corn,2022,Nebraska,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-37200,-37200,-37200,0,0,0
+corn.2022.nebraska,state,corn,2022,Nebraska,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-37200,-37200,-37200,0,0,0
+corn.2022.nebraska,state,corn,2022,Nebraska,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-107100,-107100,-27900,-80640,1440,0
+corn.2022.nebraska,state,corn,2022,Nebraska,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.nebraska,state,corn,2022,Nebraska,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.new_york,state,corn,2022,New York,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-10220,-10220,1180,-11250,-150,0
+corn.2022.new_york,state,corn,2022,New York,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,1030,1030,1030,0,0,0
+corn.2022.new_york,state,corn,2022,New York,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,1030,1030,1030,0,0,0
+corn.2022.new_york,state,corn,2022,New York,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,160,160,-8240,9360,-960,0
+corn.2022.new_york,state,corn,2022,New York,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,1,-270,-270,1150,-1400,-20,0
+corn.2022.new_york,state,corn,2022,New York,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.north_carolina,state,corn,2022,North Carolina,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-1230,-1230,5040,-5940,-330,0
+corn.2022.north_carolina,state,corn,2022,North Carolina,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,1570,1570,1570,0,0,0
+corn.2022.north_carolina,state,corn,2022,North Carolina,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-3140,-3140,-3140,0,0,0
+corn.2022.north_carolina,state,corn,2022,North Carolina,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,10990,10990,10990,0,0,0
+corn.2022.north_carolina,state,corn,2022,North Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1260,-1260,0,-1260,0,0
+corn.2022.north_carolina,state,corn,2022,North Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.north_dakota,state,corn,2022,North Dakota,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-18050,-18050,-11000,-7250,200,0
+corn.2022.north_dakota,state,corn,2022,North Dakota,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+corn.2022.north_dakota,state,corn,2022,North Dakota,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,5400,5400,5400,0,0,0
+corn.2022.north_dakota,state,corn,2022,North Dakota,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-36330,-36330,-32400,-4290,360,0
+corn.2022.north_dakota,state,corn,2022,North Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,1,-5270,-5270,-2670,-2620,20,0
+corn.2022.north_dakota,state,corn,2022,North Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.ohio,state,corn,2022,Ohio,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-21980,-21980,-12680,-9500,200,0
+corn.2022.ohio,state,corn,2022,Ohio,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,3120,3120,3120,0,0,0
+corn.2022.ohio,state,corn,2022,Ohio,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-3120,-3120,-3120,0,0,0
+corn.2022.ohio,state,corn,2022,Ohio,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,14340,14340,3120,11160,60,0
+corn.2022.ohio,state,corn,2022,Ohio,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.ohio,state,corn,2022,Ohio,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.oklahoma,state,corn,2022,Oklahoma,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-6300,-6300,-3300,-3250,250,0
+corn.2022.oklahoma,state,corn,2022,Oklahoma,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,1525,1525,1525,0,0,0
+corn.2022.oklahoma,state,corn,2022,Oklahoma,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-915,-915,-915,0,0,0
+corn.2022.oklahoma,state,corn,2022,Oklahoma,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,-12810,-12810,0,-12810,0,0
+corn.2022.oklahoma,state,corn,2022,Oklahoma,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.oklahoma,state,corn,2022,Oklahoma,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.pennsylvania,state,corn,2022,Pennsylvania,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-12330,-12330,-7080,-5530,280,0
+corn.2022.pennsylvania,state,corn,2022,Pennsylvania,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-1700,-1700,-1700,0,0,0
+corn.2022.pennsylvania,state,corn,2022,Pennsylvania,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-5100,-5100,-5100,0,0,0
+corn.2022.pennsylvania,state,corn,2022,Pennsylvania,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-3100,-3100,-1700,-1420,20,0
+corn.2022.pennsylvania,state,corn,2022,Pennsylvania,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-27300,-27300,0,-27300,0,0
+corn.2022.pennsylvania,state,corn,2022,Pennsylvania,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.south_carolina,state,corn,2022,South Carolina,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-600,-600,-600,0,0,0
+corn.2022.south_carolina,state,corn,2022,South Carolina,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-300,-300,-300,0,0,0
+corn.2022.south_carolina,state,corn,2022,South Carolina,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-600,-600,-600,0,0,0
+corn.2022.south_carolina,state,corn,2022,South Carolina,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-300,-300,-300,0,0,0
+corn.2022.south_carolina,state,corn,2022,South Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.south_carolina,state,corn,2022,South Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.south_dakota,state,corn,2022,South Dakota,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-69300,-69300,-48600,-22050,1350,0
+corn.2022.south_dakota,state,corn,2022,South Dakota,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-42000,-42000,-42000,0,0,0
+corn.2022.south_dakota,state,corn,2022,South Dakota,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-26250,-26250,-26250,0,0,0
+corn.2022.south_dakota,state,corn,2022,South Dakota,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,5070,5070,36750,-30000,-1680,0
+corn.2022.south_dakota,state,corn,2022,South Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.south_dakota,state,corn,2022,South Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.tennessee,state,corn,2022,Tennessee,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-17365,-17365,-2760,-14950,345,0
+corn.2022.tennessee,state,corn,2022,Tennessee,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-805,-805,-805,0,0,0
+corn.2022.tennessee,state,corn,2022,Tennessee,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,3220,3220,3220,0,0,0
+corn.2022.tennessee,state,corn,2022,Tennessee,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,-1300,-1300,0,-1300,0,0
+corn.2022.tennessee,state,corn,2022,Tennessee,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1300,-1300,0,-1300,0,0
+corn.2022.tennessee,state,corn,2022,Tennessee,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.texas,state,corn,2022,Texas,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-42880,-42880,-30400,-14400,1920,0
+corn.2022.texas,state,corn,2022,Texas,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-7120,-7120,-7120,0,0,0
+corn.2022.texas,state,corn,2022,Texas,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-10680,-10680,-10680,0,0,0
+corn.2022.texas,state,corn,2022,Texas,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-14370,-14370,1780,-15980,-170,0
+corn.2022.texas,state,corn,2022,Texas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+corn.2022.texas,state,corn,2022,Texas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.united_states,national,corn,2022,United States,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-414766,-409146,-237336,-174698,2888,-5620
+corn.2022.united_states,national,corn,2022,United States,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-48737,-48506,-48506,0,0,-231
+corn.2022.united_states,national,corn,2022,United States,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,34745,32337,32337,0,0,2408
+corn.2022.united_states,national,corn,2022,United States,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-200202,-202848,80844,-282055,-1637,2646
+corn.2022.united_states,national,corn,2022,United States,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,1,-79188,-79126,7921,-86997,-50,-62
+corn.2022.united_states,national,corn,2022,United States,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.virginia,state,corn,2022,Virginia,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-6510,-6510,780,-7200,-90,0
+corn.2022.virginia,state,corn,2022,Virginia,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-345,-345,-345,0,0,0
+corn.2022.virginia,state,corn,2022,Virginia,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,1035,1035,1035,0,0,0
+corn.2022.virginia,state,corn,2022,Virginia,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,200,200,1035,-820,-15,0
+corn.2022.virginia,state,corn,2022,Virginia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-2505,-2505,0,-2505,0,0
+corn.2022.virginia,state,corn,2022,Virginia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.washington,state,corn,2022,Washington,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-8475,-8475,-2850,-6375,750,0
+corn.2022.washington,state,corn,2022,Washington,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,1050,1050,1050,0,0,0
+corn.2022.washington,state,corn,2022,Washington,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,700,700,700,0,0,0
+corn.2022.washington,state,corn,2022,Washington,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-1000,-1000,-2100,1250,-150,0
+corn.2022.washington,state,corn,2022,Washington,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,1100,1100,0,1100,0,0
+corn.2022.washington,state,corn,2022,Washington,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2022.wisconsin,state,corn,2022,Wisconsin,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-15150,-15150,-6000,-9250,100,0
+corn.2022.wisconsin,state,corn,2022,Wisconsin,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-2950,-2950,-2950,0,0,0
+corn.2022.wisconsin,state,corn,2022,Wisconsin,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+corn.2022.wisconsin,state,corn,2022,Wisconsin,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,8500,8500,-5900,14560,-160,0
+corn.2022.wisconsin,state,corn,2022,Wisconsin,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-7200,-7200,0,-7200,0,0
+corn.2022.wisconsin,state,corn,2022,Wisconsin,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.alabama,state,corn,2023,Alabama,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-40,-40,2450,-2385,-105,0
+corn.2023.alabama,state,corn,2023,Alabama,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,335,335,335,0,0,0
+corn.2023.alabama,state,corn,2023,Alabama,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,335,335,335,0,0,0
+corn.2023.alabama,state,corn,2023,Alabama,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-3800,-3800,-1340,-2520,60,0
+corn.2023.alabama,state,corn,2023,Alabama,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.alabama,state,corn,2023,Alabama,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.arkansas,state,corn,2023,Arkansas,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,-7200,-7200,0,-7200,0,0
+corn.2023.arkansas,state,corn,2023,Arkansas,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.arkansas,state,corn,2023,Arkansas,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.arkansas,state,corn,2023,Arkansas,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,2490,2490,2490,0,0,0
+corn.2023.arkansas,state,corn,2023,Arkansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.arkansas,state,corn,2023,Arkansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.california,state,corn,2023,California,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,240,240,240,0,0,0
+corn.2023.california,state,corn,2023,California,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-160,-160,-160,0,0,0
+corn.2023.california,state,corn,2023,California,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.california,state,corn,2023,California,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,160,160,160,0,0,0
+corn.2023.california,state,corn,2023,California,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.california,state,corn,2023,California,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.colorado,state,corn,2023,Colorado,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,9100,9100,0,9100,0,0
+corn.2023.colorado,state,corn,2023,Colorado,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-2140,-2140,-2140,0,0,0
+corn.2023.colorado,state,corn,2023,Colorado,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,-4280,-4280,-4280,0,0,0
+corn.2023.colorado,state,corn,2023,Colorado,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-8850,-8850,-2140,-6820,110,0
+corn.2023.colorado,state,corn,2023,Colorado,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.colorado,state,corn,2023,Colorado,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.delaware,state,corn,2023,Delaware,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-1548,-1548,-1548,0,0,0
+corn.2023.delaware,state,corn,2023,Delaware,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,344,344,344,0,0,0
+corn.2023.delaware,state,corn,2023,Delaware,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.delaware,state,corn,2023,Delaware,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,516,516,516,0,0,0
+corn.2023.delaware,state,corn,2023,Delaware,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.delaware,state,corn,2023,Delaware,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.georgia,state,corn,2023,Georgia,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,4830,4830,1290,3480,60,0
+corn.2023.georgia,state,corn,2023,Georgia,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.georgia,state,corn,2023,Georgia,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,2700,2700,2700,0,0,0
+corn.2023.georgia,state,corn,2023,Georgia,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-5790,-5790,-4050,-1830,90,0
+corn.2023.georgia,state,corn,2023,Georgia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.georgia,state,corn,2023,Georgia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.idaho,state,corn,2023,Idaho,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-1560,-1560,520,-2040,-40,0
+corn.2023.idaho,state,corn,2023,Idaho,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,480,480,480,0,0,0
+corn.2023.idaho,state,corn,2023,Idaho,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,360,360,360,0,0,0
+corn.2023.idaho,state,corn,2023,Idaho,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-2455,-2455,-1440,-1075,60,0
+corn.2023.idaho,state,corn,2023,Idaho,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.idaho,state,corn,2023,Idaho,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.illinois,state,corn,2023,Illinois,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-93300,-93300,-33900,-60300,900,0
+corn.2023.illinois,state,corn,2023,Illinois,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,22000,22000,22000,0,0,0
+corn.2023.illinois,state,corn,2023,Illinois,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,33000,33000,33000,0,0,0
+corn.2023.illinois,state,corn,2023,Illinois,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,43300,43300,33000,10150,150,0
+corn.2023.illinois,state,corn,2023,Illinois,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.illinois,state,corn,2023,Illinois,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.indiana,state,corn,2023,Indiana,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-5380,-5380,-5380,0,0,0
+corn.2023.indiana,state,corn,2023,Indiana,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,16140,16140,16140,0,0,0
+corn.2023.indiana,state,corn,2023,Indiana,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,16140,16140,16140,0,0,0
+corn.2023.indiana,state,corn,2023,Indiana,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,1930,1930,16140,-14000,-210,0
+corn.2023.indiana,state,corn,2023,Indiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.indiana,state,corn,2023,Indiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.iowa,state,corn,2023,Iowa,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-98700,-98700,-38700,-60900,900,0
+corn.2023.iowa,state,corn,2023,Iowa,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-12600,-12600,-12600,0,0,0
+corn.2023.iowa,state,corn,2023,Iowa,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,12600,12600,12600,0,0,0
+corn.2023.iowa,state,corn,2023,Iowa,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,2550,2550,12600,-10000,-50,0
+corn.2023.iowa,state,corn,2023,Iowa,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.iowa,state,corn,2023,Iowa,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.kansas,state,corn,2023,Kansas,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,44510,44510,15300,28520,690,0
+corn.2023.kansas,state,corn,2023,Kansas,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-26650,-26650,-26650,0,0,0
+corn.2023.kansas,state,corn,2023,Kansas,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,-5330,-5330,-5330,0,0,0
+corn.2023.kansas,state,corn,2023,Kansas,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-32080,-32080,-10660,-21780,360,0
+corn.2023.kansas,state,corn,2023,Kansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.kansas,state,corn,2023,Kansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.kentucky,state,corn,2023,Kentucky,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,9300,9300,0,9300,0,0
+corn.2023.kentucky,state,corn,2023,Kentucky,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-4500,-4500,-4500,0,0,0
+corn.2023.kentucky,state,corn,2023,Kentucky,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.kentucky,state,corn,2023,Kentucky,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,6000,6000,6000,0,0,0
+corn.2023.kentucky,state,corn,2023,Kentucky,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.kentucky,state,corn,2023,Kentucky,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.louisiana,state,corn,2023,Louisiana,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,23515,23515,3390,19435,690,0
+corn.2023.louisiana,state,corn,2023,Louisiana,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.louisiana,state,corn,2023,Louisiana,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.louisiana,state,corn,2023,Louisiana,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,0,0,0,0,0,0,0
+corn.2023.louisiana,state,corn,2023,Louisiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.louisiana,state,corn,2023,Louisiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.maryland,state,corn,2023,Maryland,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-3110,-3110,890,-3950,-50,0
+corn.2023.maryland,state,corn,2023,Maryland,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-840,-840,-840,0,0,0
+corn.2023.maryland,state,corn,2023,Maryland,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,5460,5460,5460,0,0,0
+corn.2023.maryland,state,corn,2023,Maryland,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,780,780,-2520,3420,-120,0
+corn.2023.maryland,state,corn,2023,Maryland,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.maryland,state,corn,2023,Maryland,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.michigan,state,corn,2023,Michigan,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,6150,6150,6150,0,0,0
+corn.2023.michigan,state,corn,2023,Michigan,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-6150,-6150,-6150,0,0,0
+corn.2023.michigan,state,corn,2023,Michigan,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,2050,2050,2050,0,0,0
+corn.2023.michigan,state,corn,2023,Michigan,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-4470,-4470,-6150,1710,-30,0
+corn.2023.michigan,state,corn,2023,Michigan,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.michigan,state,corn,2023,Michigan,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.minnesota,state,corn,2023,Minnesota,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,12000,12000,-24000,36600,-600,0
+corn.2023.minnesota,state,corn,2023,Minnesota,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-8200,-8200,-8200,0,0,0
+corn.2023.minnesota,state,corn,2023,Minnesota,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,16400,16400,16400,0,0,0
+corn.2023.minnesota,state,corn,2023,Minnesota,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,29100,29100,32800,-3620,-80,0
+corn.2023.minnesota,state,corn,2023,Minnesota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.minnesota,state,corn,2023,Minnesota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.mississippi,state,corn,2023,Mississippi,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,14840,14840,2100,12530,210,0
+corn.2023.mississippi,state,corn,2023,Mississippi,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.mississippi,state,corn,2023,Mississippi,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.mississippi,state,corn,2023,Mississippi,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,-770,-770,-770,0,0,0
+corn.2023.mississippi,state,corn,2023,Mississippi,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.mississippi,state,corn,2023,Mississippi,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.missouri,state,corn,2023,Missouri,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,34510,34510,6960,27170,380,0
+corn.2023.missouri,state,corn,2023,Missouri,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-14680,-14680,-14680,0,0,0
+corn.2023.missouri,state,corn,2023,Missouri,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,22020,22020,22020,0,0,0
+corn.2023.missouri,state,corn,2023,Missouri,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,22020,22020,22020,0,0,0
+corn.2023.missouri,state,corn,2023,Missouri,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.missouri,state,corn,2023,Missouri,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.nebraska,state,corn,2023,Nebraska,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,11990,11990,-64120,79120,-3010,0
+corn.2023.nebraska,state,corn,2023,Nebraska,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-28770,-28770,-28770,0,0,0
+corn.2023.nebraska,state,corn,2023,Nebraska,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,-9590,-9590,-9590,0,0,0
+corn.2023.nebraska,state,corn,2023,Nebraska,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,69930,69930,86310,-15570,-810,0
+corn.2023.nebraska,state,corn,2023,Nebraska,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.nebraska,state,corn,2023,Nebraska,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.new_york,state,corn,2023,New York,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-4780,-4780,2600,-7200,-180,0
+corn.2023.new_york,state,corn,2023,New York,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-605,-605,-605,0,0,0
+corn.2023.new_york,state,corn,2023,New York,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,3025,3025,3025,0,0,0
+corn.2023.new_york,state,corn,2023,New York,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-6240,-6240,-5445,-840,45,0
+corn.2023.new_york,state,corn,2023,New York,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.new_york,state,corn,2023,New York,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.north_carolina,state,corn,2023,North Carolina,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,-5880,-5880,0,-5880,0,0
+corn.2023.north_carolina,state,corn,2023,North Carolina,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.north_carolina,state,corn,2023,North Carolina,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,-3600,-3600,-3600,0,0,0
+corn.2023.north_carolina,state,corn,2023,North Carolina,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,3600,3600,3600,0,0,0
+corn.2023.north_carolina,state,corn,2023,North Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.north_carolina,state,corn,2023,North Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.north_dakota,state,corn,2023,North Dakota,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,48120,48120,28800,18200,1120,0
+corn.2023.north_dakota,state,corn,2023,North Dakota,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-7480,-7480,-7480,0,0,0
+corn.2023.north_dakota,state,corn,2023,North Dakota,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,26180,26180,26180,0,0,0
+corn.2023.north_dakota,state,corn,2023,North Dakota,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,8580,8580,0,8580,0,0
+corn.2023.north_dakota,state,corn,2023,North Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.north_dakota,state,corn,2023,North Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.ohio,state,corn,2023,Ohio,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,32580,32580,13080,19100,400,0
+corn.2023.ohio,state,corn,2023,Ohio,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.ohio,state,corn,2023,Ohio,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.ohio,state,corn,2023,Ohio,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,16050,16050,10110,5850,90,0
+corn.2023.ohio,state,corn,2023,Ohio,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.ohio,state,corn,2023,Ohio,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.oklahoma,state,corn,2023,Oklahoma,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,4800,4800,1980,2700,120,0
+corn.2023.oklahoma,state,corn,2023,Oklahoma,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,1050,1050,1050,0,0,0
+corn.2023.oklahoma,state,corn,2023,Oklahoma,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.oklahoma,state,corn,2023,Oklahoma,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,260,260,1750,-1440,-50,0
+corn.2023.oklahoma,state,corn,2023,Oklahoma,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.oklahoma,state,corn,2023,Oklahoma,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.pennsylvania,state,corn,2023,Pennsylvania,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-8190,-8190,2730,-10710,-210,0
+corn.2023.pennsylvania,state,corn,2023,Pennsylvania,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-1680,-1680,-1680,0,0,0
+corn.2023.pennsylvania,state,corn,2023,Pennsylvania,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.pennsylvania,state,corn,2023,Pennsylvania,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-22600,-22600,2520,-24640,-480,0
+corn.2023.pennsylvania,state,corn,2023,Pennsylvania,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.pennsylvania,state,corn,2023,Pennsylvania,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.south_carolina,state,corn,2023,South Carolina,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-650,-650,1480,-2070,-60,0
+corn.2023.south_carolina,state,corn,2023,South Carolina,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,1775,1775,1775,0,0,0
+corn.2023.south_carolina,state,corn,2023,South Carolina,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,1065,1065,1065,0,0,0
+corn.2023.south_carolina,state,corn,2023,South Carolina,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,-750,-750,0,-750,0,0
+corn.2023.south_carolina,state,corn,2023,South Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.south_carolina,state,corn,2023,South Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.south_dakota,state,corn,2023,South Dakota,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,18640,18640,5500,13050,90,0
+corn.2023.south_dakota,state,corn,2023,South Dakota,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,5590,5590,5590,0,0,0
+corn.2023.south_dakota,state,corn,2023,South Dakota,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,27950,27950,27950,0,0,0
+corn.2023.south_dakota,state,corn,2023,South Dakota,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,4560,4560,0,4560,0,0
+corn.2023.south_dakota,state,corn,2023,South Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.south_dakota,state,corn,2023,South Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.tennessee,state,corn,2023,Tennessee,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-7705,-7705,945,-8600,-50,0
+corn.2023.tennessee,state,corn,2023,Tennessee,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.tennessee,state,corn,2023,Tennessee,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,3580,3580,3580,0,0,0
+corn.2023.tennessee,state,corn,2023,Tennessee,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-4445,-4445,-3580,-885,20,0
+corn.2023.tennessee,state,corn,2023,Tennessee,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.tennessee,state,corn,2023,Tennessee,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.texas,state,corn,2023,Texas,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-2200,-2200,-2200,0,0,0
+corn.2023.texas,state,corn,2023,Texas,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-4400,-4400,-4400,0,0,0
+corn.2023.texas,state,corn,2023,Texas,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+corn.2023.texas,state,corn,2023,Texas,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-29800,-29800,-17600,-13000,800,0
+corn.2023.texas,state,corn,2023,Texas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.texas,state,corn,2023,Texas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.united_states,national,corn,2023,United States,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,23124,22303,-112218,135528,-1007,821
+corn.2023.united_states,national,corn,2023,United States,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-69491,-69677,-69677,0,0,186
+corn.2023.united_states,national,corn,2023,United States,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,169865,165482,165482,0,0,4383
+corn.2023.united_states,national,corn,2023,United States,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,107310,105665,209031,-101966,-1400,1645
+corn.2023.united_states,national,corn,2023,United States,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-1075,-1241,0,-1241,0,166
+corn.2023.united_states,national,corn,2023,United States,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.virginia,state,corn,2023,Virginia,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-6150,-6150,-2400,-3900,150,0
+corn.2023.virginia,state,corn,2023,Virginia,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,750,750,750,0,0,0
+corn.2023.virginia,state,corn,2023,Virginia,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,750,750,750,0,0,0
+corn.2023.virginia,state,corn,2023,Virginia,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,1125,1125,1125,0,0,0
+corn.2023.virginia,state,corn,2023,Virginia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-785,-785,0,-785,0,0
+corn.2023.virginia,state,corn,2023,Virginia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.washington,state,corn,2023,Washington,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-2250,-2250,1050,-3150,-150,0
+corn.2023.washington,state,corn,2023,Washington,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,900,900,900,0,0,0
+corn.2023.washington,state,corn,2023,Washington,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,450,450,450,0,0,0
+corn.2023.washington,state,corn,2023,Washington,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-3150,-3150,450,-3525,-75,0
+corn.2023.washington,state,corn,2023,Washington,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.washington,state,corn,2023,Washington,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2023.wisconsin,state,corn,2023,Wisconsin,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-3100,-3100,-3100,0,0,0
+corn.2023.wisconsin,state,corn,2023,Wisconsin,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+corn.2023.wisconsin,state,corn,2023,Wisconsin,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,18600,18600,18600,0,0,0
+corn.2023.wisconsin,state,corn,2023,Wisconsin,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,22540,22540,15500,6840,200,0
+corn.2023.wisconsin,state,corn,2023,Wisconsin,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+corn.2023.wisconsin,state,corn,2023,Wisconsin,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.alabama,state,corn,2024,Alabama,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-2430,-2430,-2430,0,0,0
+corn.2024.alabama,state,corn,2024,Alabama,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-2160,-2160,-2160,0,0,0
+corn.2024.alabama,state,corn,2024,Alabama,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.alabama,state,corn,2024,Alabama,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,2120,2120,3240,-1000,-120,0
+corn.2024.alabama,state,corn,2024,Alabama,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,1120,1120,0,1120,0,0
+corn.2024.arkansas,state,corn,2024,Arkansas,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+corn.2024.arkansas,state,corn,2024,Arkansas,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.arkansas,state,corn,2024,Arkansas,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.arkansas,state,corn,2024,Arkansas,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-450,-450,485,-930,-5,0
+corn.2024.arkansas,state,corn,2024,Arkansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.colorado,state,corn,2024,Colorado,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-5875,-5875,-5875,0,0,0
+corn.2024.colorado,state,corn,2024,Colorado,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,3525,3525,3525,0,0,0
+corn.2024.colorado,state,corn,2024,Colorado,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-9400,-9400,-9400,0,0,0
+corn.2024.colorado,state,corn,2024,Colorado,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-1770,-1770,-2350,590,-10,0
+corn.2024.colorado,state,corn,2024,Colorado,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.delaware,state,corn,2024,Delaware,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,2430,2430,2430,0,0,0
+corn.2024.delaware,state,corn,2024,Delaware,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-1296,-1296,-1296,0,0,0
+corn.2024.delaware,state,corn,2024,Delaware,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-810,-810,-810,0,0,0
+corn.2024.delaware,state,corn,2024,Delaware,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,2592,2592,2592,0,0,0
+corn.2024.delaware,state,corn,2024,Delaware,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-171,-171,0,-171,0,0
+corn.2024.georgia,state,corn,2024,Georgia,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-1020,-1020,-1020,0,0,0
+corn.2024.georgia,state,corn,2024,Georgia,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,1020,1020,1020,0,0,0
+corn.2024.georgia,state,corn,2024,Georgia,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2380,-2380,-2380,0,0,0
+corn.2024.georgia,state,corn,2024,Georgia,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,1435,1435,7140,-4970,-735,0
+corn.2024.georgia,state,corn,2024,Georgia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.idaho,state,corn,2024,Idaho,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-625,-625,-625,0,0,0
+corn.2024.idaho,state,corn,2024,Idaho,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.idaho,state,corn,2024,Idaho,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1000,-1000,-1000,0,0,0
+corn.2024.idaho,state,corn,2024,Idaho,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-1155,-1155,-125,-1035,5,0
+corn.2024.idaho,state,corn,2024,Idaho,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-2060,-2060,0,-2060,0,0
+corn.2024.illinois,state,corn,2024,Illinois,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-31950,-31950,-31950,0,0,0
+corn.2024.illinois,state,corn,2024,Illinois,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.illinois,state,corn,2024,Illinois,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-42600,-42600,-42600,0,0,0
+corn.2024.illinois,state,corn,2024,Illinois,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-10650,-10650,-10650,0,0,0
+corn.2024.illinois,state,corn,2024,Illinois,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.indiana,state,corn,2024,Indiana,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,15180,15180,15180,0,0,0
+corn.2024.indiana,state,corn,2024,Indiana,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-40480,-40480,-40480,0,0,0
+corn.2024.indiana,state,corn,2024,Indiana,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,35420,35420,35420,0,0,0
+corn.2024.indiana,state,corn,2024,Indiana,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-57640,-57640,-55660,-2090,110,0
+corn.2024.indiana,state,corn,2024,Indiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.iowa,state,corn,2024,Iowa,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,37050,37050,37050,0,0,0
+corn.2024.iowa,state,corn,2024,Iowa,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,24700,24700,24700,0,0,0
+corn.2024.iowa,state,corn,2024,Iowa,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-12350,-12350,-12350,0,0,0
+corn.2024.iowa,state,corn,2024,Iowa,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-3600,-3600,-24700,21300,-200,0
+corn.2024.iowa,state,corn,2024,Iowa,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.kansas,state,corn,2024,Kansas,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,17400,17400,17400,0,0,0
+corn.2024.kansas,state,corn,2024,Kansas,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,40600,40600,40600,0,0,0
+corn.2024.kansas,state,corn,2024,Kansas,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.kansas,state,corn,2024,Kansas,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-52200,-52200,-52200,0,0,0
+corn.2024.kansas,state,corn,2024,Kansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.kentucky,state,corn,2024,Kentucky,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+corn.2024.kentucky,state,corn,2024,Kentucky,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-1280,-1280,-1280,0,0,0
+corn.2024.kentucky,state,corn,2024,Kentucky,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-7680,-7680,-7680,0,0,0
+corn.2024.kentucky,state,corn,2024,Kentucky,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-2560,-2560,-2560,0,0,0
+corn.2024.kentucky,state,corn,2024,Kentucky,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.louisiana,state,corn,2024,Louisiana,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,2670,2670,2670,0,0,0
+corn.2024.louisiana,state,corn,2024,Louisiana,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-890,-890,-890,0,0,0
+corn.2024.louisiana,state,corn,2024,Louisiana,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.louisiana,state,corn,2024,Louisiana,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-2705,-2705,-1780,-945,20,0
+corn.2024.louisiana,state,corn,2024,Louisiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.maryland,state,corn,2024,Maryland,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+corn.2024.maryland,state,corn,2024,Maryland,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-1620,-1620,-1620,0,0,0
+corn.2024.maryland,state,corn,2024,Maryland,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1215,-1215,-1215,0,0,0
+corn.2024.maryland,state,corn,2024,Maryland,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,3120,3120,5265,-1950,-195,0
+corn.2024.maryland,state,corn,2024,Maryland,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-1430,-1430,0,-1430,0,0
+corn.2024.michigan,state,corn,2024,Michigan,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,9500,9500,9500,0,0,0
+corn.2024.michigan,state,corn,2024,Michigan,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-5700,-5700,-5700,0,0,0
+corn.2024.michigan,state,corn,2024,Michigan,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.michigan,state,corn,2024,Michigan,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,5610,5610,3800,1790,20,0
+corn.2024.michigan,state,corn,2024,Michigan,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,7240,7240,0,7240,0,0
+corn.2024.minnesota,state,corn,2024,Minnesota,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-15300,-15300,-15300,0,0,0
+corn.2024.minnesota,state,corn,2024,Minnesota,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.minnesota,state,corn,2024,Minnesota,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.minnesota,state,corn,2024,Minnesota,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-54930,-54930,-68850,14640,-720,0
+corn.2024.minnesota,state,corn,2024,Minnesota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.mississippi,state,corn,2024,Mississippi,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,1900,1900,1900,0,0,0
+corn.2024.mississippi,state,corn,2024,Mississippi,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-1425,-1425,-1425,0,0,0
+corn.2024.mississippi,state,corn,2024,Mississippi,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.mississippi,state,corn,2024,Mississippi,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-1405,-1405,-475,-935,5,0
+corn.2024.mississippi,state,corn,2024,Mississippi,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.missouri,state,corn,2024,Missouri,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+corn.2024.missouri,state,corn,2024,Missouri,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,13040,13040,13040,0,0,0
+corn.2024.missouri,state,corn,2024,Missouri,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-9780,-9780,-9780,0,0,0
+corn.2024.missouri,state,corn,2024,Missouri,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,10580,10580,3260,7280,40,0
+corn.2024.missouri,state,corn,2024,Missouri,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,9150,9150,0,9150,0,0
+corn.2024.nebraska,state,corn,2024,Nebraska,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,9700,9700,9700,0,0,0
+corn.2024.nebraska,state,corn,2024,Nebraska,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,9700,9700,9700,0,0,0
+corn.2024.nebraska,state,corn,2024,Nebraska,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-19400,-19400,-19400,0,0,0
+corn.2024.nebraska,state,corn,2024,Nebraska,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-78880,-78880,-58200,-21340,660,0
+corn.2024.nebraska,state,corn,2024,Nebraska,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.new_york,state,corn,2024,New York,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,1710,1710,1710,0,0,0
+corn.2024.new_york,state,corn,2024,New York,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.new_york,state,corn,2024,New York,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2280,-2280,-2280,0,0,0
+corn.2024.new_york,state,corn,2024,New York,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,2850,2850,2850,0,0,0
+corn.2024.new_york,state,corn,2024,New York,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-2535,-2535,0,-2535,0,0
+corn.2024.north_carolina,state,corn,2024,North Carolina,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-10080,-10080,-10080,0,0,0
+corn.2024.north_carolina,state,corn,2024,North Carolina,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.north_carolina,state,corn,2024,North Carolina,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1680,-1680,-1680,0,0,0
+corn.2024.north_carolina,state,corn,2024,North Carolina,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-1335,-1335,840,-2150,-25,0
+corn.2024.north_carolina,state,corn,2024,North Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-435,-435,0,-435,0,0
+corn.2024.north_dakota,state,corn,2024,North Dakota,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,7280,7280,7280,0,0,0
+corn.2024.north_dakota,state,corn,2024,North Dakota,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-7280,-7280,-7280,0,0,0
+corn.2024.north_dakota,state,corn,2024,North Dakota,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,18200,18200,18200,0,0,0
+corn.2024.north_dakota,state,corn,2024,North Dakota,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,0,0,0,0,0,0,0
+corn.2024.north_dakota,state,corn,2024,North Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.ohio,state,corn,2024,Ohio,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-3170,-3170,-3170,0,0,0
+corn.2024.ohio,state,corn,2024,Ohio,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-12680,-12680,-12680,0,0,0
+corn.2024.ohio,state,corn,2024,Ohio,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,6340,6340,6340,0,0,0
+corn.2024.ohio,state,corn,2024,Ohio,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-20050,-20050,-25360,5550,-240,0
+corn.2024.ohio,state,corn,2024,Ohio,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.oklahoma,state,corn,2024,Oklahoma,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-1170,-1170,-1170,0,0,0
+corn.2024.oklahoma,state,corn,2024,Oklahoma,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-1170,-1170,-1170,0,0,0
+corn.2024.oklahoma,state,corn,2024,Oklahoma,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2340,-2340,-2340,0,0,0
+corn.2024.oklahoma,state,corn,2024,Oklahoma,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-10520,-10520,-12480,2600,-640,0
+corn.2024.oklahoma,state,corn,2024,Oklahoma,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.pennsylvania,state,corn,2024,Pennsylvania,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,2700,2700,2700,0,0,0
+corn.2024.pennsylvania,state,corn,2024,Pennsylvania,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.pennsylvania,state,corn,2024,Pennsylvania,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.pennsylvania,state,corn,2024,Pennsylvania,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-2745,-2745,-675,-2085,15,0
+corn.2024.pennsylvania,state,corn,2024,Pennsylvania,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,5520,5520,0,5520,0,0
+corn.2024.south_carolina,state,corn,2024,South Carolina,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-1625,-1625,-1625,0,0,0
+corn.2024.south_carolina,state,corn,2024,South Carolina,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,1625,1625,1625,0,0,0
+corn.2024.south_carolina,state,corn,2024,South Carolina,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1625,-1625,-1625,0,0,0
+corn.2024.south_carolina,state,corn,2024,South Carolina,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,545,545,3575,-2700,-330,0
+corn.2024.south_carolina,state,corn,2024,South Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,1010,1010,0,1010,0,0
+corn.2024.south_dakota,state,corn,2024,South Dakota,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,5260,5260,5260,0,0,0
+corn.2024.south_dakota,state,corn,2024,South Dakota,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.south_dakota,state,corn,2024,South Dakota,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,15780,15780,15780,0,0,0
+corn.2024.south_dakota,state,corn,2024,South Dakota,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,10800,10800,-10520,21580,-260,0
+corn.2024.south_dakota,state,corn,2024,South Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.tennessee,state,corn,2024,Tennessee,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-4620,-4620,-4620,0,0,0
+corn.2024.tennessee,state,corn,2024,Tennessee,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.tennessee,state,corn,2024,Tennessee,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.tennessee,state,corn,2024,Tennessee,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-660,-660,-660,0,0,0
+corn.2024.tennessee,state,corn,2024,Tennessee,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+corn.2024.texas,state,corn,2024,Texas,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,7120,7120,7120,0,0,0
+corn.2024.texas,state,corn,2024,Texas,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.texas,state,corn,2024,Texas,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-16020,-16020,-16020,0,0,0
+corn.2024.texas,state,corn,2024,Texas,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,0,8960,8960,0,8960,0,0
+corn.2024.texas,state,corn,2024,Texas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,3360,3360,0,3360,0,0
+corn.2024.united_states,national,corn,2024,United States,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,38920,41355,41355,0,0,-2435
+corn.2024.united_states,national,corn,2024,United States,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,17799,16542,16542,0,0,1257
+corn.2024.united_states,national,corn,2024,United States,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-60560,-57897,-57897,0,0,-2663
+corn.2024.united_states,national,corn,2024,United States,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-276005,-280948,-314298,34057,-707,4943
+corn.2024.united_states,national,corn,2024,United States,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,25012,26895,0,26895,0,-1883
+corn.2024.virginia,state,corn,2024,Virginia,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+corn.2024.virginia,state,corn,2024,Virginia,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,1050,1050,1050,0,0,0
+corn.2024.virginia,state,corn,2024,Virginia,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2800,-2800,-2800,0,0,0
+corn.2024.virginia,state,corn,2024,Virginia,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,1520,1520,6650,-4275,-855,0
+corn.2024.virginia,state,corn,2024,Virginia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-1710,-1710,0,-1710,0,0
+corn.2024.washington,state,corn,2024,Washington,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-890,-890,-890,0,0,0
+corn.2024.washington,state,corn,2024,Washington,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-445,-445,-445,0,0,0
+corn.2024.washington,state,corn,2024,Washington,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+corn.2024.washington,state,corn,2024,Washington,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,0,-235,-235,0,-235,0,0
+corn.2024.washington,state,corn,2024,Washington,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,3525,3525,0,3525,0,0
+corn.2024.wisconsin,state,corn,2024,Wisconsin,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-2940,-2940,-2940,0,0,0
+corn.2024.wisconsin,state,corn,2024,Wisconsin,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+corn.2024.wisconsin,state,corn,2024,Wisconsin,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2940,-2940,-2940,0,0,0
+corn.2024.wisconsin,state,corn,2024,Wisconsin,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-17100,-17100,-20580,3620,-140,0
+corn.2024.wisconsin,state,corn,2024,Wisconsin,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.alabama,state,soybeans,2021,Alabama,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-125,-125,315,-430,-10,0
+soybeans.2021.alabama,state,soybeans,2021,Alabama,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.alabama,state,soybeans,2021,Alabama,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,305,305,305,0,0,0
+soybeans.2021.alabama,state,soybeans,2021,Alabama,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,305,305,305,0,0,0
+soybeans.2021.alabama,state,soybeans,2021,Alabama,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.alabama,state,soybeans,2021,Alabama,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.arkansas,state,soybeans,2021,Arkansas,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,1050,1050,3050,-1960,-40,0
+soybeans.2021.arkansas,state,soybeans,2021,Arkansas,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.arkansas,state,soybeans,2021,Arkansas,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.arkansas,state,soybeans,2021,Arkansas,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,3010,3010,3010,0,0,0
+soybeans.2021.arkansas,state,soybeans,2021,Arkansas,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,1,2490,2490,3010,-510,-10,0
+soybeans.2021.arkansas,state,soybeans,2021,Arkansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.delaware,state,soybeans,2021,Delaware,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-245,-245,0,-245,0,0
+soybeans.2021.delaware,state,soybeans,2021,Delaware,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.delaware,state,soybeans,2021,Delaware,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,306,306,306,0,0,0
+soybeans.2021.delaware,state,soybeans,2021,Delaware,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.delaware,state,soybeans,2021,Delaware,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.delaware,state,soybeans,2021,Delaware,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.georgia,state,soybeans,2021,Georgia,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,420,420,0,420,0,0
+soybeans.2021.georgia,state,soybeans,2021,Georgia,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,130,130,130,0,0,0
+soybeans.2021.georgia,state,soybeans,2021,Georgia,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,390,390,390,0,0,0
+soybeans.2021.georgia,state,soybeans,2021,Georgia,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,230,230,0,230,0,0
+soybeans.2021.georgia,state,soybeans,2021,Georgia,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.georgia,state,soybeans,2021,Georgia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.illinois,state,soybeans,2021,Illinois,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-6400,-6400,0,-6400,0,0
+soybeans.2021.illinois,state,soybeans,2021,Illinois,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.illinois,state,soybeans,2021,Illinois,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.illinois,state,soybeans,2021,Illinois,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,-2560,-2560,0,-2560,0,0
+soybeans.2021.illinois,state,soybeans,2021,Illinois,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,10510,10510,10510,0,0,0
+soybeans.2021.illinois,state,soybeans,2021,Illinois,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.indiana,state,soybeans,2021,Indiana,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,0,0,0,0,0,0,0
+soybeans.2021.indiana,state,soybeans,2021,Indiana,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.indiana,state,soybeans,2021,Indiana,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-17070,-17070,-17070,0,0,0
+soybeans.2021.indiana,state,soybeans,2021,Indiana,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,11250,11250,14225,-2850,-125,0
+soybeans.2021.indiana,state,soybeans,2021,Indiana,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,2820,2820,2820,0,0,0
+soybeans.2021.indiana,state,soybeans,2021,Indiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.iowa,state,soybeans,2021,Iowa,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,21620,21620,9820,11600,200,0
+soybeans.2021.iowa,state,soybeans,2021,Iowa,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,20040,20040,20040,0,0,0
+soybeans.2021.iowa,state,soybeans,2021,Iowa,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-10020,-10020,-10020,0,0,0
+soybeans.2021.iowa,state,soybeans,2021,Iowa,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,20660,20660,20040,600,20,0
+soybeans.2021.iowa,state,soybeans,2021,Iowa,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,10030,10030,10030,0,0,0
+soybeans.2021.iowa,state,soybeans,2021,Iowa,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.kansas,state,soybeans,2021,Kansas,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,5450,5450,-4550,10250,-250,0
+soybeans.2021.kansas,state,soybeans,2021,Kansas,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,9600,9600,9600,0,0,0
+soybeans.2021.kansas,state,soybeans,2021,Kansas,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-4800,-4800,-4800,0,0,0
+soybeans.2021.kansas,state,soybeans,2021,Kansas,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,-7200,-7200,-7200,0,0,0
+soybeans.2021.kansas,state,soybeans,2021,Kansas,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,2400,2400,2400,0,0,0
+soybeans.2021.kansas,state,soybeans,2021,Kansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.kentucky,state,soybeans,2021,Kentucky,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-6310,-6310,1940,-8100,-150,0
+soybeans.2021.kentucky,state,soybeans,2021,Kentucky,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.kentucky,state,soybeans,2021,Kentucky,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1790,1790,1790,0,0,0
+soybeans.2021.kentucky,state,soybeans,2021,Kentucky,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,2800,2800,0,2800,0,0
+soybeans.2021.kentucky,state,soybeans,2021,Kentucky,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.kentucky,state,soybeans,2021,Kentucky,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.louisiana,state,soybeans,2021,Louisiana,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,2630,2630,3180,-520,-30,0
+soybeans.2021.louisiana,state,soybeans,2021,Louisiana,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-1050,-1050,-1050,0,0,0
+soybeans.2021.louisiana,state,soybeans,2021,Louisiana,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-1050,-1050,-1050,0,0,0
+soybeans.2021.louisiana,state,soybeans,2021,Louisiana,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-530,-530,-1050,530,-10,0
+soybeans.2021.louisiana,state,soybeans,2021,Louisiana,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.louisiana,state,soybeans,2021,Louisiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.maryland,state,soybeans,2021,Maryland,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,0,0,0,0,0,0,0
+soybeans.2021.maryland,state,soybeans,2021,Maryland,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.maryland,state,soybeans,2021,Maryland,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,960,960,960,0,0,0
+soybeans.2021.maryland,state,soybeans,2021,Maryland,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,265,265,0,265,0,0
+soybeans.2021.maryland,state,soybeans,2021,Maryland,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.maryland,state,soybeans,2021,Maryland,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.michigan,state,soybeans,2021,Michigan,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-2920,-2920,4580,-7200,-300,0
+soybeans.2021.michigan,state,soybeans,2021,Michigan,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.michigan,state,soybeans,2021,Michigan,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.michigan,state,soybeans,2021,Michigan,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,2140,2140,2140,0,0,0
+soybeans.2021.michigan,state,soybeans,2021,Michigan,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.michigan,state,soybeans,2021,Michigan,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.minnesota,state,soybeans,2021,Minnesota,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,30520,30520,30520,0,0,0
+soybeans.2021.minnesota,state,soybeans,2021,Minnesota,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,15260,15260,15260,0,0,0
+soybeans.2021.minnesota,state,soybeans,2021,Minnesota,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.minnesota,state,soybeans,2021,Minnesota,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-17610,-17610,-15260,-2450,100,0
+soybeans.2021.minnesota,state,soybeans,2021,Minnesota,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.minnesota,state,soybeans,2021,Minnesota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.mississippi,state,soybeans,2021,Mississippi,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,2760,2760,4440,-1620,-60,0
+soybeans.2021.mississippi,state,soybeans,2021,Mississippi,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-4380,-4380,-4380,0,0,0
+soybeans.2021.mississippi,state,soybeans,2021,Mississippi,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,2190,2190,2190,0,0,0
+soybeans.2021.mississippi,state,soybeans,2021,Mississippi,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-2730,-2730,-2190,-550,10,0
+soybeans.2021.mississippi,state,soybeans,2021,Mississippi,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,0,-540,-540,0,-540,0,0
+soybeans.2021.mississippi,state,soybeans,2021,Mississippi,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.missouri,state,soybeans,2021,Missouri,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-4350,-4350,5850,-10000,-200,0
+soybeans.2021.missouri,state,soybeans,2021,Missouri,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-5650,-5650,-5650,0,0,0
+soybeans.2021.missouri,state,soybeans,2021,Missouri,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.missouri,state,soybeans,2021,Missouri,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,-5650,-5650,-5650,0,0,0
+soybeans.2021.missouri,state,soybeans,2021,Missouri,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.missouri,state,soybeans,2021,Missouri,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-490,-490,0,-490,0,0
+soybeans.2021.nebraska,state,soybeans,2021,Nebraska,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,6450,6450,-5350,12000,-200,0
+soybeans.2021.nebraska,state,soybeans,2021,Nebraska,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,11100,11100,11100,0,0,0
+soybeans.2021.nebraska,state,soybeans,2021,Nebraska,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,5550,5550,5550,0,0,0
+soybeans.2021.nebraska,state,soybeans,2021,Nebraska,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,6810,6810,5550,1240,20,0
+soybeans.2021.nebraska,state,soybeans,2021,Nebraska,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.nebraska,state,soybeans,2021,Nebraska,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,-196,-196,-196,0,0,0
+soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,196,196,196,0,0,0
+soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,98,98,98,0,0,0
+soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,340,340,294,43,3,0
+soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.new_jersey,state,soybeans,2021,New Jersey,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.new_york,state,soybeans,2021,New York,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-590,-590,-325,-270,5,0
+soybeans.2021.new_york,state,soybeans,2021,New York,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.new_york,state,soybeans,2021,New York,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.new_york,state,soybeans,2021,New York,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.new_york,state,soybeans,2021,New York,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.new_york,state,soybeans,2021,New York,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,1950,1950,0,1950,0,0
+soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1630,1630,1630,0,0,0
+soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,400,400,0,400,0,0
+soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.north_carolina,state,soybeans,2021,North Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-400,-400,0,-400,0,0
+soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,9650,9650,7150,2400,100,0
+soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,7250,7250,7250,0,0,0
+soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-6940,-6940,-3625,-3380,65,0
+soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.north_dakota,state,soybeans,2021,North Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.ohio,state,soybeans,2021,Ohio,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-2900,-2900,0,-2900,0,0
+soybeans.2021.ohio,state,soybeans,2021,Ohio,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.ohio,state,soybeans,2021,Ohio,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-9660,-9660,-9660,0,0,0
+soybeans.2021.ohio,state,soybeans,2021,Ohio,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,5240,5240,2415,2800,25,0
+soybeans.2021.ohio,state,soybeans,2021,Ohio,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,1,2440,2440,2440,0,0,0
+soybeans.2021.ohio,state,soybeans,2021,Ohio,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,1660,1660,1060,560,40,0
+soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,-1100,-1100,-1100,0,0,0
+soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-1650,-1650,-1650,0,0,0
+soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-1445,-1445,-1100,-375,30,0
+soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.oklahoma,state,soybeans,2021,Oklahoma,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-3750,-3750,-630,-3180,60,0
+soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1895,1895,570,1300,25,0
+soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.pennsylvania,state,soybeans,2021,Pennsylvania,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,0,0,0,0,0,0,0
+soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1110,1110,1110,0,0,0
+soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,1310,1310,740,540,30,0
+soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.south_carolina,state,soybeans,2021,South Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,0,1,-5450,-5450,-5450,0,0,0
+soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,10900,10900,10900,0,0,0
+soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,5450,5450,5450,0,0,0
+soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,-7850,-7850,-5450,-2460,60,0
+soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.south_dakota,state,soybeans,2021,South Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.tennessee,state,soybeans,2021,Tennessee,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-8820,-8820,-1620,-7350,150,0
+soybeans.2021.tennessee,state,soybeans,2021,Tennessee,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,1470,1470,1470,0,0,0
+soybeans.2021.tennessee,state,soybeans,2021,Tennessee,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,1470,1470,1470,0,0,0
+soybeans.2021.tennessee,state,soybeans,2021,Tennessee,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,0,2500,2500,0,2500,0,0
+soybeans.2021.tennessee,state,soybeans,2021,Tennessee,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.tennessee,state,soybeans,2021,Tennessee,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.texas,state,soybeans,2021,Texas,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-1860,-1860,-670,-1360,170,0
+soybeans.2021.texas,state,soybeans,2021,Texas,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.texas,state,soybeans,2021,Texas,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-100,-100,-100,0,0,0
+soybeans.2021.texas,state,soybeans,2021,Texas,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,400,400,400,0,0,0
+soybeans.2021.texas,state,soybeans,2021,Texas,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.texas,state,soybeans,2021,Texas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.united_states,national,soybeans,2021,United States,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,35074,37662,52032,-14200,-170,-2588
+soybeans.2021.united_states,national,soybeans,2021,United States,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,74116,77792,77792,0,0,-3676
+soybeans.2021.united_states,national,soybeans,2021,United States,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,1,-23101,-25931,-25931,0,0,2830
+soybeans.2021.united_states,national,soybeans,2021,United States,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,1,1,10290,11942,17287,-5325,-20,-1652
+soybeans.2021.united_states,national,soybeans,2021,United States,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,1,1,30150,24865,25899,-1028,-6,5285
+soybeans.2021.united_states,national,soybeans,2021,United States,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-890,-1034,0,-1034,0,144
+soybeans.2021.virginia,state,soybeans,2021,Virginia,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,1,-270,-270,610,-860,-20,0
+soybeans.2021.virginia,state,soybeans,2021,Virginia,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,0,0,0,0,0,0,0
+soybeans.2021.virginia,state,soybeans,2021,Virginia,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.virginia,state,soybeans,2021,Virginia,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,1180,1180,1180,0,0,0
+soybeans.2021.virginia,state,soybeans,2021,Virginia,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.virginia,state,soybeans,2021,Virginia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,crop0821,crop0921,forecast_to_forecast,2021-08-12,2021-09-10,1,0,-4900,-4900,0,-4900,0,0
+soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,crop0921,crop1021,forecast_to_forecast,2021-09-10,2021-10-12,0,1,10350,10350,10350,0,0,0
+soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,crop1021,crop1121,forecast_to_forecast,2021-10-12,2021-11-09,0,0,0,0,0,0,0,0
+soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,crop1121,cropan22,forecast_to_annual,2021-11-09,2022-01-12,0,1,2070,2070,2070,0,0,0
+soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,cropan22,cropan23,annual_to_annual,2022-01-12,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2021.wisconsin,state,soybeans,2021,Wisconsin,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.alabama,state,soybeans,2022,Alabama,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,0,420,420,0,420,0,0
+soybeans.2022.alabama,state,soybeans,2022,Alabama,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.alabama,state,soybeans,2022,Alabama,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,1065,1065,1065,0,0,0
+soybeans.2022.alabama,state,soybeans,2022,Alabama,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-1420,-1420,-1420,0,0,0
+soybeans.2022.alabama,state,soybeans,2022,Alabama,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.alabama,state,soybeans,2022,Alabama,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.arkansas,state,soybeans,2022,Arkansas,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,0,-1060,-1060,0,-1060,0,0
+soybeans.2022.arkansas,state,soybeans,2022,Arkansas,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.arkansas,state,soybeans,2022,Arkansas,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.arkansas,state,soybeans,2022,Arkansas,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-3150,-3150,-3150,0,0,0
+soybeans.2022.arkansas,state,soybeans,2022,Arkansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-520,-520,0,-520,0,0
+soybeans.2022.arkansas,state,soybeans,2022,Arkansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.delaware,state,soybeans,2022,Delaware,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-244,-244,-459,230,-15,0
+soybeans.2022.delaware,state,soybeans,2022,Delaware,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.delaware,state,soybeans,2022,Delaware,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.delaware,state,soybeans,2022,Delaware,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.delaware,state,soybeans,2022,Delaware,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.delaware,state,soybeans,2022,Delaware,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.georgia,state,soybeans,2022,Georgia,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,1860,1860,250,1540,70,0
+soybeans.2022.georgia,state,soybeans,2022,Georgia,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-160,-160,-160,0,0,0
+soybeans.2022.georgia,state,soybeans,2022,Georgia,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-160,-160,-160,0,0,0
+soybeans.2022.georgia,state,soybeans,2022,Georgia,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-480,-480,-480,0,0,0
+soybeans.2022.georgia,state,soybeans,2022,Georgia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-82,-82,0,-82,0,0
+soybeans.2022.georgia,state,soybeans,2022,Georgia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.illinois,state,soybeans,2022,Illinois,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-47800,-47800,-22200,-26400,800,0
+soybeans.2022.illinois,state,soybeans,2022,Illinois,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.illinois,state,soybeans,2022,Illinois,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.illinois,state,soybeans,2022,Illinois,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-7550,-7550,-10700,3200,-50,0
+soybeans.2022.illinois,state,soybeans,2022,Illinois,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.illinois,state,soybeans,2022,Illinois,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.indiana,state,soybeans,2022,Indiana,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,0,0,0,0,0,0,0
+soybeans.2022.indiana,state,soybeans,2022,Indiana,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-5830,-5830,-5830,0,0,0
+soybeans.2022.indiana,state,soybeans,2022,Indiana,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.indiana,state,soybeans,2022,Indiana,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-8745,-8745,-8745,0,0,0
+soybeans.2022.indiana,state,soybeans,2022,Indiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.indiana,state,soybeans,2022,Indiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.iowa,state,soybeans,2022,Iowa,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-1580,-1580,10220,-11600,-200,0
+soybeans.2022.iowa,state,soybeans,2022,Iowa,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-10020,-10020,-10020,0,0,0
+soybeans.2022.iowa,state,soybeans,2022,Iowa,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,10020,10020,10020,0,0,0
+soybeans.2022.iowa,state,soybeans,2022,Iowa,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-4425,-4425,-5010,590,-5,0
+soybeans.2022.iowa,state,soybeans,2022,Iowa,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.iowa,state,soybeans,2022,Iowa,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.kansas,state,soybeans,2022,Kansas,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-38000,-38000,-39600,2000,-400,0
+soybeans.2022.kansas,state,soybeans,2022,Kansas,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-20000,-20000,-20000,0,0,0
+soybeans.2022.kansas,state,soybeans,2022,Kansas,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.kansas,state,soybeans,2022,Kansas,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-7725,-7725,-2500,-5320,95,0
+soybeans.2022.kansas,state,soybeans,2022,Kansas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-2475,-2475,0,-2475,0,0
+soybeans.2022.kansas,state,soybeans,2022,Kansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.kentucky,state,soybeans,2022,Kentucky,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-9280,-9280,-4080,-5400,200,0
+soybeans.2022.kentucky,state,soybeans,2022,Kentucky,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,1940,1940,1940,0,0,0
+soybeans.2022.kentucky,state,soybeans,2022,Kentucky,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-3880,-3880,-3880,0,0,0
+soybeans.2022.kentucky,state,soybeans,2022,Kentucky,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.kentucky,state,soybeans,2022,Kentucky,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.kentucky,state,soybeans,2022,Kentucky,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.louisiana,state,soybeans,2022,Louisiana,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-480,-480,-5650,5720,-550,0
+soybeans.2022.louisiana,state,soybeans,2022,Louisiana,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.louisiana,state,soybeans,2022,Louisiana,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.louisiana,state,soybeans,2022,Louisiana,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,-1410,-1410,0,-1410,0,0
+soybeans.2022.louisiana,state,soybeans,2022,Louisiana,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.louisiana,state,soybeans,2022,Louisiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.maryland,state,soybeans,2022,Maryland,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-2530,-2530,-3880,1590,-240,0
+soybeans.2022.maryland,state,soybeans,2022,Maryland,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.maryland,state,soybeans,2022,Maryland,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-1030,-1030,-1030,0,0,0
+soybeans.2022.maryland,state,soybeans,2022,Maryland,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,-215,-215,0,-215,0,0
+soybeans.2022.maryland,state,soybeans,2022,Maryland,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.maryland,state,soybeans,2022,Maryland,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.michigan,state,soybeans,2022,Michigan,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,0,0,0,0,0,0,0
+soybeans.2022.michigan,state,soybeans,2022,Michigan,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-2230,-2230,-2230,0,0,0
+soybeans.2022.michigan,state,soybeans,2022,Michigan,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.michigan,state,soybeans,2022,Michigan,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,2700,2700,2230,460,10,0
+soybeans.2022.michigan,state,soybeans,2022,Michigan,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.michigan,state,soybeans,2022,Michigan,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.minnesota,state,soybeans,2022,Minnesota,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,0,-2500,-2500,0,-2500,0,0
+soybeans.2022.minnesota,state,soybeans,2022,Minnesota,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.minnesota,state,soybeans,2022,Minnesota,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.minnesota,state,soybeans,2022,Minnesota,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,500,500,0,500,0,0
+soybeans.2022.minnesota,state,soybeans,2022,Minnesota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.minnesota,state,soybeans,2022,Minnesota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.mississippi,state,soybeans,2022,Mississippi,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,0,550,550,0,550,0,0
+soybeans.2022.mississippi,state,soybeans,2022,Mississippi,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,2280,2280,2280,0,0,0
+soybeans.2022.mississippi,state,soybeans,2022,Mississippi,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.mississippi,state,soybeans,2022,Mississippi,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-4020,-4020,-4560,560,-20,0
+soybeans.2022.mississippi,state,soybeans,2022,Mississippi,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.mississippi,state,soybeans,2022,Mississippi,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.missouri,state,soybeans,2022,Missouri,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-2300,-2300,-11700,9800,-400,0
+soybeans.2022.missouri,state,soybeans,2022,Missouri,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-12100,-12100,-12100,0,0,0
+soybeans.2022.missouri,state,soybeans,2022,Missouri,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,18150,18150,18150,0,0,0
+soybeans.2022.missouri,state,soybeans,2022,Missouri,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-14670,-14670,-15125,480,-25,0
+soybeans.2022.missouri,state,soybeans,2022,Missouri,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-910,-910,0,-910,0,0
+soybeans.2022.missouri,state,soybeans,2022,Missouri,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.nebraska,state,soybeans,2022,Nebraska,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-8850,-8850,-16650,8250,-450,0
+soybeans.2022.nebraska,state,soybeans,2022,Nebraska,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-17100,-17100,-17100,0,0,0
+soybeans.2022.nebraska,state,soybeans,2022,Nebraska,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,5700,5700,5700,0,0,0
+soybeans.2022.nebraska,state,soybeans,2022,Nebraska,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-6680,-6680,-5700,-1000,20,0
+soybeans.2022.nebraska,state,soybeans,2022,Nebraska,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-1470,-1470,0,-1470,0,0
+soybeans.2022.nebraska,state,soybeans,2022,Nebraska,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-648,-648,-648,0,0,0
+soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-216,-216,-216,0,0,0
+soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.new_jersey,state,soybeans,2022,New Jersey,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.new_york,state,soybeans,2022,New York,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,675,675,-325,1020,-20,0
+soybeans.2022.new_york,state,soybeans,2022,New York,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.new_york,state,soybeans,2022,New York,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,345,345,345,0,0,0
+soybeans.2022.new_york,state,soybeans,2022,New York,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-2970,-2970,-2070,-1020,120,0
+soybeans.2022.new_york,state,soybeans,2022,New York,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.new_york,state,soybeans,2022,New York,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-2010,-2010,1790,-3700,-100,0
+soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-1690,-1690,-1690,0,0,0
+soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,1690,1690,1690,0,0,0
+soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,845,845,845,0,0,0
+soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-385,-385,0,-385,0,0
+soybeans.2022.north_carolina,state,soybeans,2022,North Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,0,1,-5650,-5650,-5650,0,0,0
+soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,5650,5650,5650,0,0,0
+soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,5650,5650,5650,0,0,0
+soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-4950,-4950,-5650,720,-20,0
+soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.north_dakota,state,soybeans,2022,North Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.ohio,state,soybeans,2022,Ohio,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,3470,3470,-4930,8550,-150,0
+soybeans.2022.ohio,state,soybeans,2022,Ohio,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-5080,-5080,-5080,0,0,0
+soybeans.2022.ohio,state,soybeans,2022,Ohio,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.ohio,state,soybeans,2022,Ohio,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,2540,2540,2540,0,0,0
+soybeans.2022.ohio,state,soybeans,2022,Ohio,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.ohio,state,soybeans,2022,Ohio,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-340,-340,-1380,1235,-195,0
+soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,525,525,525,0,0,0
+soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,-2380,-2380,0,-2380,0,0
+soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,-85,-85,0,-85,0,0
+soybeans.2022.oklahoma,state,soybeans,2022,Oklahoma,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-4595,-4595,-4165,-500,70,0
+soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,1755,1755,1755,0,0,0
+soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-1170,-1170,-1170,0,0,0
+soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-370,-370,-585,220,-5,0
+soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.pennsylvania,state,soybeans,2022,Pennsylvania,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,565,565,385,175,5,0
+soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,780,780,780,0,0,0
+soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,390,390,390,0,0,0
+soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-780,-780,-780,0,0,0
+soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,0,185,185,0,185,0,0
+soybeans.2022.south_carolina,state,soybeans,2022,South Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-23000,-23000,-10700,-12900,600,0
+soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-5050,-5050,-5050,0,0,0
+soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-5050,-5050,-5050,0,0,0
+soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-4290,-4290,-5050,780,-20,0
+soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.south_dakota,state,soybeans,2022,South Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.tennessee,state,soybeans,2022,Tennessee,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-3360,-3360,3540,-6600,-300,0
+soybeans.2022.tennessee,state,soybeans,2022,Tennessee,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,0,0,0,0,0,0,0
+soybeans.2022.tennessee,state,soybeans,2022,Tennessee,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.tennessee,state,soybeans,2022,Tennessee,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,3240,3240,3240,0,0,0
+soybeans.2022.tennessee,state,soybeans,2022,Tennessee,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.tennessee,state,soybeans,2022,Tennessee,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.texas,state,soybeans,2022,Texas,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,1520,1520,-160,1800,-120,0
+soybeans.2022.texas,state,soybeans,2022,Texas,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,700,700,700,0,0,0
+soybeans.2022.texas,state,soybeans,2022,Texas,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,-280,-280,-280,0,0,0
+soybeans.2022.texas,state,soybeans,2022,Texas,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-2640,-2640,-1540,-1705,605,0
+soybeans.2022.texas,state,soybeans,2022,Texas,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.texas,state,soybeans,2022,Texas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.united_states,national,soybeans,2022,United States,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-152367,-151385,-122095,-30102,812,-982
+soybeans.2022.united_states,national,soybeans,2022,United States,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-65245,-60642,-60642,0,0,-4603
+soybeans.2022.united_states,national,soybeans,2022,United States,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,32575,34652,34652,0,0,-2077
+soybeans.2022.united_states,national,soybeans,2022,United States,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,1,-69401,-75244,-60642,-14809,207,5843
+soybeans.2022.united_states,national,soybeans,2022,United States,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,1,1,-5742,598,8634,-8019,-17,-6340
+soybeans.2022.united_states,national,soybeans,2022,United States,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.virginia,state,soybeans,2022,Virginia,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-4650,-4650,-2010,-2820,180,0
+soybeans.2022.virginia,state,soybeans,2022,Virginia,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,-1220,-1220,-1220,0,0,0
+soybeans.2022.virginia,state,soybeans,2022,Virginia,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,1,610,610,610,0,0,0
+soybeans.2022.virginia,state,soybeans,2022,Virginia,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,0,1,-1220,-1220,-1220,0,0,0
+soybeans.2022.virginia,state,soybeans,2022,Virginia,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.virginia,state,soybeans,2022,Virginia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,crop0822,crop0922,forecast_to_forecast,2022-08-12,2022-09-12,1,1,-2550,-2550,2220,-4680,-90,0
+soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,crop0922,crop1022,forecast_to_forecast,2022-09-12,2022-10-12,0,1,2130,2130,2130,0,0,0
+soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,crop1022,crop1122,forecast_to_forecast,2022-10-12,2022-11-09,0,0,0,0,0,0,0,0
+soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,crop1122,cropan23,forecast_to_annual,2022-11-09,2023-01-12,1,0,1080,1080,0,1080,0,0
+soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,cropan23,cropan24,annual_to_annual,2023-01-12,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2022.wisconsin,state,soybeans,2022,Wisconsin,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.alabama,state,soybeans,2023,Alabama,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-1755,-1755,395,-2100,-50,0
+soybeans.2023.alabama,state,soybeans,2023,Alabama,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-690,-690,-690,0,0,0
+soybeans.2023.alabama,state,soybeans,2023,Alabama,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,1035,1035,1035,0,0,0
+soybeans.2023.alabama,state,soybeans,2023,Alabama,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,-345,-345,-345,0,0,0
+soybeans.2023.alabama,state,soybeans,2023,Alabama,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-215,-215,0,-215,0,0
+soybeans.2023.alabama,state,soybeans,2023,Alabama,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.arkansas,state,soybeans,2023,Arkansas,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,4240,4240,0,4240,0,0
+soybeans.2023.arkansas,state,soybeans,2023,Arkansas,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.arkansas,state,soybeans,2023,Arkansas,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.arkansas,state,soybeans,2023,Arkansas,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,2950,2950,2950,0,0,0
+soybeans.2023.arkansas,state,soybeans,2023,Arkansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.arkansas,state,soybeans,2023,Arkansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.delaware,state,soybeans,2023,Delaware,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-740,-740,-740,0,0,0
+soybeans.2023.delaware,state,soybeans,2023,Delaware,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,148,148,148,0,0,0
+soybeans.2023.delaware,state,soybeans,2023,Delaware,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,296,296,296,0,0,0
+soybeans.2023.delaware,state,soybeans,2023,Delaware,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,-296,-296,-296,0,0,0
+soybeans.2023.delaware,state,soybeans,2023,Delaware,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.delaware,state,soybeans,2023,Delaware,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.georgia,state,soybeans,2023,Georgia,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,-420,-420,0,-420,0,0
+soybeans.2023.georgia,state,soybeans,2023,Georgia,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-310,-310,-310,0,0,0
+soybeans.2023.georgia,state,soybeans,2023,Georgia,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,155,155,155,0,0,0
+soybeans.2023.georgia,state,soybeans,2023,Georgia,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,310,310,310,0,0,0
+soybeans.2023.georgia,state,soybeans,2023,Georgia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.georgia,state,soybeans,2023,Georgia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.illinois,state,soybeans,2023,Illinois,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,11400,11400,-9950,21700,-350,0
+soybeans.2023.illinois,state,soybeans,2023,Illinois,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.illinois,state,soybeans,2023,Illinois,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.illinois,state,soybeans,2023,Illinois,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,20600,20600,20600,0,0,0
+soybeans.2023.illinois,state,soybeans,2023,Illinois,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.illinois,state,soybeans,2023,Illinois,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.indiana,state,soybeans,2023,Indiana,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,0,0,0,0,0,0,0
+soybeans.2023.indiana,state,soybeans,2023,Indiana,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,5480,5480,5480,0,0,0
+soybeans.2023.indiana,state,soybeans,2023,Indiana,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.indiana,state,soybeans,2023,Indiana,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.indiana,state,soybeans,2023,Indiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.indiana,state,soybeans,2023,Indiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.iowa,state,soybeans,2023,Iowa,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,14500,14500,0,14500,0,0
+soybeans.2023.iowa,state,soybeans,2023,Iowa,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.iowa,state,soybeans,2023,Iowa,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.iowa,state,soybeans,2023,Iowa,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,580,580,0,580,0,0
+soybeans.2023.iowa,state,soybeans,2023,Iowa,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.iowa,state,soybeans,2023,Iowa,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.kansas,state,soybeans,2023,Kansas,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-19400,-19400,-25200,7000,-1200,0
+soybeans.2023.kansas,state,soybeans,2023,Kansas,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-13200,-13200,-13200,0,0,0
+soybeans.2023.kansas,state,soybeans,2023,Kansas,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.kansas,state,soybeans,2023,Kansas,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,-9620,-9620,0,-9620,0,0
+soybeans.2023.kansas,state,soybeans,2023,Kansas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-1300,-1300,0,-1300,0,0
+soybeans.2023.kansas,state,soybeans,2023,Kansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.kentucky,state,soybeans,2023,Kentucky,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-3710,-3710,1890,-5500,-100,0
+soybeans.2023.kentucky,state,soybeans,2023,Kentucky,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-3580,-3580,-3580,0,0,0
+soybeans.2023.kentucky,state,soybeans,2023,Kentucky,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,1790,1790,1790,0,0,0
+soybeans.2023.kentucky,state,soybeans,2023,Kentucky,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,1650,1650,0,1650,0,0
+soybeans.2023.kentucky,state,soybeans,2023,Kentucky,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.kentucky,state,soybeans,2023,Kentucky,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.louisiana,state,soybeans,2023,Louisiana,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-10410,-10410,-6540,-4410,540,0
+soybeans.2023.louisiana,state,soybeans,2023,Louisiana,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-2000,-2000,-2000,0,0,0
+soybeans.2023.louisiana,state,soybeans,2023,Louisiana,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.louisiana,state,soybeans,2023,Louisiana,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-1800,-1800,-1000,-820,20,0
+soybeans.2023.louisiana,state,soybeans,2023,Louisiana,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.louisiana,state,soybeans,2023,Louisiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.maryland,state,soybeans,2023,Maryland,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-1440,-1440,-480,-980,20,0
+soybeans.2023.maryland,state,soybeans,2023,Maryland,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-920,-920,-920,0,0,0
+soybeans.2023.maryland,state,soybeans,2023,Maryland,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,460,460,460,0,0,0
+soybeans.2023.maryland,state,soybeans,2023,Maryland,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.maryland,state,soybeans,2023,Maryland,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.maryland,state,soybeans,2023,Maryland,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.michigan,state,soybeans,2023,Michigan,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,4650,4650,6120,-1380,-90,0
+soybeans.2023.michigan,state,soybeans,2023,Michigan,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-6030,-6030,-6030,0,0,0
+soybeans.2023.michigan,state,soybeans,2023,Michigan,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,2010,2010,2010,0,0,0
+soybeans.2023.michigan,state,soybeans,2023,Michigan,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-1090,-1090,-2010,940,-20,0
+soybeans.2023.michigan,state,soybeans,2023,Michigan,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-460,-460,0,-460,0,0
+soybeans.2023.michigan,state,soybeans,2023,Michigan,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.minnesota,state,soybeans,2023,Minnesota,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-14630,-14630,-7430,-7350,150,0
+soybeans.2023.minnesota,state,soybeans,2023,Minnesota,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.minnesota,state,soybeans,2023,Minnesota,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.minnesota,state,soybeans,2023,Minnesota,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.minnesota,state,soybeans,2023,Minnesota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.minnesota,state,soybeans,2023,Minnesota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.mississippi,state,soybeans,2023,Mississippi,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-4570,-4570,2270,-6720,-120,0
+soybeans.2023.mississippi,state,soybeans,2023,Mississippi,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.mississippi,state,soybeans,2023,Mississippi,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.mississippi,state,soybeans,2023,Mississippi,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-3270,-3270,-2150,-1140,20,0
+soybeans.2023.mississippi,state,soybeans,2023,Mississippi,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.mississippi,state,soybeans,2023,Mississippi,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.missouri,state,soybeans,2023,Missouri,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,0,0,0,0,0,0,0
+soybeans.2023.missouri,state,soybeans,2023,Missouri,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.missouri,state,soybeans,2023,Missouri,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.missouri,state,soybeans,2023,Missouri,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,15210,15210,16650,-1350,-90,0
+soybeans.2023.missouri,state,soybeans,2023,Missouri,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.missouri,state,soybeans,2023,Missouri,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.nebraska,state,soybeans,2023,Nebraska,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-30100,-30100,-16350,-14500,750,0
+soybeans.2023.nebraska,state,soybeans,2023,Nebraska,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-5200,-5200,-5200,0,0,0
+soybeans.2023.nebraska,state,soybeans,2023,Nebraska,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,-15600,-15600,-15600,0,0,0
+soybeans.2023.nebraska,state,soybeans,2023,Nebraska,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,1570,1570,2600,-1020,-10,0
+soybeans.2023.nebraska,state,soybeans,2023,Nebraska,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.nebraska,state,soybeans,2023,Nebraska,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-324,-324,-324,0,0,0
+soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,324,324,324,0,0,0
+soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-646,-646,-216,-450,20,0
+soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.new_jersey,state,soybeans,2023,New Jersey,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.new_york,state,soybeans,2023,New York,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,345,345,345,0,0,0
+soybeans.2023.new_york,state,soybeans,2023,New York,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-345,-345,-345,0,0,0
+soybeans.2023.new_york,state,soybeans,2023,New York,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.new_york,state,soybeans,2023,New York,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-600,-600,-345,-260,5,0
+soybeans.2023.new_york,state,soybeans,2023,New York,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.new_york,state,soybeans,2023,New York,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-1640,-1640,-1640,0,0,0
+soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-1205,-1205,-820,-390,5,0
+soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-385,-385,0,-385,0,0
+soybeans.2023.north_carolina,state,soybeans,2023,North Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,18150,18150,0,18150,0,0
+soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,6150,6150,6150,0,0,0
+soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,9580,9580,9225,340,15,0
+soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.north_dakota,state,soybeans,2023,North Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.ohio,state,soybeans,2023,Ohio,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-3820,-3820,4880,-8550,-150,0
+soybeans.2023.ohio,state,soybeans,2023,Ohio,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-4730,-4730,-4730,0,0,0
+soybeans.2023.ohio,state,soybeans,2023,Ohio,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,4730,4730,4730,0,0,0
+soybeans.2023.ohio,state,soybeans,2023,Ohio,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.ohio,state,soybeans,2023,Ohio,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.ohio,state,soybeans,2023,Ohio,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-5620,-5620,-3120,-3100,600,0
+soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-2100,-2100,-2100,0,0,0
+soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,2260,2260,2520,-200,-60,0
+soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-260,-260,0,-260,0,0
+soybeans.2023.oklahoma,state,soybeans,2023,Oklahoma,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,0,-2450,-2450,0,-2450,0,0
+soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-2240,-2240,-2240,0,0,0
+soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,1120,1120,1120,0,0,0
+soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.pennsylvania,state,soybeans,2023,Pennsylvania,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-2470,-2470,-850,-1710,90,0
+soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,0,0,0,0,0,0,0
+soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,1335,1335,1140,180,15,0
+soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.south_carolina,state,soybeans,2023,South Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-3350,-3350,5250,-8400,-200,0
+soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,5050,5050,5050,0,0,0
+soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,0,880,880,0,880,0,0
+soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.south_dakota,state,soybeans,2023,South Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.tennessee,state,soybeans,2023,Tennessee,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,1570,1570,1570,0,0,0
+soybeans.2023.tennessee,state,soybeans,2023,Tennessee,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,0,0,0,0,0,0,0
+soybeans.2023.tennessee,state,soybeans,2023,Tennessee,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,6280,6280,6280,0,0,0
+soybeans.2023.tennessee,state,soybeans,2023,Tennessee,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,-4710,-4710,-4710,0,0,0
+soybeans.2023.tennessee,state,soybeans,2023,Tennessee,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.tennessee,state,soybeans,2023,Tennessee,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.texas,state,soybeans,2023,Texas,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,1030,1030,270,700,60,0
+soybeans.2023.texas,state,soybeans,2023,Texas,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-660,-660,-660,0,0,0
+soybeans.2023.texas,state,soybeans,2023,Texas,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,-220,-220,-220,0,0,0
+soybeans.2023.texas,state,soybeans,2023,Texas,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,-1175,-1175,-550,-750,125,0
+soybeans.2023.texas,state,soybeans,2023,Texas,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.texas,state,soybeans,2023,Texas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.united_states,national,soybeans,2023,United States,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-59414,-61397,-66156,4836,-77,1983
+soybeans.2023.united_states,national,soybeans,2023,United States,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-41657,-41395,-41395,0,0,-262
+soybeans.2023.united_states,national,soybeans,2023,United States,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,25070,24837,24837,0,0,233
+soybeans.2023.united_states,national,soybeans,2023,United States,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,35228,35943,57954,-21707,-304,-715
+soybeans.2023.united_states,national,soybeans,2023,United States,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,1,0,-2620,-4301,0,-4301,0,1681
+soybeans.2023.united_states,national,soybeans,2023,United States,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.virginia,state,soybeans,2023,Virginia,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,1,1,-170,-170,-560,400,-10,0
+soybeans.2023.virginia,state,soybeans,2023,Virginia,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-1140,-1140,-1140,0,0,0
+soybeans.2023.virginia,state,soybeans,2023,Virginia,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,1140,1140,1140,0,0,0
+soybeans.2023.virginia,state,soybeans,2023,Virginia,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,0,1,-570,-570,-570,0,0,0
+soybeans.2023.virginia,state,soybeans,2023,Virginia,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.virginia,state,soybeans,2023,Virginia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,crop0823,crop0923,forecast_to_forecast,2023-08-11,2023-09-12,0,1,-8280,-8280,-8280,0,0,0
+soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,crop0923,crop1023,forecast_to_forecast,2023-09-12,2023-10-12,0,1,-4140,-4140,-4140,0,0,0
+soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,crop1023,crop1123,forecast_to_forecast,2023-10-12,2023-11-09,0,1,10350,10350,10350,0,0,0
+soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,crop1123,cropan24,forecast_to_annual,2023-11-09,2024-01-12,1,1,3630,3630,4140,-490,-20,0
+soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,cropan24,cropan25,annual_to_annual,2024-01-12,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2023.wisconsin,state,soybeans,2023,Wisconsin,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.alabama,state,soybeans,2024,Alabama,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-1420,-1420,-1420,0,0,0
+soybeans.2024.alabama,state,soybeans,2024,Alabama,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-710,-710,-710,0,0,0
+soybeans.2024.alabama,state,soybeans,2024,Alabama,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1065,-1065,-1065,0,0,0
+soybeans.2024.alabama,state,soybeans,2024,Alabama,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,910,910,1065,-140,-15,0
+soybeans.2024.alabama,state,soybeans,2024,Alabama,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.arkansas,state,soybeans,2024,Arkansas,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-6040,-6040,-6040,0,0,0
+soybeans.2024.arkansas,state,soybeans,2024,Arkansas,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.arkansas,state,soybeans,2024,Arkansas,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.arkansas,state,soybeans,2024,Arkansas,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2024.arkansas,state,soybeans,2024,Arkansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.delaware,state,soybeans,2024,Delaware,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,918,918,918,0,0,0
+soybeans.2024.delaware,state,soybeans,2024,Delaware,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-1071,-1071,-1071,0,0,0
+soybeans.2024.delaware,state,soybeans,2024,Delaware,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,306,306,306,0,0,0
+soybeans.2024.delaware,state,soybeans,2024,Delaware,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,459,459,459,0,0,0
+soybeans.2024.delaware,state,soybeans,2024,Delaware,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.georgia,state,soybeans,2024,Georgia,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,165,165,165,0,0,0
+soybeans.2024.georgia,state,soybeans,2024,Georgia,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-825,-825,-825,0,0,0
+soybeans.2024.georgia,state,soybeans,2024,Georgia,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,165,165,165,0,0,0
+soybeans.2024.georgia,state,soybeans,2024,Georgia,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,1014,1014,1155,-120,-21,0
+soybeans.2024.georgia,state,soybeans,2024,Georgia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-188,-188,0,-188,0,0
+soybeans.2024.illinois,state,soybeans,2024,Illinois,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-10750,-10750,-10750,0,0,0
+soybeans.2024.illinois,state,soybeans,2024,Illinois,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,21500,21500,21500,0,0,0
+soybeans.2024.illinois,state,soybeans,2024,Illinois,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-21500,-21500,-21500,0,0,0
+soybeans.2024.illinois,state,soybeans,2024,Illinois,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-10750,-10750,-10750,0,0,0
+soybeans.2024.illinois,state,soybeans,2024,Illinois,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.indiana,state,soybeans,2024,Indiana,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,5780,5780,5780,0,0,0
+soybeans.2024.indiana,state,soybeans,2024,Indiana,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-17340,-17340,-17340,0,0,0
+soybeans.2024.indiana,state,soybeans,2024,Indiana,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,11560,11560,11560,0,0,0
+soybeans.2024.indiana,state,soybeans,2024,Indiana,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-17340,-17340,-17340,0,0,0
+soybeans.2024.indiana,state,soybeans,2024,Indiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.iowa,state,soybeans,2024,Iowa,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,19940,19940,19940,0,0,0
+soybeans.2024.iowa,state,soybeans,2024,Iowa,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,9970,9970,9970,0,0,0
+soybeans.2024.iowa,state,soybeans,2024,Iowa,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-29910,-29910,-29910,0,0,0
+soybeans.2024.iowa,state,soybeans,2024,Iowa,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-10570,-10570,-9970,-610,10,0
+soybeans.2024.iowa,state,soybeans,2024,Iowa,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.kansas,state,soybeans,2024,Kansas,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,4480,4480,4480,0,0,0
+soybeans.2024.kansas,state,soybeans,2024,Kansas,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.kansas,state,soybeans,2024,Kansas,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-4480,-4480,-4480,0,0,0
+soybeans.2024.kansas,state,soybeans,2024,Kansas,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-15540,-15540,-13440,-2280,180,0
+soybeans.2024.kansas,state,soybeans,2024,Kansas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,350,350,0,350,0,0
+soybeans.2024.kentucky,state,soybeans,2024,Kentucky,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-6120,-6120,-6120,0,0,0
+soybeans.2024.kentucky,state,soybeans,2024,Kentucky,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-2040,-2040,-2040,0,0,0
+soybeans.2024.kentucky,state,soybeans,2024,Kentucky,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-6120,-6120,-6120,0,0,0
+soybeans.2024.kentucky,state,soybeans,2024,Kentucky,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2024.kentucky,state,soybeans,2024,Kentucky,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-480,-480,0,-480,0,0
+soybeans.2024.louisiana,state,soybeans,2024,Louisiana,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,3180,3180,3180,0,0,0
+soybeans.2024.louisiana,state,soybeans,2024,Louisiana,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.louisiana,state,soybeans,2024,Louisiana,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.louisiana,state,soybeans,2024,Louisiana,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2024.louisiana,state,soybeans,2024,Louisiana,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.maryland,state,soybeans,2024,Maryland,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,485,485,485,0,0,0
+soybeans.2024.maryland,state,soybeans,2024,Maryland,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-485,-485,-485,0,0,0
+soybeans.2024.maryland,state,soybeans,2024,Maryland,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1455,-1455,-1455,0,0,0
+soybeans.2024.maryland,state,soybeans,2024,Maryland,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,485,485,485,0,0,0
+soybeans.2024.maryland,state,soybeans,2024,Maryland,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.michigan,state,soybeans,2024,Michigan,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,2180,2180,2180,0,0,0
+soybeans.2024.michigan,state,soybeans,2024,Michigan,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,4360,4360,4360,0,0,0
+soybeans.2024.michigan,state,soybeans,2024,Michigan,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2180,-2180,-2180,0,0,0
+soybeans.2024.michigan,state,soybeans,2024,Michigan,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-4360,-4360,-4360,0,0,0
+soybeans.2024.michigan,state,soybeans,2024,Michigan,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,1470,1470,0,1470,0,0
+soybeans.2024.minnesota,state,soybeans,2024,Minnesota,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+soybeans.2024.minnesota,state,soybeans,2024,Minnesota,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-7330,-7330,-7330,0,0,0
+soybeans.2024.minnesota,state,soybeans,2024,Minnesota,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-14660,-14660,-14660,0,0,0
+soybeans.2024.minnesota,state,soybeans,2024,Minnesota,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-7780,-7780,-7330,-460,10,0
+soybeans.2024.minnesota,state,soybeans,2024,Minnesota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.mississippi,state,soybeans,2024,Mississippi,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+soybeans.2024.mississippi,state,soybeans,2024,Mississippi,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.mississippi,state,soybeans,2024,Mississippi,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-4540,-4540,-4540,0,0,0
+soybeans.2024.mississippi,state,soybeans,2024,Mississippi,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2024.mississippi,state,soybeans,2024,Mississippi,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.missouri,state,soybeans,2024,Missouri,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-5830,-5830,-5830,0,0,0
+soybeans.2024.missouri,state,soybeans,2024,Missouri,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,5830,5830,5830,0,0,0
+soybeans.2024.missouri,state,soybeans,2024,Missouri,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-23320,-23320,-23320,0,0,0
+soybeans.2024.missouri,state,soybeans,2024,Missouri,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,12150,12150,11660,470,20,0
+soybeans.2024.missouri,state,soybeans,2024,Missouri,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,2450,2450,0,2450,0,0
+soybeans.2024.nebraska,state,soybeans,2024,Nebraska,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+soybeans.2024.nebraska,state,soybeans,2024,Nebraska,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.nebraska,state,soybeans,2024,Nebraska,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.nebraska,state,soybeans,2024,Nebraska,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-8450,-8450,-7875,-590,15,0
+soybeans.2024.nebraska,state,soybeans,2024,Nebraska,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,721,721,721,0,0,0
+soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-309,-309,-309,0,0,0
+soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,515,515,515,0,0,0
+soybeans.2024.new_jersey,state,soybeans,2024,New Jersey,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.new_york,state,soybeans,2024,New York,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,730,730,730,0,0,0
+soybeans.2024.new_york,state,soybeans,2024,New York,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,730,730,730,0,0,0
+soybeans.2024.new_york,state,soybeans,2024,New York,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.new_york,state,soybeans,2024,New York,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-1460,-1460,-1460,0,0,0
+soybeans.2024.new_york,state,soybeans,2024,New York,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,1620,1620,1620,0,0,0
+soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,1620,1620,1620,0,0,0
+soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,1230,1230,1620,-380,-10,0
+soybeans.2024.north_carolina,state,soybeans,2024,North Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-390,-390,0,-390,0,0
+soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,13200,13200,13200,0,0,0
+soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-5175,-5175,-3300,-1900,25,0
+soybeans.2024.north_dakota,state,soybeans,2024,North Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.ohio,state,soybeans,2024,Ohio,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-20120,-20120,-20120,0,0,0
+soybeans.2024.ohio,state,soybeans,2024,Ohio,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-15090,-15090,-15090,0,0,0
+soybeans.2024.ohio,state,soybeans,2024,Ohio,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.ohio,state,soybeans,2024,Ohio,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-10060,-10060,-10060,0,0,0
+soybeans.2024.ohio,state,soybeans,2024,Ohio,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,2500,2500,0,2500,0,0
+soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-1820,-1820,-1820,0,0,0
+soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-455,-455,-455,0,0,0
+soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-2275,-2275,-2275,0,0,0
+soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,0,-1000,-1000,0,-1000,0,0
+soybeans.2024.oklahoma,state,soybeans,2024,Oklahoma,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,600,600,600,0,0,0
+soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-3000,-3000,-3000,0,0,0
+soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,1200,1200,1200,0,0,0
+soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,1200,1200,1200,0,0,0
+soybeans.2024.pennsylvania,state,soybeans,2024,Pennsylvania,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,900,900,0,900,0,0
+soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-380,-380,-380,0,0,0
+soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,380,380,380,0,0,0
+soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-1140,-1140,-1140,0,0,0
+soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-380,-380,-380,0,0,0
+soybeans.2024.south_carolina,state,soybeans,2024,South Carolina,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,0,0,0,0,0,0,0
+soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-10800,-10800,-10800,0,0,0
+soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-11660,-11660,-10800,-900,40,0
+soybeans.2024.south_dakota,state,soybeans,2024,South Dakota,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.tennessee,state,soybeans,2024,Tennessee,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,-5400,-5400,-5400,0,0,0
+soybeans.2024.tennessee,state,soybeans,2024,Tennessee,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,1800,1800,1800,0,0,0
+soybeans.2024.tennessee,state,soybeans,2024,Tennessee,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-3600,-3600,-3600,0,0,0
+soybeans.2024.tennessee,state,soybeans,2024,Tennessee,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-5400,-5400,-5400,0,0,0
+soybeans.2024.tennessee,state,soybeans,2024,Tennessee,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,0,0,0,0,0,0,0,0
+soybeans.2024.texas,state,soybeans,2024,Texas,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,80,80,80,0,0,0
+soybeans.2024.texas,state,soybeans,2024,Texas,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,80,80,80,0,0,0
+soybeans.2024.texas,state,soybeans,2024,Texas,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.texas,state,soybeans,2024,Texas,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-736,-736,-640,-120,24,0
+soybeans.2024.texas,state,soybeans,2024,Texas,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-96,-96,0,-96,0,0
+soybeans.2024.united_states,national,soybeans,2024,United States,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,-3301,0,0,0,0,-3301
+soybeans.2024.united_states,national,soybeans,2024,United States,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-3905,-8627,-8627,0,0,4722
+soybeans.2024.united_states,national,soybeans,2024,United States,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-120674,-120779,-120779,0,0,105
+soybeans.2024.united_states,national,soybeans,2024,United States,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,1,1,-94818,-97476,-86271,-11426,221,2658
+soybeans.2024.united_states,national,soybeans,2024,United States,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,7736,8011,0,8011,0,-275
+soybeans.2024.virginia,state,soybeans,2024,Virginia,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,0,0,0,0,0,0,0
+soybeans.2024.virginia,state,soybeans,2024,Virginia,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,600,600,600,0,0,0
+soybeans.2024.virginia,state,soybeans,2024,Virginia,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,0,0,0,0,0,0,0
+soybeans.2024.virginia,state,soybeans,2024,Virginia,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,0,0,0,0,0,0,0
+soybeans.2024.virginia,state,soybeans,2024,Virginia,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,-220,-220,0,-220,0,0
+soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,crop0824,crop0924,forecast_to_forecast,2024-08-12,2024-09-12,0,1,2120,2120,2120,0,0,0
+soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,crop0924,crop1024,forecast_to_forecast,2024-09-12,2024-10-11,0,1,-2120,-2120,-2120,0,0,0
+soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,crop1024,crop1124,forecast_to_forecast,2024-10-11,2024-11-08,0,1,-8480,-8480,-8480,0,0,0
+soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,crop1124,cropan25,forecast_to_annual,2024-11-08,2025-01-10,0,1,-2120,-2120,-2120,0,0,0
+soybeans.2024.wisconsin,state,soybeans,2024,Wisconsin,cropan25,cropan26,annual_to_annual,2025-01-10,2026-01-12,1,0,1440,1440,0,1440,0,0

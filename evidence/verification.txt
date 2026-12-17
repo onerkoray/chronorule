@@ -1,0 +1,108 @@
+ChronoRule 0.6.0-preview.1 · 16 December 2026
+Local Linux x86-64 execution. No native macOS or Windows result is claimed.
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+v24.24.0
+
+Selected log from python verification/reproduce.py --all
+PASS archived queries, Python witness replay, four output streams, timing design and site payload
+Ran 3 tests in 0.037s
+OK
+PASS disjoint_selection sat sat unsat unsat
+PASS adjacent_coverage sat sat unsat unsat
+PASS partition_constancy sat sat unsat unsat
+PASS clip_before_admission sat sat unsat unsat
+PASS latest_admitted sat sat unsat unsat
+PASS future_append_step sat sat unsat unsat
+PASS redacted_closure sat sat unsat unsat
+PASS nonoverlapping_rectangles sat sat unsat unsat
+PASS income_equivalence sat sat unsat unsat
+PASS income_monotonicity sat sat unsat unsat
+PASS round_even_1 sat sat unsat unsat
+PASS round_away_1 sat sat unsat unsat
+PASS round_floor_1 sat sat unsat unsat
+PASS round_even_10 sat sat unsat unsat
+PASS round_away_10 sat sat unsat unsat
+PASS round_floor_10 sat sat unsat unsat
+PASS round_even_10000 sat sat unsat unsat
+PASS round_away_10000 sat sat unsat unsat
+PASS round_floor_10000 sat sat unsat unsat
+PASS two solvers, 19 obligations
+FINITE calendars=676 queries=10140 selected=5616 events=900
+ROUND probes=120159
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.90s
+DETECTED cut_exclusive 4 value 1, known end open -> ERROR no_edition
+DETECTED closed_end 6 ERROR no_rule -> value 1, known end open
+DETECTED discard_tail 1 1 change slice -> 0 change slices
+DETECTED ignore_dependency 2 1 change slice -> 0 change slices
+DETECTED future_closure 4 value 1, known end open -> value 1, known end 2024-03-01
+DETECTED strict_branch 4 value 3, known end open -> value 0, known end open
+DETECTED wrong_parity 6 value 0, known end open -> value 1, known end open
+DETECTED truncate_floor 2 value -1, known end open -> value 0, known end open
+DETECTED wrap_product 4 ERROR overflow -> value -17014118346046923173168730371588411, known end open
+PASS registry 2589 3854166303fc2947
+PASS typed 2589 3854166303fc2947
+PASS jsonlogic 2589 3854166303fc2947
+PASS events 2589 3854166303fc2947
+PASS Chromium 158.0.8127.0 offline, all nine witnesses, mismatch, 19 formulas, 96 batches and nine widths
+PASS requested Phase 6 checks
+
+Selected regression log
+PASS requested study checks
+PASS 413 cases, 23 rejections, 2a7437f5a87b5daa6caec2726bad0ff1199fa037b3ae0f35f6e3fa0771c7b7c4
+PASS requested Phase 4 checks
+PASS Rust parity 3018 and exact claim verification
+PASS offline Wasm 3018 cases, two views at seven widths, exports and invalidation
+PASS requested Phase 5 checks
+
+Local recording summarized from verification/results/timings.csv
+{
+  "registry": {
+    "batches": 24,
+    "q1_us": 698.9294,
+    "median_us": 749.9466,
+    "q3_us": 817.2952,
+    "position_us": [
+      747.5786,
+      745.7905,
+      688.5175,
+      842.3883
+    ]
+  },
+  "typed": {
+    "batches": 24,
+    "q1_us": 113.7285,
+    "median_us": 124.7339,
+    "q3_us": 146.7581,
+    "position_us": [
+      119.882,
+      115.1349,
+      128.7806,
+      154.4302
+    ]
+  },
+  "jsonlogic": {
+    "batches": 24,
+    "q1_us": 1.4316,
+    "median_us": 1.5755,
+    "q3_us": 1.7021,
+    "position_us": [
+      1.7537,
+      1.5594,
+      1.5497,
+      1.5764
+    ]
+  },
+  "events": {
+    "batches": 24,
+    "q1_us": 47.2707,
+    "median_us": 54.7993,
+    "q3_us": 64.5479,
+    "position_us": [
+      58.4712,
+      46.8095,
+      62.8576,
+      54.0234
+    ]
+  }
+}
