@@ -42,6 +42,9 @@ LINKS = [
 ]
 
 
+AUTHOR_MARKUP = '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","@id":"https://korayoner.dev/#oner-koray","name":"Koray Öner","alternateName":"Koray Oner","url":"https://korayoner.dev/","sameAs":["https://orcid.org/0009-0005-8730-3577","https://ssrn.com/author=13261728","https://ideas.repec.org/f/pko1242.html","https://figshare.com/authors/Koray_ner/26062677","https://independent.academia.edu/Koray%C3%96ner3","https://github.com/onerkoray","https://www.linkedin.com/in/korayoner/","https://www.xing.com/profile/Koray_Oener015108","https://osf.io/7y3tn/","https://www.webofscience.com/wos/author/record/RJD-0222-2026","https://growkudos.com/profile/Koray_%C3%96ner","https://www.scienceopen.com/user?vid=db6f9024-218f-4037-983c-3adfa915a742"],"identifier":"https://orcid.org/0009-0005-8730-3577"}}</script>'
+
+
 def regions(key):
     icon = (
         (ROOT / "assets/mark.svg")
@@ -57,6 +60,7 @@ def regions(key):
         links.append(f'<a href="{href}"{current}>{name}</a>')
     head = f'''<meta name="description" content="{escape(PAGES[key])}">
 <meta name="author" content="Koray Öner">
+{AUTHOR_MARKUP}
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -83,7 +87,7 @@ def regions(key):
 <a class="hub" href="https://oss.korayoner.dev/" aria-label="Open source directory" title="Open source directory"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg></a>
 </div></header>"""
     foot = f"""<footer class="foot kd-foot">
-<span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span>
+<span class="kd-by">Built by <a href="https://korayoner.dev/hakkimda/">Koray Öner</a></span>
 <span class="kd-grow">{NOTES[key]} · Processing stays on this device</span>
 <a href="assets/notices.txt">MIT &amp; notices</a><a href="assets/rust-notices.txt">Rust</a>
 <a href="kit-LICENSE.txt">Site kit</a><a href="https://oss.korayoner.dev/">Open source</a>
